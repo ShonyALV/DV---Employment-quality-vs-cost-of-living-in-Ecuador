@@ -1,0 +1,12 @@
+{
+  "cross_check_series_vs_city_files": {
+    "months_compared": 66,
+    "max_abs_diff_usd": 0.0
+  },
+  "months_missing": [],
+  "months_without_sbu": [],
+  "sources": {
+    "INEC 2.Ipc_serie_historicacanasta_basica_mar_2026.zip (SERIE BÁSICA)": 67,
+    "INEC 4.Ipc_canastabasica_nacional_ciudades_abr_2026.zip (1. NACIONAL, TOTAL)": 1
+  }
+}
