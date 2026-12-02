@@ -24,8 +24,10 @@ Visual encoding and interaction → Implementation and evaluation.
 
 ```
 data/raw/            local only (gitignored): INEC archives and tabulados
-data/processed/      aggregated CSVs used by the dashboard (committed)
-src/                 Python pipeline (to be added in phase 2)
+data/processed/      aggregated CSVs used by the dashboard (committed); qa/ holds the quality reports
+data/reference/      small hand-curated tables with sources (minimum wage)
+src/                 Python pipeline: one script per view, plus build_all.py
+tests/               pytest checks (synthetic unit tests + checks on data/processed/)
 web/                 D3 dashboard (to be added in phase 3)
 paper/               LaTeX paper (paper_main.tex, references.bib, figures/)
 prototypes/altair/   earlier Altair prototype and notebooks, kept as history
@@ -34,8 +36,40 @@ docs/                status, proposal, progress report, design and evaluation no
 
 ## How to run
 
-_To be completed in phases 2–3._ The dashboard will run locally with `python -m http.server`
-from `web/` and on GitHub Pages.
+### Data pipeline
+
+Requires Python 3.12. RAR archives are opened with `bsdtar` (Windows 10+ ships it as
+`C:\Windows\System32\tar.exe`; on Linux install `libarchive-tools`).
+
+```bash
+python -m venv .venv
+.venv/Scripts/python -m pip install -r requirements.txt      # Windows (on macOS/Linux: .venv/bin/python)
+.venv/Scripts/python -m src.build_all                        # rebuild data/processed/
+.venv/Scripts/python -m pytest                               # run the checks
+```
+
+The raw INEC files are not in the repository: download them into `data/raw/` (see
+[docs/data_notes.md](docs/data_notes.md) for the exact files). View C also needs the ENEMDU quarterly
+microdata in a folder **outside** the repository:
+
+```bash
+export ENEMDU_DIR="/path/to/ENEMDU_microdata"      # PowerShell: $env:ENEMDU_DIR = "C:\path\to\ENEMDU_microdata"
+```
+
+Without `ENEMDU_DIR`, `build_all` keeps the committed `city_income_quarterly.csv`.
+
+| Output | View | Script |
+|---|---|---|
+| `employment_rates_monthly.csv` | A | `src/build_employment.py` |
+| `basket_vs_sbu_monthly.csv` | B | `src/build_basket_sbu.py` |
+| `city_income_quarterly.csv` | C | `src/build_city_income.py` |
+| `basket_by_city_monthly.csv` | D | `src/build_basket_city.py` |
+
+Definitions, sources and known gaps: [docs/data_notes.md](docs/data_notes.md).
+
+### Dashboard
+
+_To be completed in phase 3._ It will run locally with `python -m http.server` from `web/` and on GitHub Pages.
 
 ## Data sources and license notice
 

@@ -1,6 +1,6 @@
 # Project status
 
-_Last updated: 2026-12-02 (phase 1)._
+_Last updated: 2026-12-02 (phase 2)._
 
 ## Done
 
@@ -11,32 +11,40 @@ _Last updated: 2026-12-02 (phase 1)._
   - New structure: `data/raw/` (gitignored), `data/processed/`, `paper/`, `prototypes/altair/`, `docs/`.
   - `.gitignore` with microdata patterns, raw archives, LaTeX build files and caches.
   - README skeleton, `DATA_NOTICE.md` (INEC, CC BY 4.0), MIT `LICENSE` for the code.
+- **Phase 2 – Data pipeline** (`src/`, `tests/`, details in `docs/data_notes.md`).
+  - View A `employment_rates_monthly.csv`: 68 months × 5 groups × 14 indicators; composition checked.
+  - View B `basket_vs_sbu_monthly.csv`: 68/68 months; INEC national series cross-checked with city files
+    (66 months, identical); SBU values verified by web search with legal basis per year.
+  - View D `basket_by_city_monthly.csv`: 67/68 months (May 2023 has no INEC file); 12 months recovered from
+    RAR archives that the old prototype could not open; group sums and month-in-file checked.
+  - View C `city_income_quarterly.csv`: 18 quarters (2021-Q3 to 2025-Q4) × 5 cities; microdata reproduce
+    INEC's quarterly rates within 0.05 pp (216 comparisons).
+  - 18 pytest tests pass; the pipeline is reproducible (identical outputs on a second run).
+  - Superseded prototype outputs moved to `prototypes/altair/data/`.
 
 ## In progress
 
-- Phase 2 – data pipeline.
+- Phase 3 – D3 dashboard (`web/`): not started.
 
 ## Pending
 
-- **Phase 2 – Pipeline (`src/`, tests).**
-  - View D: rebuild `basket_by_city_monthly.csv`. The current file misses 13 months (Nov 2022 and all of 2023)
-    because the RAR archives were not opened. Of those, only **May 2023** is truly missing in the raw files.
-  - View B: trim `basket_vs_sbu_monthly.csv` to Sep 2020 – Apr 2026 (it currently includes 2 months of the
-    new CFBC method); verify minimum wage (SBU) values against official sources.
-  - View A: trim `employment_rates_tidy.csv` to the common period; re-check against `2. Tasas.csv`.
-  - View C: quarterly weighted medians by city. `city_income_vs_basket.csv` is a **placeholder that breaks
-    the data rules** (May 2026 income vs. Aug 2026 CFBC basket) and must be replaced.
 - **Phase 3 – D3 dashboard (`web/`).**
 - **Phase 4 – Evaluation protocol.**
 - **Phase 5 – Paper and final deliverables.** Draft is `paper/paper_main.tex` (Overleaf skeleton with
   `\todo`/`\unv` markers); the submitted progress report is kept in `docs/progress_report/`.
 
-## UNVERIFIED / open data issues
+## Known gaps (not errors; must be shown in the dashboard and paper)
 
-- **Quarterly ENEMDU microdata for View C are not available yet.** Locally there are only:
-  May 2026 (monthly, outside the period) and I-2022 (quarterly). Needed: IV-2020 to I-2026.
-- Quarterly *tabulados* (aggregates) available: 2021 I, III, IV; 2022 II–IV; 2023 I–IV; 2024 I–IV;
-  2025 I–IV; 2026 I. Missing: IV-2020, II-2021, I-2022 tabulados. Whether they contain city-level income
-  is UNVERIFIED (to check in phase 2).
-- Minimum wage (SBU) values 2020–2026 come from press reports: UNVERIFIED.
-- Whether the basket refers to a household of a given size (household vs. worker income): UNVERIFIED.
+- View C has no data for 2020-Q4, 2021-Q2, 2026-Q1 (microdata not published) and 2021-Q1 (no household id).
+  A brush covering only those quarters must show an empty state.
+- View D has no May 2023; 2023-Q2 in View C averages two basket months.
+- INEC leaves one cell blank in `2. Tasas.csv` (Rural, Unclassified employment, Jul 2025).
+
+## UNVERIFIED
+
+- Meaning of the `ENEMDU*` label on every month since Sep 2020.
+- Ministerial agreement numbers for the SBU of 2020 and 2021 (amounts are confirmed).
+- `ingrl = -1` means "spends more than earns" (from the IHSN catalogue, not an INEC document).
+- Why the 2021-Q1 microdata differ from INEC's tabulados by up to 2 pp (hypothesis: original weights).
+- Comparing household income with a basket for a four-member household with 1.60 earners: a design caveat
+  to discuss in the paper (the basket household size is now confirmed from the file header).
