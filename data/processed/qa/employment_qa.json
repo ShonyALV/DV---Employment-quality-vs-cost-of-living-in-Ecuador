@@ -1,0 +1,12 @@
+{
+  "source": "raw/inec/labour_tabulados/monthly_2026_04/202604_Tabulados_Mercado_Laboral_CSV/2. Tasas.csv",
+  "months_missing": [],
+  "blank_cells_in_source": [
+    "2025-07 Rural Unclassified employment"
+  ],
+  "composition_check": {
+    "tolerance_pp": 0.3,
+    "max_abs_diff_components_vs_global_employment": 0.2,
+    "max_abs_diff_employment_plus_unemployment_vs_100": 0.0
+  }
+}
