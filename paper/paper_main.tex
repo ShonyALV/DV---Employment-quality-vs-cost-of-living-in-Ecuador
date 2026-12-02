@@ -1,0 +1,384 @@
+% =====================================================================
+% Is Decent Work Affordable? Employment quality vs. cost of living in Ecuador
+% Final article skeleton -- Data Visualization (ECMC-COM-1128, 2026SEM02)
+% Compile with pdfLaTeX + BibTeX (Overleaf default). Main file: main.tex
+% Red  [TODO: ...]        = something you still have to write or run.
+% Dark-orange [UNVERIFIED: ...] = claim not yet checked against a source.
+% Search the whole project for "TODO" and "UNVERIFIED" before submitting.
+% =====================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{mathptmx}                       % Times-like text and math
+\usepackage[scaled=0.92]{helvet}            % sans-serif for captions/headings
+\usepackage{microtype}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,array}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+\usepackage{caption,subcaption}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{hyperref}
+
+% ---- colours (Okabe-Ito, same as the slides and the prototype) -------
+\definecolor{navy}{HTML}{1F3A5F}
+\definecolor{accent}{HTML}{0072B2}
+\definecolor{okorange}{HTML}{E69F00}
+\definecolor{okvermil}{HTML}{D55E00}
+\definecolor{softgray}{HTML}{F2F4F7}
+\hypersetup{colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,
+  pdftitle={Is Decent Work Affordable? Employment Quality vs. Cost of Living in Ecuador},
+  pdfauthor={Jhony Pe\~naherrera Loor}}
+
+% ---- draft helpers ---------------------------------------------------
+\newif\ifshowtodo \showtodotrue             % set to \showtodofalse ONLY for the very last build
+\newcommand{\todo}[1]{\ifshowtodo{\textcolor{red}{\textbf{[TODO: #1]}}}\fi}
+\newcommand{\unv}[1]{\ifshowtodo{\textcolor{okvermil}{\textbf{[UNVERIFIED: #1]}}}\fi}
+
+% ---- look ------------------------------------------------------------
+\setlist{itemsep=2pt,topsep=3pt,parsep=0pt}
+\captionsetup{font=small,labelfont=bf,labelsep=period}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1.2em}
+\newcommand{\file}[1]{\texttt{\small #1}}
+\newcommand{\req}[1]{\textbf{R#1}}
+
+\title{\textbf{Is Decent Work Affordable?}\\[2pt]
+       \large Employment Quality vs.\ Cost of Living in Ecuador:\\
+       a Requirement-Traced Design with Coordinated Views}
+\author{Jhony Pe\~naherrera Loor\\[2pt]
+  \small Data Visualization (ECMC-COM-1128), 2026SEM02 \,|\, Instructor: Erick Cuenca\\
+  \small \todo{institution / e-mail}}
+\date{\small \today}
+
+\begin{document}
+\maketitle
+
+% =====================================================================
+\begin{abstract}
+\noindent
+Ecuador's open unemployment rate looks low (3.1\% in April 2026), yet only 34.3\% of the labor force holds adequate employment, and the basic family basket (CFBC) costs US\$828 per month (August 2026).
+This paper asks how employment quality has evolved since 2020 and how much of the basic basket labor income can cover, by sex, area and city.
+Guided by Munzner's nested model, we integrate open INEC data (ENEMDU tabulados and May 2026 microdata, the CFBC basket series and a minimum-wage table) into reproducible, aggregate-only datasets; derive five requirements; and design four coordinated views linked by a brush, a group filter and a click selection.
+We document breaks, missingness, and the unit and timing mismatches that limit comparisons.
+The prototype is implemented in Altair; \todo{state the status of the D3 port}.
+Our transformations reproduce INEC's published May 2026 rates, and we define a task-based and peer evaluation; \todo{report the evaluation results, or state clearly that they are pending}.
+The contribution is a justified, requirement-traced visualization approach to a local problem, not a new algorithm.
+\medskip
+
+\noindent\textbf{Keywords:} labor market, cost of living, Ecuador, coordinated views, nested model, open data.
+\end{abstract}
+
+% =====================================================================
+\section{Introduction}\label{sec:intro}
+
+\paragraph{Problem.}
+Headline unemployment in Ecuador is low: 3.1\% in April 2026, while 34.3\% of the labor force has adequate employment and 19.5\% is underemployed (\file{2. Tasas.csv}, national, Apr 2026) \citep{inec_enemdu}.
+Informality adds to the picture: 55.8\% of the employed work in the informal sector (\file{4. Sectorizaci\'on del Empleo.csv}, national, Apr 2026).
+Meanwhile, the basic family basket (CFBC) cost US\$828.06 in August 2026 \citep{inec_cfbc}, against a minimum wage (SBU) of US\$482 in 2026 \unv{SBU values compiled from press reports; verify against Ministry of Labor decrees}.
+A low unemployment rate therefore says little about whether work is \emph{decent} or \emph{affordable}.
+
+\paragraph{Users and question.}
+The intended users are data journalists and labor-policy analysts (secondary: students).
+Our analytical question is: \emph{How has employment quality evolved since 2020, and how much of the basic basket can workers' labor income cover, by sex, area and city?}
+\todo{one sentence on why these users and what decision or story they support; cite a source if you claim a need}
+
+\paragraph{Contributions.}
+(1)~A reproducible pipeline that integrates four open sources into tidy, aggregate-only datasets (Section~\ref{sec:data}).
+(2)~Five explicit requirements and a traceability matrix from problem to evaluation, applied through Munzner's nested model (Sections~\ref{sec:method} and~\ref{sec:design}).
+(3)~A prototype of four coordinated views, with annotated breaks and sample sizes (Section~\ref{sec:impl}).
+(4)~An evaluation plan by Munzner level, and the evidence collected so far (Section~\ref{sec:eval}). \todo{update once the evaluation is done}
+
+% =====================================================================
+\section{Related Work}\label{sec:related}
+
+\paragraph{Visualization design and validation.}
+Munzner's nested model splits design into four levels---domain problem, data and task abstraction, visual encoding and interaction, and algorithm---and attaches a different threat to validity, and thus a different validation, to each \citep{munzner2009}; the book-length treatment is \citet{munzner2014}.
+Design-study methodology offers practical guidance on working with real users and problems \citep{sedlmair2012}.
+\todo{2--3 sentences: what you take from each, in your own words}
+
+\paragraph{Encoding and interaction.}
+Graphical-perception research ranks position along a common scale as the most accurate channel for quantitative comparison \citep{cleveland1984}; stacked graphs make only the baseline layer easy to compare and trade this for part-to-whole reading \citep{byron2008}.
+Coordinated selection and filtering are standard ways to relate views while keeping context \citep{heer2012}.
+\todo{add 1--2 sources on multiple coordinated views, and one on time-series perception if you use it}
+
+\paragraph{Labor-market and cost-of-living visualization.}
+\todo{3--5 references or public examples (for instance INEC's own dashboards and reports, press visualizations) and what they do not cover: quality of employment next to affordability, by sex, area and city. Do not claim a gap without checking.}
+
+\paragraph{Tools.}
+The prototype is built in Altair, a Python interface to Vega-Lite \citep{vanderplas2018,satyanarayan2017}; the final port targets D3 \citep{bostock2011}. Data preparation uses pandas \citep{mckinney2010}.
+
+% =====================================================================
+\section{Data and Methodology}\label{sec:data}
+
+\subsection{How Munzner's model guided the project}\label{sec:method}
+Table~\ref{tab:nested} summarizes, for each level, the decisions it drove, the threat we identified, and how we validate it. The model changed concrete decisions (examples follow the table), rather than being cited only.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Munzner's four levels applied to this project. ``Status'' says what has actually been done.}\label{tab:nested}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.8cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{3.2cm}@{}}
+\toprule
+\textbf{Level} & \textbf{Decisions it drove} & \textbf{Threat} & \textbf{Validation (status)} \\
+\midrule
+L1 Domain & Low unemployment does not mean decent work; users and question (Sec.~\ref{sec:intro}) & Solving a problem users do not have & Feedback from instructor and peers (\todo{proposal feedback received? summarize}) \\
+L2 Data and task abstraction & Monthly multivariate time series by group; a city-by-spending-group table; a derived ratio (income $\div$ basket); tasks: identify trends, compare, derive, filter & Wrong data or task abstraction & Task walkthroughs with real data (planned; ground truth in Table~\ref{tab:walk}) \\
+L3 Encoding and interaction & Four coordinated views, Okabe--Ito colors, breaks annotated (Sec.~\ref{sec:design}) & Encoding that users misread or cannot use & Think-aloud with 3--5 peers (planned) \\
+L4 Algorithm & Pipeline and prototype; interaction on full data & Incorrect transformations; slow interaction & Transformation check (\textbf{done}, Table~\ref{tab:check}); latency (planned) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Decisions changed by the model.}
+(i)~At level~2 we found that the tabulados do not go below the national and urban/rural breakdown, so we dropped a map and compare cities with bars built from microdata.
+(ii)~At level~2 we also noticed that the basket is per household while the minimum wage is per worker, so view~C uses \emph{household} labor income.
+(iii)~Reading the basket methodology note revealed the July 2026 series break, which led us to add requirement R5 (breaks and uncertainty).
+(iv)~Building the prototype (level~4) showed that city results are a snapshot, so the brush on a time view cannot select a period there (Section~\ref{sec:coord}).
+\todo{add any change that came from the instructor's feedback on the proposal}
+
+\paragraph{Upstream assumptions} (stated explicitly, as Munzner recommends).
+The SBU table is correct \unv{not yet checked against decrees}; the CFBC household size matches the household definition used for income \unv{to confirm in the CFBC methodology}; and ENEMDU city samples are large enough for medians \unv{design variables UPM and strata not yet used}.
+
+\subsection{Data sources}\label{sec:sources}
+Table~\ref{tab:sources} lists the sources. All were accessed on 4 October 2026 and are released by INEC under CC BY 4.0, except the SBU table, which we compiled by hand.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Data sources. Coverage and variables are those actually used.}\label{tab:sources}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.9cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.7cm}@{}}
+\toprule
+\textbf{Source} & \textbf{Variables used} & \textbf{Coverage} \\
+\midrule
+ENEMDU tabulados \citep{inec_enemdu} & Rates by indicator for national, urban, rural, men, women (employment composition, participation); informality by sector & Dec 2007--Apr 2026; monthly since Sep 2020; none between Dec 2019 and Sep 2020 \\
+ENEMDU microdata, May 2026 \citep{inec_enemdu} & Area, city code, sex, age, activity condition, labor income, expansion factor, household id & 27,369 persons; person level, \emph{not published} \\
+CFBC series \citep{inec_cfbc} & National monthly basket cost & Nov 1982--Aug 2026 (new method from Jul 2026) \\
+CFBC by domain \citep{inec_cfbc} & Cost by city and by spending group and subgroup (9 cities, 2 regions, national) & Aug 2026 \\
+Minimum wage (SBU) & Annual SBU in US\$ & 2020--2026; hand-built from press reports \unv{verify against decrees} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Acquisition and preparation}\label{sec:prep}
+A Python/pandas notebook (\file{Proposal\_data\_pipeline\_v2.ipynb}, Google Colab) performs the following steps, and writes only aggregated, tidy CSVs:
+\begin{enumerate}
+  \item \textbf{Parsing.} INEC files use ``;'' separators, decimal commas, mixed encodings and period labels such as \texttt{dic-07}, \texttt{mar15}, \texttt{sept-18}. The basket series is wide (year by month) and is reshaped to long format.
+  \item \textbf{Quality checks.} Gaps, missing values, methodology breaks, and whether the six employment categories sum to about 100\% (they fall between 99.8\% and 100.2\% for every group and month).
+  \item \textbf{Microdata.} Person-level expansion factors weight all statistics. The value 999999 in income variables means ``no response'' (48 persons in May 2026) and is treated as missing; households with a non-response income are excluded from household income. Income is summarized with \emph{weighted medians}, not means.
+  \item \textbf{City aggregation.} The city variable is a parish code (DPA). The five codes with the largest samples (Guayaquil, Quito, Machala, Cuenca, Ambato) are mapped to names \unv{verify the code--name mapping against the DPA catalogue}. Household labor income is the sum of the individual labor income of employed members.
+  \item \textbf{Joins.} Monthly: basket $\times$ SBU by year. By city: household-income medians $\times$ basket cost (August 2026).
+\end{enumerate}
+\paragraph{Transformation check.}
+Recomputing four headline rates from the May 2026 microdata reproduces the values published by INEC (Table~\ref{tab:check}).
+\todo{re-run notebook cell 4 and confirm these numbers still match the final run}
+
+\begin{table}[t]
+\centering\small
+\caption{Transformation check, May 2026: rates recomputed from microdata vs.\ published by INEC (\%).}\label{tab:check}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Indicator} & \textbf{Recomputed} & \textbf{INEC} & \textbf{Difference} \\
+\midrule
+Global participation rate & 65.9 & 65.9 & 0.0 \\
+Adequate employment & 36.6 & 36.6 & 0.0 \\
+Underemployment & 18.3 & 18.3 & 0.0 \\
+Unemployment & 3.1 & 3.1 & 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Limitations of the data}\label{sec:limits}
+\begin{itemize}
+  \item \textbf{Missingness.} No tabulados exist from January to August 2020 \unv{cause (phone survey during the pandemic) to be confirmed in INEC's methodological note}; one value (rural, unclassified employment, July 2025) is missing and is linearly interpolated; 999999 incomes are dropped.
+  \item \textbf{Breaks.} INEC recalculated the series from September 2020 to May 2021 \unv{confirm the wording in INEC's note}; the asterisk \texttt{ENEMDU*} appears in every month since September 2020, so it cannot be used to locate this period. The CFBC 2026 replaces the previous basket, and values from July 2026 are not comparable with earlier ones.
+  \item \textbf{Uncertainty.} ENEMDU is a sample survey. Household samples by city are 490--747 (Section~\ref{sec:eval}); we show $n$ but have \emph{no confidence intervals yet}, because they require the survey design variables (UPM and strata).
+  \item \textbf{Units and timing.} The basket is per household; the SBU is per worker. City income is from May 2026 and the basket from August 2026.
+  \item \textbf{Bias.} Labor income is self-reported; informal and unpaid work are hard to measure. \todo{add what the INEC methodology says about income measurement}
+\end{itemize}
+
+\paragraph{Ethics and licensing.}
+We use only open data released under CC BY 4.0 and cite INEC.
+The microdata metadata state that they are not anonymized, so we process them locally, never upload them to external services or the repository, and publish only aggregates.
+
+% =====================================================================
+\section{Requirements and Visualization Design}\label{sec:design}
+
+\subsection{Users, tasks and requirements}
+Data journalists and labor-policy analysts need to (a)~identify trends and breaks in employment quality, (b)~compare groups and cities, (c)~derive affordability (basket vs.\ wage), and (d)~focus on a period without losing context.
+Table~\ref{tab:matrix} states what users must be able to do \emph{before} any chart is chosen, and traces each requirement to data, design and evaluation.
+Figure~\ref{fig:trace} shows the chain we maintain throughout.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\footnotesize\sffamily,node distance=0.35cm,
+  box/.style={draw=accent,fill=softgray,rounded corners=3pt,minimum height=0.95cm,text width=2.35cm,align=center,inner sep=3pt},
+  arr/.style={-{Stealth},thick,navy}]
+  \node[box] (p) {Problem\\(L1)};
+  \node[box,right=of p] (d) {Data and tasks\\(L2)};
+  \node[box,right=of d] (r) {Requirements\\R1--R5};
+  \node[box,right=of r] (v) {Visualization and interaction\\(L3)};
+  \draw[arr] (p)--(d); \draw[arr] (d)--(r); \draw[arr] (r)--(v);
+  \node[box,below=0.5cm of v,xshift=-1.5cm] (i) {Implementation\\(L4)};
+  \node[box,right=of i] (e) {Evaluation\\evidence};
+  \draw[arr] (v.south) -- ++(0,-0.2) -| (i.north);
+  \draw[arr] (i)--(e);
+\end{tikzpicture}
+\caption{Traceability maintained in this paper: Problem $\rightarrow$ Data and tasks $\rightarrow$ Requirements $\rightarrow$ Visualization and interaction decisions $\rightarrow$ Implementation and evaluation.}\label{fig:trace}
+\end{figure}
+
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{Design matrix. ``Evidence'' states what exists today: no user-based evaluation has been run yet.}\label{tab:matrix}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.2cm}@{}}
+\toprule
+\textbf{ID} & \textbf{User need / task} & \textbf{Required data} & \textbf{Encoding / interaction} & \textbf{Justification} & \textbf{Evidence} \\
+\midrule
+\req{1} & Identify how the composition of employment changes over time & ENEMDU rates, six categories, Sep 2020--Apr 2026 & \textbf{A}: stacked area, fixed 0--100\% axis, Okabe--Ito hues & Categories sum to 100\% of the labor force (part-to-whole); position on a shared time axis \citep{byron2008} & Planned: task T1 (Table~\ref{tab:walk}) \\
+\req{2} & Compare urban/rural and men/women & ENEMDU by area and sex & Dropdown filter on A (one group at a time); marker in B & Same encoding for every group, so switching groups is a like-for-like comparison & Planned: task T2 \\
+\req{3} & Relate basket cost to the minimum wage over time & CFBC series; SBU table & \textbf{B}: lines on a common US\$ axis from zero (basket linear, SBU stepped) & Common scale with zero baseline lets the ratio be read; steps show annual decrees \citep{cleveland1984} & Planned: task T3 \\
+\req{4} & Compare cities and spending groups; relate to household labor income & CFBC by city and group (Aug 2026); household income (May 2026) & \textbf{C}: sorted bars of income $\div$ basket, with $n$; \textbf{D}: bars by spending group for the city clicked in C & Ratio removes units; sorted position; detail on demand for the selected city & Planned: task T4 \\
+\req{5} & Keep context; see breaks and uncertainty & All sources & Brush A$\rightarrow$B (unselected dimmed); break bands and rules; $n$ in labels and tooltips & Dimming keeps context; marked breaks prevent false comparisons across them & Planned: task T5. Intervals not implemented \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Views and encodings}
+Figure~\ref{fig:proto} shows the prototype.
+Colour carries category only; position on aligned scales carries magnitude.
+All hues come from the Okabe--Ito palette \citep{okabe2008}, chosen to be distinguishable under common color-vision deficiencies.
+
+\begin{figure}[t]
+\centering
+\IfFileExists{figures/altair_linked_prototype_v2.png}
+  {\includegraphics[width=\textwidth]{figures/altair_linked_prototype_v2.png}}
+  {\fbox{\parbox[c][8cm][c]{0.9\textwidth}{\centering Upload \texttt{figures/altair\_linked\_prototype\_v2.png}\\(generated by cell 12 of the notebook).\\ \todo{replace with an annotated figure: label R1--R5 on the views}}}}
+\caption{Prototype with four coordinated views: A employment composition, B basket vs.\ minimum wage, C income $\div$ basket by city, D basket by spending group. \todo{describe the state shown, e.g.\ brush on 2022--2024, group Women, city selected}}\label{fig:proto}
+\end{figure}
+
+\paragraph{A: employment composition (R1, R2).}
+Marks: stacked areas, one per category (adequate, underemployment, other non-full, unpaid, unclassified, unemployment); $x$ is time (2020--2026), $y$ is the share of the labor force (0--100\%).
+The $y$ axis is fixed so that groups are comparable when the filter changes.
+A grey band marks the months without tabulados; a dashed rule marks the end of INEC's recalculation (May 2021).
+
+\paragraph{B: basket vs.\ minimum wage (R3, R5).}
+Marks: a line for the basket and a stepped line for the SBU, on a common US\$ axis starting at zero and the same time domain as A (aligned for the brush).
+A diamond shows the median labor income of the selected group in May 2026; it is a single value, not a series, and is drawn as one point to avoid implying a trend.
+A shaded band and dashed rule mark the CFBC change of July 2026.
+
+\paragraph{C and D: cities and spending groups (R4).}
+C: horizontal bars sorted by income $\div$ basket, with a reference line at 1 (income equals basket cost) and $n$ in each label.
+D: bars of the six CFBC spending groups for the city clicked in C, with values labelled.
+
+\paragraph{Accessibility.}
+Okabe--Ito colors; values are readable from position and labels, not hue alone; exact values and $n$ appear in tooltips.
+\todo{state what you did or did not do: contrast ratios, keyboard access, screen-reader alternatives, font sizes}
+
+\subsection{Coordination between views}\label{sec:coord}
+\begin{table}[t]
+\centering\footnotesize
+\caption{Interactions and the requirement each serves.}\label{tab:inter}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{1.6cm}@{}}
+\toprule
+\textbf{Interaction} & \textbf{Effect} & \textbf{Serves} \\
+\midrule
+Brush on A (time) & Highlights the same period in B; the rest is dimmed, not removed. C and D do not change (snapshot data) & \req{5} \\
+Group dropdown & Switches the group shown in A and moves the income marker in B & \req{2} \\
+Click on a bar in C & Highlights the city in C and shows its spending groups in D & \req{4} \\
+Tooltips (all views) & Exact value, month, group, $n$ & \req{5} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Deviations from the proposal.}
+(i)~The brush does not drive C: income (May 2026) and basket (August 2026) are single snapshots with no period to select.
+(ii)~The group filter is a dropdown, not chips, and acts on B only through the income marker, because sex and area income exists for one month only.
+(iii)~C shows the ratio of income to basket; the spending-group detail moved to a new view D, giving four views.
+These changes came from implementing the prototype (level~4) and feed back into levels~2 and~3.
+
+% =====================================================================
+\section{Implementation, Results and Evaluation}\label{sec:impl}
+
+\subsection{Implementation}
+The data pipeline runs in a Google Colab notebook (pandas) and writes tidy aggregate CSVs.
+The current prototype is written in Altair \todo{Altair/Vega-Lite versions used} and exports a standalone HTML file.
+\todo{D3.js port: state exactly what is done (e.g.\ view B only) and what is not; if the final system stays in Altair, say so and why}
+\todo{how to run: repository URL, steps to reproduce data preparation and open the prototype}
+\todo{reused code and its source and license, if any}
+
+\subsection{Analytical use: tasks and ground truth}\label{sec:use}
+Table~\ref{tab:walk} lists five tasks, one per requirement, with the answer computed directly from the processed CSVs.
+These are the \emph{expected} answers: the walkthrough in the prototype itself has \textbf{not} yet been performed. \todo{perform each task in the prototype, note what you did and whether the view supports it, add annotated screenshots}
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Task walkthrough ground truth (computed from the processed data; not yet checked in the prototype).}\label{tab:walk}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.0cm}@{}}
+\toprule
+\textbf{Task} & \textbf{Question} & \textbf{Expected answer} & \textbf{File} \\
+\midrule
+T1 (\req{1}) & How did adequate employment (national) change since Sep 2020? When did it fall most in one month? & 30.8\% (Sep 2020) to 34.3\% (Apr 2026); lowest 28.2\% (Oct 2020), highest 38.6\% (Jul 2025); largest one-month drop 5.0 points (Feb to Mar 2026). Cause not investigated & \file{employment\_\allowbreak rates\_\allowbreak tidy.csv} \\
+T2 (\req{2}) & How does adequate employment differ by area and sex in Apr 2026? & Urban 42.7\%, rural 17.5\%; men 39.3\%, women 27.5\% & \file{employment\_\allowbreak rates\_\allowbreak tidy.csv} \\
+T3 (\req{3}) & What share of the basket does the SBU equal? & 0.56 in Jan 2020 and 0.58 in Aug 2026; January values 2020--2026 lie between 0.56 and 0.59. Caveat: break in Jul 2026; basket per household, SBU per worker & \file{basket\_\allowbreak vs\_\allowbreak sbu\_\allowbreak monthly.csv} \\
+T4 (\req{4}) & Which city has the highest and lowest income $\div$ basket? & Cuenca 0.96 and Quito 0.95; Ambato 0.75, Guayaquil 0.73, Machala 0.67 (illustrative: May income vs.\ Aug basket; household size unconfirmed). Cuenca has the highest basket among the 9 cities (US\$894.28) and Esmeraldas the lowest (US\$777.36) & \file{city\_\allowbreak income\_\allowbreak vs\_\allowbreak basket.csv}, \file{basket\_\allowbreak by\_\allowbreak city\_\allowbreak 2026\_\allowbreak 08.csv} \\
+T5 (\req{5}) & Where are the data breaks? & No tabulados Jan--Aug 2020; INEC recalculation Sep 2020--May 2021; new CFBC method from Jul 2026 & notebook cell 7 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Income by sex and area (May 2026).}
+\todo{if you present these numbers, re-run notebook cell 4 and copy them from \file{income\_by\_sex\_area\_2026\_05.csv}: weighted median labor income of employed people and the share earning below the SBU, with $n$ for each group. Keep the SBU caveat.}
+
+\subsection{Evaluation}\label{sec:eval}
+Table~\ref{tab:evalplan} separates what has been done from what is planned. We make no claim of validation beyond the first row.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Evaluation by Munzner level. Update the status column as work is completed.}\label{tab:evalplan}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.7cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{4.4cm}@{}}
+\toprule
+\textbf{Level} & \textbf{Method} & \textbf{Status} \\
+\midrule
+L4 Algorithm & Recompute INEC's May 2026 rates from microdata; data checks in the notebook (sums to 100\%, completeness, six spending groups add up to the city total) & \textbf{Done} (Table~\ref{tab:check}; notebook cell 7) \\
+L4 Algorithm & Interaction latency on the full data (target $<$ 100 ms) & Planned. \todo{measure and report} \\
+L3 Encoding & Think-aloud with 3--5 peers on tasks T1--T5; record success, time, comments & Planned. \todo{protocol, participants (no personal data), results} \\
+L2 Abstraction & Task walkthroughs with real data (Table~\ref{tab:walk}) & Ground truth computed; walkthrough planned \\
+L1 Domain & Feedback from instructor and peers on the question and tasks & \todo{summarize feedback received, if any} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Evidence against the requirements.}
+\todo{one short paragraph per requirement R1--R5, linking to the matrix: what evidence exists, what is missing. Only include results that were actually obtained.}
+
+% =====================================================================
+\section{Discussion}\label{sec:disc}
+\paragraph{Limitations.}
+Beyond the data limits in Section~\ref{sec:limits}: groups are shown one at a time (R2 asks for comparison; small multiples are a candidate fix); cities are limited to the five with the largest samples; there are no confidence intervals; the sex and area income appears for one month only; and the basket and income unit mismatch remains until the CFBC household definition is confirmed \unv{CFBC household size}.
+\paragraph{Lessons.}
+\todo{2--4 lessons, e.g.\ what the nested model made visible; what changed when you moved from slides to prototype}
+\paragraph{Future work.}
+Confidence intervals using the survey design; microdata for further months (INEC announced publishing June--October in December \unv{confirm}); provincial detail \unv{availability not verified}; the D3 port and a user evaluation, if not completed.
+
+% =====================================================================
+\section{Conclusion}\label{sec:concl}
+\todo{5--6 sentences: the problem, what was built, what is demonstrated (data pipeline reproduces INEC rates; requirements-traced design), what is not yet demonstrated, and the main next step. Do not overstate.}
+
+% =====================================================================
+\section*{Declarations}
+\paragraph{Use of AI.}
+Claude (Anthropic) was used, with the instructor's authorization, to help draft and debug code for the data pipeline and prototype and to help structure this article. \todo{author: confirm or edit this statement, and say what you checked and wrote yourself}
+\paragraph{Data and code availability.}
+Source data: INEC, CC BY 4.0 (see references). Repository: \todo{URL}, containing the notebook, the prototype, a README, a data dictionary and the aggregated CSVs. The person-level microdata are not included; retrieval instructions are given in the README.
+\paragraph{Sources and reused code.}
+\todo{list every external code snippet, template or library, with source and license}
+
+% =====================================================================
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

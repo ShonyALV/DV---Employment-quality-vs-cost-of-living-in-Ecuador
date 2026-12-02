@@ -1,0 +1,86 @@
+# ------------------------------------------------------------------
+# 1. PERSON-LEVEL MICRODATA: never commit (see CLAUDE.md §5).
+#    ENEMDU microdata live outside the repo, in $ENEMDU_DIR.
+#    These patterns are a safety net in case a file is copied here by mistake.
+# ------------------------------------------------------------------
+ENEMDU_microdata/
+enemdu_persona*
+enemdu_vivienda_hogar*
+enemdu_consumidor*
+*BDD_DATOS_ABIERTOS*
+*.sav
+*.dta
+*.sas7bdat
+*.rds
+*.parquet
+*.feather
+
+# ------------------------------------------------------------------
+# 2. Raw downloads (INEC zips/rars, tabulados): kept locally, not in Git.
+#    Only aggregated outputs in data/processed/ are committed.
+# ------------------------------------------------------------------
+data/raw/
+*.rar
+*.zip
+*.7z
+
+# ------------------------------------------------------------------
+# 3. Personal / course material that is not part of the deliverable
+# ------------------------------------------------------------------
+local/
+
+# ------------------------------------------------------------------
+# 4. Secrets and local configuration
+# ------------------------------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# ------------------------------------------------------------------
+# 5. Python
+# ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ------------------------------------------------------------------
+# 6. Node / browser testing
+# ------------------------------------------------------------------
+node_modules/
+test-results/
+playwright-report/
+
+# ------------------------------------------------------------------
+# 7. LaTeX build files
+# ------------------------------------------------------------------
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.synctex.gz
+*.run.xml
+*-blx.bib
+
+# ------------------------------------------------------------------
+# 8. OS / editor
+# ------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
