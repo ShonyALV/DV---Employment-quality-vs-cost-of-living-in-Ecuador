@@ -1,0 +1,179 @@
+{
+  "enemdu_dir": "$ENEMDU_DIR (outside the repository)",
+  "files": [
+    {
+      "quarter": "2022-Q1",
+      "file": "2022_I_trimestre_Tabulados_Mercado_Laboral_CSV.zip/enemdu_persona_2022_I_trimestre.csv",
+      "persons": 90799
+    },
+    {
+      "quarter": "2021-Q1",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2021_I_TRIMESTRE_CSV.zip/enemdu_persona_enero-marzo 2021.csv",
+      "persons": 88829
+    },
+    {
+      "quarter": "2021-Q3",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2021_III_TRIMESTRE_CSV.zip/enemdu_persona_2021_III_trimestre.csv",
+      "persons": 90441
+    },
+    {
+      "quarter": "2021-Q4",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2021_IV_TRIMESTRE_CSV.zip/enemdu_persona_2021_IV_trimestre.csv",
+      "persons": 91169
+    },
+    {
+      "quarter": "2022-Q2",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2022_II_TRIMESTRE_CSV.zip/enemdu_persona_2022_II_trimestre.csv",
+      "persons": 89406
+    },
+    {
+      "quarter": "2022-Q3",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2022_III_TRIMESTRE_CSV.zip/enemdu_persona_2022_III_trimestre.csv",
+      "persons": 90007
+    },
+    {
+      "quarter": "2022-Q4",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2022_IV_TRIMESTRE_CSV.zip/enemdu_persona_2022_IV_trimestre.csv",
+      "persons": 87884
+    },
+    {
+      "quarter": "2023-Q1",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2023_I_TRIMESTRE_CSV.zip/enemdu_persona_2023_I_trimestre.csv",
+      "persons": 87399
+    },
+    {
+      "quarter": "2023-Q2",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2023_II_TRIMESTRE_CSV.zip/enemdu_persona_2023_II_trimestre.csv",
+      "persons": 86763
+    },
+    {
+      "quarter": "2023-Q3",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2023_III_TRIMESTRE_CSV.zip/enemdu_persona_2023_III_trimestre.csv",
+      "persons": 85500
+    },
+    {
+      "quarter": "2023-Q4",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2023_IV_TRIMESTRE_CSV.zip/enemdu_persona_2023_lV_trimestre.csv",
+      "persons": 85512
+    },
+    {
+      "quarter": "2024-Q1",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2024_I_TRIMESTRE_CSV.zip/enemdu_persona_2024_l_trimestre.csv",
+      "persons": 85630
+    },
+    {
+      "quarter": "2024-Q2",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2024_II_TRIMESTRE_CSV.zip/enemdu_persona_2024_Il_trimestre.csv",
+      "persons": 85708
+    },
+    {
+      "quarter": "2024-Q3",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2024_III_TRIMESTRE_CSV.zip/enemdu_persona_2024_lll_trimestre.csv",
+      "persons": 86154
+    },
+    {
+      "quarter": "2024-Q4",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2024_IV_TRIMESTRE_CSV.zip/enemdu_persona_2024_IV_trimestre.csv",
+      "persons": 83902
+    },
+    {
+      "quarter": "2025-Q1",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2025_I_TRIMESTRE_CSV.zip/enemdu_persona_2025_I_trimestre.csv",
+      "persons": 84555
+    },
+    {
+      "quarter": "2025-Q2",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2025_II_TRIMESTRE_CSV.zip/enemdu_persona_2025_II_trimestre.csv",
+      "persons": 84067
+    },
+    {
+      "quarter": "2025-Q3",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2025_III_TRIMESTRE_CSV.zip/enemdu_persona_2025_III_trimestre.csv",
+      "persons": 82421
+    },
+    {
+      "quarter": "2025-Q4",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2025_IV_TRIMESTRE_CSV.zip/enemdu_persona_2025_IV_trimestre.csv",
+      "persons": 83743
+    }
+  ],
+  "duplicates": [
+    {
+      "quarter": "2022-Q1",
+      "file": "2_BDD_DATOS_ABIERTOS_ENEMDU_2022_I_TRIMESTRE_CSV.zip/enemdu_persona_2022_I_trimestre.csv",
+      "identical_to_file_already_read": true
+    }
+  ],
+  "quarters_without_household_id": [
+    "2021-Q1"
+  ],
+  "skipped_not_a_quarter": [
+    "2_BDD_DATOS_ABIERTOS_ENEMDU_2026_05_CSV.zip/enemdu_persona_2026_05.csv"
+  ],
+  "quarters_expected": [
+    "2020-Q4",
+    "2021-Q1",
+    "2021-Q2",
+    "2021-Q3",
+    "2021-Q4",
+    "2022-Q1",
+    "2022-Q2",
+    "2022-Q3",
+    "2022-Q4",
+    "2023-Q1",
+    "2023-Q2",
+    "2023-Q3",
+    "2023-Q4",
+    "2024-Q1",
+    "2024-Q2",
+    "2024-Q3",
+    "2024-Q4",
+    "2025-Q1",
+    "2025-Q2",
+    "2025-Q3",
+    "2025-Q4",
+    "2026-Q1"
+  ],
+  "quarters_with_income": [
+    "2021-Q3",
+    "2021-Q4",
+    "2022-Q1",
+    "2022-Q2",
+    "2022-Q3",
+    "2022-Q4",
+    "2023-Q1",
+    "2023-Q2",
+    "2023-Q3",
+    "2023-Q4",
+    "2024-Q1",
+    "2024-Q2",
+    "2024-Q3",
+    "2024-Q4",
+    "2025-Q1",
+    "2025-Q2",
+    "2025-Q3",
+    "2025-Q4"
+  ],
+  "quarters_without_microdata": [
+    "2020-Q4",
+    "2021-Q2",
+    "2026-Q1"
+  ],
+  "low_sample_city_quarters": [],
+  "definitions": {
+    "no_answer_code": 999999,
+    "net_loss_code_counted_as_zero": -1,
+    "min_households_flag": 100
+  },
+  "validation": {
+    "inec_source": "data/raw/inec/labour_tabulados/quarterly/2026_I_trimestre_Tabulados_Mercado_Laboral_CSV.zip",
+    "tolerance_pp": 0.15,
+    "comparisons": 228,
+    "max_abs_diff_pp_all": 1.956,
+    "max_abs_diff_pp_excluding_recalculated": 0.05,
+    "recalculated_quarters": [
+      "2021-Q1"
+    ],
+    "note": "INEC recalculated ENEMDU indicators for Sep 2020 - May 2021. The published 2021-Q1 microdata do not reproduce INEC's tabulados (up to ~2 pp); hypothesis, UNVERIFIED: the public file keeps the original weights. 2021-Q1 has no household id, so it is not used for income anyway."
+  }
+}
