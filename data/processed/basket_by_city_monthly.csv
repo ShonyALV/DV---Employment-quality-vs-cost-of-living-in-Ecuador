@@ -1,1101 +1,1676 @@
-date,City,group,cost_usd
-2020-09-01,Ambato,Clothing,49.16
-2020-09-01,Ambato,Food and beverages,233.69
-2020-09-01,Ambato,Housing,182.3
-2020-09-01,Ambato,Miscellaneous,230.87
-2020-09-01,Cuenca,Clothing,49.99
-2020-09-01,Cuenca,Food and beverages,216.29
-2020-09-01,Cuenca,Housing,228.65
-2020-09-01,Cuenca,Miscellaneous,235.65
-2020-09-01,Guayaquil,Clothing,47.23
-2020-09-01,Guayaquil,Food and beverages,219.76
-2020-09-01,Guayaquil,Housing,196.31
-2020-09-01,Guayaquil,Miscellaneous,264.26
-2020-09-01,Machala,Clothing,51.09
-2020-09-01,Machala,Food and beverages,236.53
-2020-09-01,Machala,Housing,176.2
-2020-09-01,Machala,Miscellaneous,231.2
-2020-09-01,Quito,Clothing,54.25
-2020-09-01,Quito,Food and beverages,234.3
-2020-09-01,Quito,Housing,192.82
-2020-09-01,Quito,Miscellaneous,239.66
-2020-10-01,Ambato,Clothing,50.8
-2020-10-01,Ambato,Food and beverages,235.5
-2020-10-01,Ambato,Housing,180.98
-2020-10-01,Ambato,Miscellaneous,232.49
-2020-10-01,Cuenca,Clothing,49.67
-2020-10-01,Cuenca,Food and beverages,213.79
-2020-10-01,Cuenca,Housing,228.22
-2020-10-01,Cuenca,Miscellaneous,237.32
-2020-10-01,Guayaquil,Clothing,47.45
-2020-10-01,Guayaquil,Food and beverages,221.09
-2020-10-01,Guayaquil,Housing,196.26
-2020-10-01,Guayaquil,Miscellaneous,264.74
-2020-10-01,Machala,Clothing,50.2
-2020-10-01,Machala,Food and beverages,237.0
-2020-10-01,Machala,Housing,176.43
-2020-10-01,Machala,Miscellaneous,233.48
-2020-10-01,Quito,Clothing,55.49
-2020-10-01,Quito,Food and beverages,234.79
-2020-10-01,Quito,Housing,192.08
-2020-10-01,Quito,Miscellaneous,239.17
-2020-11-01,Ambato,Clothing,49.55
-2020-11-01,Ambato,Food and beverages,236.6
-2020-11-01,Ambato,Housing,180.75
-2020-11-01,Ambato,Miscellaneous,233.19
-2020-11-01,Cuenca,Clothing,49.68
-2020-11-01,Cuenca,Food and beverages,214.03
-2020-11-01,Cuenca,Housing,228.22
-2020-11-01,Cuenca,Miscellaneous,235.83
-2020-11-01,Guayaquil,Clothing,47.59
-2020-11-01,Guayaquil,Food and beverages,221.93
-2020-11-01,Guayaquil,Housing,197.2
-2020-11-01,Guayaquil,Miscellaneous,263.37
-2020-11-01,Machala,Clothing,50.55
-2020-11-01,Machala,Food and beverages,237.38
-2020-11-01,Machala,Housing,176.24
-2020-11-01,Machala,Miscellaneous,233.3
-2020-11-01,Quito,Clothing,55.35
-2020-11-01,Quito,Food and beverages,236.18
-2020-11-01,Quito,Housing,191.96
-2020-11-01,Quito,Miscellaneous,236.54
-2020-12-01,Ambato,Clothing,50.01
-2020-12-01,Ambato,Food and beverages,237.69
-2020-12-01,Ambato,Housing,179.41
-2020-12-01,Ambato,Miscellaneous,232.59
-2020-12-01,Cuenca,Clothing,49.58
-2020-12-01,Cuenca,Food and beverages,213.26
-2020-12-01,Cuenca,Housing,227.41
-2020-12-01,Cuenca,Miscellaneous,236.05
-2020-12-01,Guayaquil,Clothing,47.31
-2020-12-01,Guayaquil,Food and beverages,221.42
-2020-12-01,Guayaquil,Housing,197.32
-2020-12-01,Guayaquil,Miscellaneous,264.74
-2020-12-01,Machala,Clothing,50.22
-2020-12-01,Machala,Food and beverages,237.63
-2020-12-01,Machala,Housing,176.99
-2020-12-01,Machala,Miscellaneous,232.17
-2020-12-01,Quito,Clothing,56.3
-2020-12-01,Quito,Food and beverages,235.21
-2020-12-01,Quito,Housing,191.9
-2020-12-01,Quito,Miscellaneous,237.71
-2021-01-01,Ambato,Clothing,51.37
-2021-01-01,Ambato,Food and beverages,239.87
-2021-01-01,Ambato,Housing,179.29
-2021-01-01,Ambato,Miscellaneous,232.24
-2021-01-01,Cuenca,Clothing,49.8
-2021-01-01,Cuenca,Food and beverages,215.9
-2021-01-01,Cuenca,Housing,228.17
-2021-01-01,Cuenca,Miscellaneous,236.77
-2021-01-01,Guayaquil,Clothing,46.47
-2021-01-01,Guayaquil,Food and beverages,222.98
-2021-01-01,Guayaquil,Housing,196.89
-2021-01-01,Guayaquil,Miscellaneous,264.53
-2021-01-01,Machala,Clothing,50.94
-2021-01-01,Machala,Food and beverages,238.9
-2021-01-01,Machala,Housing,177.78
-2021-01-01,Machala,Miscellaneous,232.16
-2021-01-01,Quito,Clothing,56.46
-2021-01-01,Quito,Food and beverages,234.46
-2021-01-01,Quito,Housing,192.06
-2021-01-01,Quito,Miscellaneous,238.4
-2021-02-01,Ambato,Clothing,50.87
-2021-02-01,Ambato,Food and beverages,234.94
-2021-02-01,Ambato,Housing,179.28
-2021-02-01,Ambato,Miscellaneous,231.74
-2021-02-01,Cuenca,Clothing,49.32
-2021-02-01,Cuenca,Food and beverages,217.92
-2021-02-01,Cuenca,Housing,229.68
-2021-02-01,Cuenca,Miscellaneous,237.09
-2021-02-01,Guayaquil,Clothing,47.0
-2021-02-01,Guayaquil,Food and beverages,221.72
-2021-02-01,Guayaquil,Housing,196.6
-2021-02-01,Guayaquil,Miscellaneous,261.77
-2021-02-01,Machala,Clothing,50.47
-2021-02-01,Machala,Food and beverages,240.05
-2021-02-01,Machala,Housing,177.68
-2021-02-01,Machala,Miscellaneous,232.0
-2021-02-01,Quito,Clothing,56.39
-2021-02-01,Quito,Food and beverages,233.28
-2021-02-01,Quito,Housing,191.86
-2021-02-01,Quito,Miscellaneous,238.12
-2021-03-01,Ambato,Clothing,49.85
-2021-03-01,Ambato,Food and beverages,241.4
-2021-03-01,Ambato,Housing,180.27
-2021-03-01,Ambato,Miscellaneous,232.09
-2021-03-01,Cuenca,Clothing,48.74
-2021-03-01,Cuenca,Food and beverages,217.2
-2021-03-01,Cuenca,Housing,229.36
-2021-03-01,Cuenca,Miscellaneous,235.91
-2021-03-01,Guayaquil,Clothing,47.23
-2021-03-01,Guayaquil,Food and beverages,223.24
-2021-03-01,Guayaquil,Housing,197.4
-2021-03-01,Guayaquil,Miscellaneous,258.97
-2021-03-01,Machala,Clothing,50.23
-2021-03-01,Machala,Food and beverages,240.5
-2021-03-01,Machala,Housing,177.83
-2021-03-01,Machala,Miscellaneous,232.3
-2021-03-01,Quito,Clothing,54.91
-2021-03-01,Quito,Food and beverages,233.18
-2021-03-01,Quito,Housing,191.88
-2021-03-01,Quito,Miscellaneous,237.67
-2021-04-01,Ambato,Clothing,49.03
-2021-04-01,Ambato,Food and beverages,242.32
-2021-04-01,Ambato,Housing,180.73
-2021-04-01,Ambato,Miscellaneous,231.21
-2021-04-01,Cuenca,Clothing,48.43
-2021-04-01,Cuenca,Food and beverages,222.85
-2021-04-01,Cuenca,Housing,229.17
-2021-04-01,Cuenca,Miscellaneous,236.09
-2021-04-01,Guayaquil,Clothing,46.79
-2021-04-01,Guayaquil,Food and beverages,222.63
-2021-04-01,Guayaquil,Housing,197.4
-2021-04-01,Guayaquil,Miscellaneous,259.52
-2021-04-01,Machala,Clothing,50.15
-2021-04-01,Machala,Food and beverages,227.68
-2021-04-01,Machala,Housing,177.25
-2021-04-01,Machala,Miscellaneous,235.22
-2021-04-01,Quito,Clothing,54.41
-2021-04-01,Quito,Food and beverages,242.44
-2021-04-01,Quito,Housing,192.33
-2021-04-01,Quito,Miscellaneous,235.87
-2021-05-01,Ambato,Clothing,48.54
-2021-05-01,Ambato,Food and beverages,241.11
-2021-05-01,Ambato,Housing,180.56
-2021-05-01,Ambato,Miscellaneous,232.13
-2021-05-01,Cuenca,Clothing,48.03
-2021-05-01,Cuenca,Food and beverages,224.45
-2021-05-01,Cuenca,Housing,228.83
-2021-05-01,Cuenca,Miscellaneous,235.0
-2021-05-01,Guayaquil,Clothing,46.62
-2021-05-01,Guayaquil,Food and beverages,221.01
-2021-05-01,Guayaquil,Housing,197.0
-2021-05-01,Guayaquil,Miscellaneous,259.78
-2021-05-01,Machala,Clothing,53.21
-2021-05-01,Machala,Food and beverages,229.02
-2021-05-01,Machala,Housing,177.28
-2021-05-01,Machala,Miscellaneous,236.26
-2021-05-01,Quito,Clothing,54.33
-2021-05-01,Quito,Food and beverages,240.54
-2021-05-01,Quito,Housing,191.88
-2021-05-01,Quito,Miscellaneous,235.17
-2021-06-01,Ambato,Clothing,48.63
-2021-06-01,Ambato,Food and beverages,236.85
-2021-06-01,Ambato,Housing,179.99
-2021-06-01,Ambato,Miscellaneous,232.78
-2021-06-01,Cuenca,Clothing,48.95
-2021-06-01,Cuenca,Food and beverages,224.75
-2021-06-01,Cuenca,Housing,228.95
-2021-06-01,Cuenca,Miscellaneous,233.37
-2021-06-01,Guayaquil,Clothing,46.33
-2021-06-01,Guayaquil,Food and beverages,220.72
-2021-06-01,Guayaquil,Housing,197.64
-2021-06-01,Guayaquil,Miscellaneous,257.48
-2021-06-01,Machala,Clothing,52.54
-2021-06-01,Machala,Food and beverages,227.8
-2021-06-01,Machala,Housing,178.37
-2021-06-01,Machala,Miscellaneous,236.3
-2021-06-01,Quito,Clothing,53.94
-2021-06-01,Quito,Food and beverages,240.17
-2021-06-01,Quito,Housing,191.56
-2021-06-01,Quito,Miscellaneous,237.91
-2021-07-01,Ambato,Clothing,48.98
-2021-07-01,Ambato,Food and beverages,241.29
-2021-07-01,Ambato,Housing,180.36
-2021-07-01,Ambato,Miscellaneous,233.34
-2021-07-01,Cuenca,Clothing,48.22
-2021-07-01,Cuenca,Food and beverages,227.71
-2021-07-01,Cuenca,Housing,229.46
-2021-07-01,Cuenca,Miscellaneous,233.86
-2021-07-01,Guayaquil,Clothing,45.98
-2021-07-01,Guayaquil,Food and beverages,223.46
-2021-07-01,Guayaquil,Housing,197.3
-2021-07-01,Guayaquil,Miscellaneous,258.69
-2021-07-01,Machala,Clothing,50.07
-2021-07-01,Machala,Food and beverages,223.45
-2021-07-01,Machala,Housing,177.92
-2021-07-01,Machala,Miscellaneous,237.08
-2021-07-01,Quito,Clothing,54.65
-2021-07-01,Quito,Food and beverages,244.11
-2021-07-01,Quito,Housing,191.6
-2021-07-01,Quito,Miscellaneous,238.56
-2021-08-01,Ambato,Clothing,48.91
-2021-08-01,Ambato,Food and beverages,242.21
-2021-08-01,Ambato,Housing,180.6
-2021-08-01,Ambato,Miscellaneous,233.14
-2021-08-01,Cuenca,Clothing,49.01
-2021-08-01,Cuenca,Food and beverages,229.08
-2021-08-01,Cuenca,Housing,229.75
-2021-08-01,Cuenca,Miscellaneous,233.3
-2021-08-01,Guayaquil,Clothing,46.78
-2021-08-01,Guayaquil,Food and beverages,226.43
-2021-08-01,Guayaquil,Housing,198.08
-2021-08-01,Guayaquil,Miscellaneous,259.07
-2021-08-01,Machala,Clothing,51.0
-2021-08-01,Machala,Food and beverages,222.09
-2021-08-01,Machala,Housing,177.88
-2021-08-01,Machala,Miscellaneous,236.42
-2021-08-01,Quito,Clothing,54.41
-2021-08-01,Quito,Food and beverages,244.74
-2021-08-01,Quito,Housing,191.83
-2021-08-01,Quito,Miscellaneous,239.46
-2021-09-01,Ambato,Clothing,48.88
-2021-09-01,Ambato,Food and beverages,242.94
-2021-09-01,Ambato,Housing,181.31
-2021-09-01,Ambato,Miscellaneous,233.36
-2021-09-01,Cuenca,Clothing,48.63
-2021-09-01,Cuenca,Food and beverages,227.39
-2021-09-01,Cuenca,Housing,229.36
-2021-09-01,Cuenca,Miscellaneous,234.61
-2021-09-01,Guayaquil,Clothing,47.06
-2021-09-01,Guayaquil,Food and beverages,225.98
-2021-09-01,Guayaquil,Housing,197.76
-2021-09-01,Guayaquil,Miscellaneous,258.17
-2021-09-01,Machala,Clothing,50.26
-2021-09-01,Machala,Food and beverages,221.39
-2021-09-01,Machala,Housing,178.25
-2021-09-01,Machala,Miscellaneous,242.71
-2021-09-01,Quito,Clothing,54.48
-2021-09-01,Quito,Food and beverages,244.13
-2021-09-01,Quito,Housing,191.65
-2021-09-01,Quito,Miscellaneous,239.0
-2021-10-01,Ambato,Clothing,48.52
-2021-10-01,Ambato,Food and beverages,239.2
-2021-10-01,Ambato,Housing,182.54
-2021-10-01,Ambato,Miscellaneous,233.35
-2021-10-01,Cuenca,Clothing,49.16
-2021-10-01,Cuenca,Food and beverages,227.34
-2021-10-01,Cuenca,Housing,228.59
-2021-10-01,Cuenca,Miscellaneous,236.12
-2021-10-01,Guayaquil,Clothing,46.72
-2021-10-01,Guayaquil,Food and beverages,227.57
-2021-10-01,Guayaquil,Housing,197.58
-2021-10-01,Guayaquil,Miscellaneous,262.25
-2021-10-01,Machala,Clothing,49.9
-2021-10-01,Machala,Food and beverages,220.99
-2021-10-01,Machala,Housing,178.74
-2021-10-01,Machala,Miscellaneous,240.37
-2021-10-01,Quito,Clothing,53.59
-2021-10-01,Quito,Food and beverages,243.08
-2021-10-01,Quito,Housing,191.84
-2021-10-01,Quito,Miscellaneous,239.86
-2021-11-01,Ambato,Clothing,47.43
-2021-11-01,Ambato,Food and beverages,240.62
-2021-11-01,Ambato,Housing,182.48
-2021-11-01,Ambato,Miscellaneous,233.99
-2021-11-01,Cuenca,Clothing,48.94
-2021-11-01,Cuenca,Food and beverages,229.0
-2021-11-01,Cuenca,Housing,229.43
-2021-11-01,Cuenca,Miscellaneous,238.18
-2021-11-01,Guayaquil,Clothing,46.44
-2021-11-01,Guayaquil,Food and beverages,228.36
-2021-11-01,Guayaquil,Housing,197.74
-2021-11-01,Guayaquil,Miscellaneous,262.64
-2021-11-01,Machala,Clothing,50.42
-2021-11-01,Machala,Food and beverages,223.94
-2021-11-01,Machala,Housing,181.95
-2021-11-01,Machala,Miscellaneous,243.83
-2021-11-01,Quito,Clothing,53.16
-2021-11-01,Quito,Food and beverages,247.78
-2021-11-01,Quito,Housing,191.18
-2021-11-01,Quito,Miscellaneous,243.46
-2021-12-01,Ambato,Clothing,49.52
-2021-12-01,Ambato,Food and beverages,245.91
-2021-12-01,Ambato,Housing,183.14
-2021-12-01,Ambato,Miscellaneous,235.09
-2021-12-01,Cuenca,Clothing,50.02
-2021-12-01,Cuenca,Food and beverages,230.53
-2021-12-01,Cuenca,Housing,229.93
-2021-12-01,Cuenca,Miscellaneous,238.99
-2021-12-01,Guayaquil,Clothing,46.57
-2021-12-01,Guayaquil,Food and beverages,230.11
-2021-12-01,Guayaquil,Housing,197.22
-2021-12-01,Guayaquil,Miscellaneous,264.47
-2021-12-01,Machala,Clothing,51.13
-2021-12-01,Machala,Food and beverages,224.57
-2021-12-01,Machala,Housing,181.51
-2021-12-01,Machala,Miscellaneous,243.37
-2021-12-01,Quito,Clothing,52.95
-2021-12-01,Quito,Food and beverages,248.09
-2021-12-01,Quito,Housing,191.12
-2021-12-01,Quito,Miscellaneous,244.35
-2022-01-01,Ambato,Clothing,49.15
-2022-01-01,Ambato,Food and beverages,248.06
-2022-01-01,Ambato,Housing,183.58
-2022-01-01,Ambato,Miscellaneous,233.07
-2022-01-01,Cuenca,Clothing,49.25
-2022-01-01,Cuenca,Food and beverages,233.55
-2022-01-01,Cuenca,Housing,229.9
-2022-01-01,Cuenca,Miscellaneous,239.33
-2022-01-01,Guayaquil,Clothing,46.91
-2022-01-01,Guayaquil,Food and beverages,235.94
-2022-01-01,Guayaquil,Housing,197.91
-2022-01-01,Guayaquil,Miscellaneous,268.28
-2022-01-01,Machala,Clothing,51.21
-2022-01-01,Machala,Food and beverages,232.68
-2022-01-01,Machala,Housing,181.09
-2022-01-01,Machala,Miscellaneous,245.33
-2022-01-01,Quito,Clothing,53.47
-2022-01-01,Quito,Food and beverages,250.37
-2022-01-01,Quito,Housing,191.27
-2022-01-01,Quito,Miscellaneous,245.54
-2022-02-01,Ambato,Clothing,49.56
-2022-02-01,Ambato,Food and beverages,250.62
-2022-02-01,Ambato,Housing,183.16
-2022-02-01,Ambato,Miscellaneous,234.6
-2022-02-01,Cuenca,Clothing,49.93
-2022-02-01,Cuenca,Food and beverages,233.5
-2022-02-01,Cuenca,Housing,231.61
-2022-02-01,Cuenca,Miscellaneous,238.59
-2022-02-01,Guayaquil,Clothing,47.24
-2022-02-01,Guayaquil,Food and beverages,235.98
-2022-02-01,Guayaquil,Housing,198.18
-2022-02-01,Guayaquil,Miscellaneous,265.15
-2022-02-01,Machala,Clothing,52.83
-2022-02-01,Machala,Food and beverages,230.31
-2022-02-01,Machala,Housing,182.03
-2022-02-01,Machala,Miscellaneous,244.2
-2022-02-01,Quito,Clothing,53.86
-2022-02-01,Quito,Food and beverages,250.69
-2022-02-01,Quito,Housing,191.24
-2022-02-01,Quito,Miscellaneous,246.36
-2022-03-01,Ambato,Clothing,50.12
-2022-03-01,Ambato,Food and beverages,247.72
-2022-03-01,Ambato,Housing,182.47
-2022-03-01,Ambato,Miscellaneous,237.09
-2022-03-01,Cuenca,Clothing,49.77
-2022-03-01,Cuenca,Food and beverages,236.89
-2022-03-01,Cuenca,Housing,232.05
-2022-03-01,Cuenca,Miscellaneous,238.08
-2022-03-01,Guayaquil,Clothing,48.05
-2022-03-01,Guayaquil,Food and beverages,234.77
-2022-03-01,Guayaquil,Housing,198.62
-2022-03-01,Guayaquil,Miscellaneous,265.33
-2022-03-01,Machala,Clothing,55.37
-2022-03-01,Machala,Food and beverages,231.26
-2022-03-01,Machala,Housing,180.72
-2022-03-01,Machala,Miscellaneous,237.96
-2022-03-01,Quito,Clothing,53.78
-2022-03-01,Quito,Food and beverages,249.7
-2022-03-01,Quito,Housing,192.0
-2022-03-01,Quito,Miscellaneous,246.1
-2022-04-01,Ambato,Clothing,50.53
-2022-04-01,Ambato,Food and beverages,250.74
-2022-04-01,Ambato,Housing,181.62
-2022-04-01,Ambato,Miscellaneous,237.66
-2022-04-01,Cuenca,Clothing,49.75
-2022-04-01,Cuenca,Food and beverages,239.13
-2022-04-01,Cuenca,Housing,233.92
-2022-04-01,Cuenca,Miscellaneous,237.78
-2022-04-01,Guayaquil,Clothing,48.82
-2022-04-01,Guayaquil,Food and beverages,239.38
-2022-04-01,Guayaquil,Housing,199.04
-2022-04-01,Guayaquil,Miscellaneous,268.52
-2022-04-01,Machala,Clothing,53.24
-2022-04-01,Machala,Food and beverages,234.63
-2022-04-01,Machala,Housing,183.59
-2022-04-01,Machala,Miscellaneous,242.11
-2022-04-01,Quito,Clothing,54.13
-2022-04-01,Quito,Food and beverages,250.59
-2022-04-01,Quito,Housing,192.27
-2022-04-01,Quito,Miscellaneous,246.75
-2022-05-01,Ambato,Clothing,52.67
-2022-05-01,Ambato,Food and beverages,258.44
-2022-05-01,Ambato,Housing,181.76
-2022-05-01,Ambato,Miscellaneous,237.87
-2022-05-01,Cuenca,Clothing,50.18
-2022-05-01,Cuenca,Food and beverages,241.83
-2022-05-01,Cuenca,Housing,236.29
-2022-05-01,Cuenca,Miscellaneous,237.71
-2022-05-01,Guayaquil,Clothing,48.65
-2022-05-01,Guayaquil,Food and beverages,241.3
-2022-05-01,Guayaquil,Housing,199.58
-2022-05-01,Guayaquil,Miscellaneous,267.09
-2022-05-01,Machala,Clothing,52.46
-2022-05-01,Machala,Food and beverages,238.25
-2022-05-01,Machala,Housing,182.6
-2022-05-01,Machala,Miscellaneous,245.84
-2022-05-01,Quito,Clothing,53.98
-2022-05-01,Quito,Food and beverages,254.51
-2022-05-01,Quito,Housing,193.55
-2022-05-01,Quito,Miscellaneous,245.74
-2022-06-01,Ambato,Clothing,52.65
-2022-06-01,Ambato,Food and beverages,263.49
-2022-06-01,Ambato,Housing,181.91
-2022-06-01,Ambato,Miscellaneous,250.76
-2022-06-01,Cuenca,Clothing,50.85
-2022-06-01,Cuenca,Food and beverages,245.27
-2022-06-01,Cuenca,Housing,236.04
-2022-06-01,Cuenca,Miscellaneous,243.16
-2022-06-01,Guayaquil,Clothing,48.39
-2022-06-01,Guayaquil,Food and beverages,248.52
-2022-06-01,Guayaquil,Housing,200.39
-2022-06-01,Guayaquil,Miscellaneous,277.62
-2022-06-01,Machala,Clothing,57.2
-2022-06-01,Machala,Food and beverages,243.79
-2022-06-01,Machala,Housing,183.12
-2022-06-01,Machala,Miscellaneous,253.04
-2022-06-01,Quito,Clothing,54.68
-2022-06-01,Quito,Food and beverages,259.5
-2022-06-01,Quito,Housing,193.61
-2022-06-01,Quito,Miscellaneous,256.7
-2022-07-01,Ambato,Clothing,52.82
-2022-07-01,Ambato,Food and beverages,261.18
-2022-07-01,Ambato,Housing,183.0
-2022-07-01,Ambato,Miscellaneous,252.87
-2022-07-01,Cuenca,Clothing,51.68
-2022-07-01,Cuenca,Food and beverages,248.55
-2022-07-01,Cuenca,Housing,237.21
-2022-07-01,Cuenca,Miscellaneous,247.6
-2022-07-01,Guayaquil,Clothing,48.3
-2022-07-01,Guayaquil,Food and beverages,246.57
-2022-07-01,Guayaquil,Housing,201.37
-2022-07-01,Guayaquil,Miscellaneous,277.13
-2022-07-01,Machala,Clothing,55.77
-2022-07-01,Machala,Food and beverages,242.1
-2022-07-01,Machala,Housing,182.42
-2022-07-01,Machala,Miscellaneous,256.42
-2022-07-01,Quito,Clothing,54.81
-2022-07-01,Quito,Food and beverages,261.94
-2022-07-01,Quito,Housing,194.0
-2022-07-01,Quito,Miscellaneous,257.89
-2022-08-01,Ambato,Clothing,53.13
-2022-08-01,Ambato,Food and beverages,261.35
-2022-08-01,Ambato,Housing,184.63
-2022-08-01,Ambato,Miscellaneous,248.61
-2022-08-01,Cuenca,Clothing,52.0
-2022-08-01,Cuenca,Food and beverages,244.9
-2022-08-01,Cuenca,Housing,237.89
-2022-08-01,Cuenca,Miscellaneous,246.99
-2022-08-01,Guayaquil,Clothing,48.15
-2022-08-01,Guayaquil,Food and beverages,246.15
-2022-08-01,Guayaquil,Housing,201.25
-2022-08-01,Guayaquil,Miscellaneous,275.28
-2022-08-01,Machala,Clothing,54.78
-2022-08-01,Machala,Food and beverages,241.39
-2022-08-01,Machala,Housing,182.03
-2022-08-01,Machala,Miscellaneous,258.56
-2022-08-01,Quito,Clothing,54.83
-2022-08-01,Quito,Food and beverages,265.87
-2022-08-01,Quito,Housing,193.7
-2022-08-01,Quito,Miscellaneous,257.75
-2022-09-01,Ambato,Clothing,53.93
-2022-09-01,Ambato,Food and beverages,265.35
-2022-09-01,Ambato,Housing,184.44
-2022-09-01,Ambato,Miscellaneous,253.57
-2022-09-01,Cuenca,Clothing,52.31
-2022-09-01,Cuenca,Food and beverages,246.34
-2022-09-01,Cuenca,Housing,239.65
-2022-09-01,Cuenca,Miscellaneous,247.45
-2022-09-01,Guayaquil,Clothing,48.59
-2022-09-01,Guayaquil,Food and beverages,245.74
-2022-09-01,Guayaquil,Housing,202.06
-2022-09-01,Guayaquil,Miscellaneous,276.25
-2022-09-01,Machala,Clothing,54.7
-2022-09-01,Machala,Food and beverages,243.36
-2022-09-01,Machala,Housing,182.08
-2022-09-01,Machala,Miscellaneous,260.05
-2022-09-01,Quito,Clothing,61.52
-2022-09-01,Quito,Food and beverages,267.48
-2022-09-01,Quito,Housing,193.7
-2022-09-01,Quito,Miscellaneous,259.66
-2022-10-01,Ambato,Clothing,54.49
-2022-10-01,Ambato,Food and beverages,266.19
-2022-10-01,Ambato,Housing,183.88
-2022-10-01,Ambato,Miscellaneous,256.13
-2022-10-01,Cuenca,Clothing,52.35
-2022-10-01,Cuenca,Food and beverages,246.03
-2022-10-01,Cuenca,Housing,239.93
-2022-10-01,Cuenca,Miscellaneous,246.04
-2022-10-01,Guayaquil,Clothing,47.87
-2022-10-01,Guayaquil,Food and beverages,243.89
-2022-10-01,Guayaquil,Housing,202.46
-2022-10-01,Guayaquil,Miscellaneous,277.75
-2022-10-01,Machala,Clothing,53.93
-2022-10-01,Machala,Food and beverages,242.27
-2022-10-01,Machala,Housing,182.4
-2022-10-01,Machala,Miscellaneous,255.45
-2022-10-01,Quito,Clothing,62.07
-2022-10-01,Quito,Food and beverages,269.59
-2022-10-01,Quito,Housing,194.0
-2022-10-01,Quito,Miscellaneous,261.34
-2022-12-01,Ambato,Clothing,53.56
-2022-12-01,Ambato,Food and beverages,264.62
-2022-12-01,Ambato,Housing,183.07
-2022-12-01,Ambato,Miscellaneous,255.53
-2022-12-01,Cuenca,Clothing,52.92
-2022-12-01,Cuenca,Food and beverages,245.62
-2022-12-01,Cuenca,Housing,240.32
-2022-12-01,Cuenca,Miscellaneous,253.87
-2022-12-01,Guayaquil,Clothing,47.68
-2022-12-01,Guayaquil,Food and beverages,247.08
-2022-12-01,Guayaquil,Housing,202.95
-2022-12-01,Guayaquil,Miscellaneous,278.26
-2022-12-01,Machala,Clothing,53.81
-2022-12-01,Machala,Food and beverages,245.72
-2022-12-01,Machala,Housing,182.91
-2022-12-01,Machala,Miscellaneous,258.14
-2022-12-01,Quito,Clothing,61.48
-2022-12-01,Quito,Food and beverages,269.59
-2022-12-01,Quito,Housing,194.4
-2022-12-01,Quito,Miscellaneous,266.89
-2024-01-01,Ambato,Clothing,51.91
-2024-01-01,Ambato,Food and beverages,274.06
-2024-01-01,Ambato,Housing,189.38
-2024-01-01,Ambato,Miscellaneous,266.69
-2024-01-01,Cuenca,Clothing,54.51
-2024-01-01,Cuenca,Food and beverages,262.07
-2024-01-01,Cuenca,Housing,243.17
-2024-01-01,Cuenca,Miscellaneous,262.13
-2024-01-01,Guayaquil,Clothing,50.0
-2024-01-01,Guayaquil,Food and beverages,258.25
-2024-01-01,Guayaquil,Housing,206.7
-2024-01-01,Guayaquil,Miscellaneous,289.96
-2024-01-01,Machala,Clothing,50.7
-2024-01-01,Machala,Food and beverages,252.05
-2024-01-01,Machala,Housing,184.37
-2024-01-01,Machala,Miscellaneous,269.65
-2024-01-01,Quito,Clothing,62.17
-2024-01-01,Quito,Food and beverages,289.36
-2024-01-01,Quito,Housing,194.99
-2024-01-01,Quito,Miscellaneous,287.45
-2024-02-01,Ambato,Clothing,51.85
-2024-02-01,Ambato,Food and beverages,277.17
-2024-02-01,Ambato,Housing,189.27
-2024-02-01,Ambato,Miscellaneous,268.3
-2024-02-01,Cuenca,Clothing,54.5
-2024-02-01,Cuenca,Food and beverages,262.75
-2024-02-01,Cuenca,Housing,243.95
-2024-02-01,Cuenca,Miscellaneous,263.68
-2024-02-01,Guayaquil,Clothing,49.88
-2024-02-01,Guayaquil,Food and beverages,257.71
-2024-02-01,Guayaquil,Housing,206.78
-2024-02-01,Guayaquil,Miscellaneous,288.46
-2024-02-01,Machala,Clothing,51.46
-2024-02-01,Machala,Food and beverages,246.76
-2024-02-01,Machala,Housing,184.82
-2024-02-01,Machala,Miscellaneous,270.22
-2024-02-01,Quito,Clothing,62.29
-2024-02-01,Quito,Food and beverages,295.69
-2024-02-01,Quito,Housing,194.97
-2024-02-01,Quito,Miscellaneous,285.17
-2024-03-01,Ambato,Clothing,51.48
-2024-03-01,Ambato,Food and beverages,275.47
-2024-03-01,Ambato,Housing,189.2
-2024-03-01,Ambato,Miscellaneous,269.71
-2024-03-01,Cuenca,Clothing,55.41
-2024-03-01,Cuenca,Food and beverages,261.96
-2024-03-01,Cuenca,Housing,244.17
-2024-03-01,Cuenca,Miscellaneous,271.85
-2024-03-01,Guayaquil,Clothing,49.31
-2024-03-01,Guayaquil,Food and beverages,258.4
-2024-03-01,Guayaquil,Housing,205.86
-2024-03-01,Guayaquil,Miscellaneous,294.11
-2024-03-01,Machala,Clothing,51.9
-2024-03-01,Machala,Food and beverages,249.93
-2024-03-01,Machala,Housing,185.13
-2024-03-01,Machala,Miscellaneous,271.32
-2024-03-01,Quito,Clothing,62.66
-2024-03-01,Quito,Food and beverages,289.1
-2024-03-01,Quito,Housing,195.1
-2024-03-01,Quito,Miscellaneous,284.05
-2024-04-01,Ambato,Clothing,52.69
-2024-04-01,Ambato,Food and beverages,269.97
-2024-04-01,Ambato,Housing,188.54
-2024-04-01,Ambato,Miscellaneous,271.68
-2024-04-01,Cuenca,Clothing,55.79
-2024-04-01,Cuenca,Food and beverages,261.99
-2024-04-01,Cuenca,Housing,246.7
-2024-04-01,Cuenca,Miscellaneous,263.99
-2024-04-01,Guayaquil,Clothing,50.33
-2024-04-01,Guayaquil,Food and beverages,258.31
-2024-04-01,Guayaquil,Housing,206.49
-2024-04-01,Guayaquil,Miscellaneous,296.75
-2024-04-01,Machala,Clothing,53.28
-2024-04-01,Machala,Food and beverages,253.75
-2024-04-01,Machala,Housing,185.55
-2024-04-01,Machala,Miscellaneous,275.69
-2024-04-01,Quito,Clothing,63.92
-2024-04-01,Quito,Food and beverages,287.52
-2024-04-01,Quito,Housing,195.48
-2024-04-01,Quito,Miscellaneous,282.13
-2024-05-01,Ambato,Clothing,52.43
-2024-05-01,Ambato,Food and beverages,270.1
-2024-05-01,Ambato,Housing,187.35
-2024-05-01,Ambato,Miscellaneous,272.84
-2024-05-01,Cuenca,Clothing,55.81
-2024-05-01,Cuenca,Food and beverages,263.27
-2024-05-01,Cuenca,Housing,246.88
-2024-05-01,Cuenca,Miscellaneous,266.04
-2024-05-01,Guayaquil,Clothing,50.44
-2024-05-01,Guayaquil,Food and beverages,258.4
-2024-05-01,Guayaquil,Housing,206.31
-2024-05-01,Guayaquil,Miscellaneous,299.36
-2024-05-01,Machala,Clothing,52.96
-2024-05-01,Machala,Food and beverages,253.67
-2024-05-01,Machala,Housing,185.61
-2024-05-01,Machala,Miscellaneous,277.7
-2024-05-01,Quito,Clothing,64.0
-2024-05-01,Quito,Food and beverages,284.53
-2024-05-01,Quito,Housing,195.6
-2024-05-01,Quito,Miscellaneous,282.7
-2024-06-01,Ambato,Clothing,52.74
-2024-06-01,Ambato,Food and beverages,268.89
-2024-06-01,Ambato,Housing,182.06
-2024-06-01,Ambato,Miscellaneous,273.8
-2024-06-01,Cuenca,Clothing,55.94
-2024-06-01,Cuenca,Food and beverages,263.18
-2024-06-01,Cuenca,Housing,242.72
-2024-06-01,Cuenca,Miscellaneous,273.11
-2024-06-01,Guayaquil,Clothing,51.03
-2024-06-01,Guayaquil,Food and beverages,254.55
-2024-06-01,Guayaquil,Housing,202.63
-2024-06-01,Guayaquil,Miscellaneous,296.47
-2024-06-01,Machala,Clothing,53.06
-2024-06-01,Machala,Food and beverages,252.82
-2024-06-01,Machala,Housing,180.6
-2024-06-01,Machala,Miscellaneous,276.25
-2024-06-01,Quito,Clothing,64.73
-2024-06-01,Quito,Food and beverages,280.35
-2024-06-01,Quito,Housing,190.78
-2024-06-01,Quito,Miscellaneous,278.8
-2024-07-01,Ambato,Clothing,52.03
-2024-07-01,Ambato,Food and beverages,265.67
-2024-07-01,Ambato,Housing,187.18
-2024-07-01,Ambato,Miscellaneous,273.19
-2024-07-01,Cuenca,Clothing,56.06
-2024-07-01,Cuenca,Food and beverages,260.97
-2024-07-01,Cuenca,Housing,249.02
-2024-07-01,Cuenca,Miscellaneous,274.19
-2024-07-01,Guayaquil,Clothing,50.05
-2024-07-01,Guayaquil,Food and beverages,255.88
-2024-07-01,Guayaquil,Housing,206.93
-2024-07-01,Guayaquil,Miscellaneous,301.05
-2024-07-01,Machala,Clothing,52.49
-2024-07-01,Machala,Food and beverages,255.69
-2024-07-01,Machala,Housing,186.07
-2024-07-01,Machala,Miscellaneous,276.82
-2024-07-01,Quito,Clothing,64.87
-2024-07-01,Quito,Food and beverages,281.03
-2024-07-01,Quito,Housing,196.0
-2024-07-01,Quito,Miscellaneous,282.73
-2024-08-01,Ambato,Clothing,51.95
-2024-08-01,Ambato,Food and beverages,265.64
-2024-08-01,Ambato,Housing,187.2
-2024-08-01,Ambato,Miscellaneous,277.95
-2024-08-01,Cuenca,Clothing,56.18
-2024-08-01,Cuenca,Food and beverages,260.68
-2024-08-01,Cuenca,Housing,249.97
-2024-08-01,Cuenca,Miscellaneous,269.89
-2024-08-01,Guayaquil,Clothing,50.69
-2024-08-01,Guayaquil,Food and beverages,253.33
-2024-08-01,Guayaquil,Housing,206.73
-2024-08-01,Guayaquil,Miscellaneous,300.51
-2024-08-01,Machala,Clothing,54.38
-2024-08-01,Machala,Food and beverages,256.49
-2024-08-01,Machala,Housing,185.71
-2024-08-01,Machala,Miscellaneous,280.91
-2024-08-01,Quito,Clothing,64.06
-2024-08-01,Quito,Food and beverages,286.66
-2024-08-01,Quito,Housing,195.65
-2024-08-01,Quito,Miscellaneous,282.47
-2024-09-01,Ambato,Clothing,51.78
-2024-09-01,Ambato,Food and beverages,270.52
-2024-09-01,Ambato,Housing,188.42
-2024-09-01,Ambato,Miscellaneous,278.32
-2024-09-01,Cuenca,Clothing,55.69
-2024-09-01,Cuenca,Food and beverages,260.25
-2024-09-01,Cuenca,Housing,249.81
-2024-09-01,Cuenca,Miscellaneous,275.69
-2024-09-01,Guayaquil,Clothing,51.12
-2024-09-01,Guayaquil,Food and beverages,257.75
-2024-09-01,Guayaquil,Housing,208.24
-2024-09-01,Guayaquil,Miscellaneous,300.97
-2024-09-01,Machala,Clothing,53.76
-2024-09-01,Machala,Food and beverages,257.97
-2024-09-01,Machala,Housing,186.04
-2024-09-01,Machala,Miscellaneous,282.31
-2024-09-01,Quito,Clothing,64.14
-2024-09-01,Quito,Food and beverages,292.16
-2024-09-01,Quito,Housing,195.59
-2024-09-01,Quito,Miscellaneous,285.63
-2024-10-01,Ambato,Clothing,51.14
-2024-10-01,Ambato,Food and beverages,270.95
-2024-10-01,Ambato,Housing,189.4
-2024-10-01,Ambato,Miscellaneous,289.7
-2024-10-01,Cuenca,Clothing,55.74
-2024-10-01,Cuenca,Food and beverages,261.09
-2024-10-01,Cuenca,Housing,250.43
-2024-10-01,Cuenca,Miscellaneous,272.51
-2024-10-01,Guayaquil,Clothing,49.92
-2024-10-01,Guayaquil,Food and beverages,256.84
-2024-10-01,Guayaquil,Housing,208.83
-2024-10-01,Guayaquil,Miscellaneous,300.73
-2024-10-01,Machala,Clothing,53.87
-2024-10-01,Machala,Food and beverages,259.07
-2024-10-01,Machala,Housing,186.08
-2024-10-01,Machala,Miscellaneous,283.01
-2024-10-01,Quito,Clothing,63.67
-2024-10-01,Quito,Food and beverages,290.84
-2024-10-01,Quito,Housing,195.57
-2024-10-01,Quito,Miscellaneous,285.6
-2024-11-01,Ambato,Clothing,51.47
-2024-11-01,Ambato,Food and beverages,270.1
-2024-11-01,Ambato,Housing,189.51
-2024-11-01,Ambato,Miscellaneous,280.96
-2024-11-01,Cuenca,Clothing,55.76
-2024-11-01,Cuenca,Food and beverages,259.28
-2024-11-01,Cuenca,Housing,251.33
-2024-11-01,Cuenca,Miscellaneous,273.12
-2024-11-01,Guayaquil,Clothing,49.14
-2024-11-01,Guayaquil,Food and beverages,256.36
-2024-11-01,Guayaquil,Housing,209.17
-2024-11-01,Guayaquil,Miscellaneous,300.19
-2024-11-01,Machala,Clothing,53.85
-2024-11-01,Machala,Food and beverages,259.64
-2024-11-01,Machala,Housing,186.32
-2024-11-01,Machala,Miscellaneous,283.68
-2024-11-01,Quito,Clothing,62.88
-2024-11-01,Quito,Food and beverages,289.49
-2024-11-01,Quito,Housing,195.83
-2024-11-01,Quito,Miscellaneous,291.5
-2024-12-01,Ambato,Clothing,50.79
-2024-12-01,Ambato,Food and beverages,269.75
-2024-12-01,Ambato,Housing,178.57
-2024-12-01,Ambato,Miscellaneous,280.44
-2024-12-01,Cuenca,Clothing,56.19
-2024-12-01,Cuenca,Food and beverages,259.5
-2024-12-01,Cuenca,Housing,241.65
-2024-12-01,Cuenca,Miscellaneous,276.69
-2024-12-01,Guayaquil,Clothing,50.27
-2024-12-01,Guayaquil,Food and beverages,257.75
-2024-12-01,Guayaquil,Housing,201.31
-2024-12-01,Guayaquil,Miscellaneous,298.12
-2024-12-01,Machala,Clothing,54.49
-2024-12-01,Machala,Food and beverages,257.07
-2024-12-01,Machala,Housing,175.88
-2024-12-01,Machala,Miscellaneous,282.37
-2024-12-01,Quito,Clothing,62.99
-2024-12-01,Quito,Food and beverages,284.61
-2024-12-01,Quito,Housing,195.7
-2024-12-01,Quito,Miscellaneous,303.07
-2025-01-01,Ambato,Clothing,50.32
-2025-01-01,Ambato,Food and beverages,272.96
-2025-01-01,Ambato,Housing,179.02
-2025-01-01,Ambato,Miscellaneous,280.83
-2025-01-01,Cuenca,Clothing,56.57
-2025-01-01,Cuenca,Food and beverages,262.59
-2025-01-01,Cuenca,Housing,241.77
-2025-01-01,Cuenca,Miscellaneous,275.13
-2025-01-01,Guayaquil,Clothing,51.29
-2025-01-01,Guayaquil,Food and beverages,258.88
-2025-01-01,Guayaquil,Housing,202.19
-2025-01-01,Guayaquil,Miscellaneous,300.49
-2025-01-01,Machala,Clothing,55.83
-2025-01-01,Machala,Food and beverages,252.06
-2025-01-01,Machala,Housing,176.22
-2025-01-01,Machala,Miscellaneous,283.78
-2025-01-01,Quito,Clothing,61.35
-2025-01-01,Quito,Food and beverages,284.62
-2025-01-01,Quito,Housing,191.76
-2025-01-01,Quito,Miscellaneous,303.37
-2025-02-01,Ambato,Clothing,51.0
-2025-02-01,Ambato,Food and beverages,269.3
-2025-02-01,Ambato,Housing,179.12
-2025-02-01,Ambato,Miscellaneous,280.96
-2025-02-01,Cuenca,Clothing,56.32
-2025-02-01,Cuenca,Food and beverages,264.45
-2025-02-01,Cuenca,Housing,242.47
-2025-02-01,Cuenca,Miscellaneous,278.26
-2025-02-01,Guayaquil,Clothing,51.01
-2025-02-01,Guayaquil,Food and beverages,259.7
-2025-02-01,Guayaquil,Housing,203.06
-2025-02-01,Guayaquil,Miscellaneous,306.03
-2025-02-01,Machala,Clothing,55.87
-2025-02-01,Machala,Food and beverages,255.02
-2025-02-01,Machala,Housing,176.53
-2025-02-01,Machala,Miscellaneous,279.76
-2025-02-01,Quito,Clothing,60.87
-2025-02-01,Quito,Food and beverages,280.83
-2025-02-01,Quito,Housing,192.32
-2025-02-01,Quito,Miscellaneous,289.41
-2025-03-01,Ambato,Clothing,52.82
-2025-03-01,Ambato,Food and beverages,267.97
-2025-03-01,Ambato,Housing,179.15
-2025-03-01,Ambato,Miscellaneous,285.11
-2025-03-01,Cuenca,Clothing,56.19
-2025-03-01,Cuenca,Food and beverages,263.83
-2025-03-01,Cuenca,Housing,243.24
-2025-03-01,Cuenca,Miscellaneous,278.94
-2025-03-01,Guayaquil,Clothing,51.28
-2025-03-01,Guayaquil,Food and beverages,257.06
-2025-03-01,Guayaquil,Housing,203.48
-2025-03-01,Guayaquil,Miscellaneous,307.83
-2025-03-01,Machala,Clothing,55.79
-2025-03-01,Machala,Food and beverages,259.88
-2025-03-01,Machala,Housing,176.53
-2025-03-01,Machala,Miscellaneous,280.17
-2025-03-01,Quito,Clothing,61.04
-2025-03-01,Quito,Food and beverages,285.37
-2025-03-01,Quito,Housing,192.67
-2025-03-01,Quito,Miscellaneous,287.2
-2025-04-01,Ambato,Clothing,53.01
-2025-04-01,Ambato,Food and beverages,264.43
-2025-04-01,Ambato,Housing,191.3
-2025-04-01,Ambato,Miscellaneous,283.88
-2025-04-01,Cuenca,Clothing,56.21
-2025-04-01,Cuenca,Food and beverages,263.85
-2025-04-01,Cuenca,Housing,244.04
-2025-04-01,Cuenca,Miscellaneous,281.43
-2025-04-01,Guayaquil,Clothing,52.0
-2025-04-01,Guayaquil,Food and beverages,256.05
-2025-04-01,Guayaquil,Housing,203.94
-2025-04-01,Guayaquil,Miscellaneous,307.59
-2025-04-01,Machala,Clothing,56.26
-2025-04-01,Machala,Food and beverages,259.01
-2025-04-01,Machala,Housing,177.05
-2025-04-01,Machala,Miscellaneous,284.09
-2025-04-01,Quito,Clothing,60.99
-2025-04-01,Quito,Food and beverages,284.49
-2025-04-01,Quito,Housing,200.96
-2025-04-01,Quito,Miscellaneous,286.94
-2025-05-01,Ambato,Clothing,52.71
-2025-05-01,Ambato,Food and beverages,262.48
-2025-05-01,Ambato,Housing,191.56
-2025-05-01,Ambato,Miscellaneous,286.43
-2025-05-01,Cuenca,Clothing,56.5
-2025-05-01,Cuenca,Food and beverages,264.26
-2025-05-01,Cuenca,Housing,255.79
-2025-05-01,Cuenca,Miscellaneous,283.53
-2025-05-01,Guayaquil,Clothing,51.74
-2025-05-01,Guayaquil,Food and beverages,256.2
-2025-05-01,Guayaquil,Housing,214.71
-2025-05-01,Guayaquil,Miscellaneous,299.51
-2025-05-01,Machala,Clothing,56.84
-2025-05-01,Machala,Food and beverages,256.85
-2025-05-01,Machala,Housing,188.3
-2025-05-01,Machala,Miscellaneous,294.45
-2025-05-01,Quito,Clothing,60.92
-2025-05-01,Quito,Food and beverages,285.28
-2025-05-01,Quito,Housing,201.05
-2025-05-01,Quito,Miscellaneous,289.83
-2025-06-01,Ambato,Clothing,51.77
-2025-06-01,Ambato,Food and beverages,261.43
-2025-06-01,Ambato,Housing,191.22
-2025-06-01,Ambato,Miscellaneous,286.08
-2025-06-01,Cuenca,Clothing,57.71
-2025-06-01,Cuenca,Food and beverages,261.68
-2025-06-01,Cuenca,Housing,257.59
-2025-06-01,Cuenca,Miscellaneous,281.16
-2025-06-01,Guayaquil,Clothing,51.5
-2025-06-01,Guayaquil,Food and beverages,256.57
-2025-06-01,Guayaquil,Housing,215.31
-2025-06-01,Guayaquil,Miscellaneous,301.99
-2025-06-01,Machala,Clothing,55.65
-2025-06-01,Machala,Food and beverages,253.87
-2025-06-01,Machala,Housing,188.13
-2025-06-01,Machala,Miscellaneous,298.3
-2025-06-01,Quito,Clothing,60.79
-2025-06-01,Quito,Food and beverages,287.22
-2025-06-01,Quito,Housing,201.11
-2025-06-01,Quito,Miscellaneous,291.88
-2025-07-01,Ambato,Clothing,49.27
-2025-07-01,Ambato,Food and beverages,263.76
-2025-07-01,Ambato,Housing,189.91
-2025-07-01,Ambato,Miscellaneous,285.04
-2025-07-01,Cuenca,Clothing,56.23
-2025-07-01,Cuenca,Food and beverages,264.25
-2025-07-01,Cuenca,Housing,257.15
-2025-07-01,Cuenca,Miscellaneous,283.83
-2025-07-01,Guayaquil,Clothing,50.84
-2025-07-01,Guayaquil,Food and beverages,257.62
-2025-07-01,Guayaquil,Housing,215.73
-2025-07-01,Guayaquil,Miscellaneous,300.67
-2025-07-01,Machala,Clothing,55.26
-2025-07-01,Machala,Food and beverages,257.2
-2025-07-01,Machala,Housing,188.87
-2025-07-01,Machala,Miscellaneous,294.33
-2025-07-01,Quito,Clothing,60.78
-2025-07-01,Quito,Food and beverages,288.79
-2025-07-01,Quito,Housing,201.03
-2025-07-01,Quito,Miscellaneous,291.19
-2025-08-01,Ambato,Clothing,48.6
-2025-08-01,Ambato,Food and beverages,265.07
-2025-08-01,Ambato,Housing,189.55
-2025-08-01,Ambato,Miscellaneous,285.08
-2025-08-01,Cuenca,Clothing,55.97
-2025-08-01,Cuenca,Food and beverages,262.48
-2025-08-01,Cuenca,Housing,257.03
-2025-08-01,Cuenca,Miscellaneous,284.87
-2025-08-01,Guayaquil,Clothing,51.01
-2025-08-01,Guayaquil,Food and beverages,257.14
-2025-08-01,Guayaquil,Housing,216.4
-2025-08-01,Guayaquil,Miscellaneous,301.34
-2025-08-01,Machala,Clothing,55.36
-2025-08-01,Machala,Food and beverages,257.58
-2025-08-01,Machala,Housing,188.84
-2025-08-01,Machala,Miscellaneous,293.61
-2025-08-01,Quito,Clothing,61.3
-2025-08-01,Quito,Food and beverages,285.75
-2025-08-01,Quito,Housing,201.06
-2025-08-01,Quito,Miscellaneous,292.81
-2025-09-01,Ambato,Clothing,49.14
-2025-09-01,Ambato,Food and beverages,269.87
-2025-09-01,Ambato,Housing,189.53
-2025-09-01,Ambato,Miscellaneous,292.11
-2025-09-01,Cuenca,Clothing,56.12
-2025-09-01,Cuenca,Food and beverages,264.28
-2025-09-01,Cuenca,Housing,256.49
-2025-09-01,Cuenca,Miscellaneous,290.96
-2025-09-01,Guayaquil,Clothing,51.55
-2025-09-01,Guayaquil,Food and beverages,258.43
-2025-09-01,Guayaquil,Housing,218.24
-2025-09-01,Guayaquil,Miscellaneous,307.95
-2025-09-01,Machala,Clothing,54.62
-2025-09-01,Machala,Food and beverages,255.34
-2025-09-01,Machala,Housing,189.28
-2025-09-01,Machala,Miscellaneous,297.05
-2025-09-01,Quito,Clothing,61.9
-2025-09-01,Quito,Food and beverages,287.86
-2025-09-01,Quito,Housing,201.25
-2025-09-01,Quito,Miscellaneous,291.09
-2025-10-01,Ambato,Clothing,51.51
-2025-10-01,Ambato,Food and beverages,269.46
-2025-10-01,Ambato,Housing,189.75
-2025-10-01,Ambato,Miscellaneous,297.45
-2025-10-01,Cuenca,Clothing,57.44
-2025-10-01,Cuenca,Food and beverages,265.06
-2025-10-01,Cuenca,Housing,256.82
-2025-10-01,Cuenca,Miscellaneous,285.98
-2025-10-01,Guayaquil,Clothing,51.7
-2025-10-01,Guayaquil,Food and beverages,262.69
-2025-10-01,Guayaquil,Housing,219.18
-2025-10-01,Guayaquil,Miscellaneous,305.42
-2025-10-01,Machala,Clothing,55.2
-2025-10-01,Machala,Food and beverages,261.51
-2025-10-01,Machala,Housing,189.58
-2025-10-01,Machala,Miscellaneous,295.06
-2025-10-01,Quito,Clothing,61.42
-2025-10-01,Quito,Food and beverages,296.37
-2025-10-01,Quito,Housing,201.44
-2025-10-01,Quito,Miscellaneous,295.1
-2025-11-01,Ambato,Clothing,50.72
-2025-11-01,Ambato,Food and beverages,265.67
-2025-11-01,Ambato,Housing,187.86
-2025-11-01,Ambato,Miscellaneous,288.09
-2025-11-01,Cuenca,Clothing,56.38
-2025-11-01,Cuenca,Food and beverages,265.2
-2025-11-01,Cuenca,Housing,252.68
-2025-11-01,Cuenca,Miscellaneous,283.19
-2025-11-01,Guayaquil,Clothing,50.36
-2025-11-01,Guayaquil,Food and beverages,261.67
-2025-11-01,Guayaquil,Housing,219.81
-2025-11-01,Guayaquil,Miscellaneous,309.76
-2025-11-01,Machala,Clothing,55.08
-2025-11-01,Machala,Food and beverages,259.01
-2025-11-01,Machala,Housing,189.6
-2025-11-01,Machala,Miscellaneous,299.19
-2025-11-01,Quito,Clothing,60.96
-2025-11-01,Quito,Food and beverages,295.21
-2025-11-01,Quito,Housing,198.61
-2025-11-01,Quito,Miscellaneous,291.87
-2025-12-01,Ambato,Clothing,51.05
-2025-12-01,Ambato,Food and beverages,264.87
-2025-12-01,Ambato,Housing,187.44
-2025-12-01,Ambato,Miscellaneous,286.26
-2025-12-01,Cuenca,Clothing,56.33
-2025-12-01,Cuenca,Food and beverages,265.46
-2025-12-01,Cuenca,Housing,253.25
-2025-12-01,Cuenca,Miscellaneous,286.41
-2025-12-01,Guayaquil,Clothing,50.56
-2025-12-01,Guayaquil,Food and beverages,260.89
-2025-12-01,Guayaquil,Housing,219.6
-2025-12-01,Guayaquil,Miscellaneous,308.28
-2025-12-01,Machala,Clothing,55.0
-2025-12-01,Machala,Food and beverages,258.48
-2025-12-01,Machala,Housing,190.39
-2025-12-01,Machala,Miscellaneous,294.61
-2025-12-01,Quito,Clothing,60.4
-2025-12-01,Quito,Food and beverages,292.73
-2025-12-01,Quito,Housing,199.17
-2025-12-01,Quito,Miscellaneous,290.66
-2026-01-01,Ambato,Clothing,54.32
-2026-01-01,Ambato,Food and beverages,264.84
-2026-01-01,Ambato,Housing,188.37
-2026-01-01,Ambato,Miscellaneous,288.52
-2026-01-01,Cuenca,Clothing,56.68
-2026-01-01,Cuenca,Food and beverages,267.49
-2026-01-01,Cuenca,Housing,254.5
-2026-01-01,Cuenca,Miscellaneous,285.98
-2026-01-01,Guayaquil,Clothing,50.23
-2026-01-01,Guayaquil,Food and beverages,262.66
-2026-01-01,Guayaquil,Housing,219.68
-2026-01-01,Guayaquil,Miscellaneous,310.54
-2026-01-01,Machala,Clothing,54.83
-2026-01-01,Machala,Food and beverages,258.05
-2026-01-01,Machala,Housing,188.22
-2026-01-01,Machala,Miscellaneous,296.34
-2026-01-01,Quito,Clothing,61.4
-2026-01-01,Quito,Food and beverages,292.14
-2026-01-01,Quito,Housing,199.16
-2026-01-01,Quito,Miscellaneous,292.58
-2026-02-01,Ambato,Clothing,53.46
-2026-02-01,Ambato,Food and beverages,266.01
-2026-02-01,Ambato,Housing,193.65
-2026-02-01,Ambato,Miscellaneous,293.01
-2026-02-01,Cuenca,Clothing,56.63
-2026-02-01,Cuenca,Food and beverages,270.43
-2026-02-01,Cuenca,Housing,255.71
-2026-02-01,Cuenca,Miscellaneous,287.21
-2026-02-01,Guayaquil,Clothing,49.62
-2026-02-01,Guayaquil,Food and beverages,260.64
-2026-02-01,Guayaquil,Housing,219.72
-2026-02-01,Guayaquil,Miscellaneous,308.28
-2026-02-01,Machala,Clothing,55.53
-2026-02-01,Machala,Food and beverages,260.07
-2026-02-01,Machala,Housing,188.49
-2026-02-01,Machala,Miscellaneous,300.7
-2026-02-01,Quito,Clothing,62.27
-2026-02-01,Quito,Food and beverages,291.18
-2026-02-01,Quito,Housing,206.35
-2026-02-01,Quito,Miscellaneous,293.84
-2026-03-01,Ambato,Clothing,53.43
-2026-03-01,Ambato,Food and beverages,272.05
-2026-03-01,Ambato,Housing,194.73
-2026-03-01,Ambato,Miscellaneous,293.16
-2026-03-01,Cuenca,Clothing,56.81
-2026-03-01,Cuenca,Food and beverages,269.54
-2026-03-01,Cuenca,Housing,261.53
-2026-03-01,Cuenca,Miscellaneous,288.49
-2026-03-01,Guayaquil,Clothing,50.13
-2026-03-01,Guayaquil,Food and beverages,260.46
-2026-03-01,Guayaquil,Housing,220.34
-2026-03-01,Guayaquil,Miscellaneous,308.43
-2026-03-01,Machala,Clothing,54.74
-2026-03-01,Machala,Food and beverages,264.31
-2026-03-01,Machala,Housing,188.44
-2026-03-01,Machala,Miscellaneous,297.39
-2026-03-01,Quito,Clothing,62.48
-2026-03-01,Quito,Food and beverages,291.37
-2026-03-01,Quito,Housing,206.44
-2026-03-01,Quito,Miscellaneous,300.16
-2026-04-01,Ambato,Clothing,53.42
-2026-04-01,Ambato,Food and beverages,266.83
-2026-04-01,Ambato,Housing,196.22
-2026-04-01,Ambato,Miscellaneous,290.96
-2026-04-01,Cuenca,Clothing,57.26
-2026-04-01,Cuenca,Food and beverages,265.1
-2026-04-01,Cuenca,Housing,262.32
-2026-04-01,Cuenca,Miscellaneous,288.46
-2026-04-01,Guayaquil,Clothing,50.16
-2026-04-01,Guayaquil,Food and beverages,260.12
-2026-04-01,Guayaquil,Housing,221.01
-2026-04-01,Guayaquil,Miscellaneous,311.96
-2026-04-01,Machala,Clothing,55.18
-2026-04-01,Machala,Food and beverages,261.34
-2026-04-01,Machala,Housing,188.69
-2026-04-01,Machala,Miscellaneous,298.86
-2026-04-01,Quito,Clothing,63.82
-2026-04-01,Quito,Food and beverages,295.47
-2026-04-01,Quito,Housing,206.72
-2026-04-01,Quito,Miscellaneous,299.21
+date,city,group,cost_usd
+2020-09-01,Ambato,Clothing,49.1600
+2020-09-01,Ambato,Food and beverages,233.6900
+2020-09-01,Ambato,Housing,182.3000
+2020-09-01,Ambato,Miscellaneous,230.8700
+2020-09-01,Ambato,Total,696.0200
+2020-09-01,Cuenca,Clothing,49.9900
+2020-09-01,Cuenca,Food and beverages,216.2900
+2020-09-01,Cuenca,Housing,228.6500
+2020-09-01,Cuenca,Miscellaneous,235.6500
+2020-09-01,Cuenca,Total,730.5800
+2020-09-01,Guayaquil,Clothing,47.2300
+2020-09-01,Guayaquil,Food and beverages,219.7600
+2020-09-01,Guayaquil,Housing,196.3100
+2020-09-01,Guayaquil,Miscellaneous,264.2600
+2020-09-01,Guayaquil,Total,727.5600
+2020-09-01,Machala,Clothing,51.0900
+2020-09-01,Machala,Food and beverages,236.5300
+2020-09-01,Machala,Housing,176.2000
+2020-09-01,Machala,Miscellaneous,231.2000
+2020-09-01,Machala,Total,695.0100
+2020-09-01,Quito,Clothing,54.2500
+2020-09-01,Quito,Food and beverages,234.3000
+2020-09-01,Quito,Housing,192.8200
+2020-09-01,Quito,Miscellaneous,239.6600
+2020-09-01,Quito,Total,721.0300
+2020-10-01,Ambato,Clothing,50.8000
+2020-10-01,Ambato,Food and beverages,235.5000
+2020-10-01,Ambato,Housing,180.9800
+2020-10-01,Ambato,Miscellaneous,232.4900
+2020-10-01,Ambato,Total,699.7800
+2020-10-01,Cuenca,Clothing,49.6700
+2020-10-01,Cuenca,Food and beverages,213.7900
+2020-10-01,Cuenca,Housing,228.2200
+2020-10-01,Cuenca,Miscellaneous,237.3200
+2020-10-01,Cuenca,Total,729.0000
+2020-10-01,Guayaquil,Clothing,47.4500
+2020-10-01,Guayaquil,Food and beverages,221.0900
+2020-10-01,Guayaquil,Housing,196.2600
+2020-10-01,Guayaquil,Miscellaneous,264.7400
+2020-10-01,Guayaquil,Total,729.5400
+2020-10-01,Machala,Clothing,50.2000
+2020-10-01,Machala,Food and beverages,237.0000
+2020-10-01,Machala,Housing,176.4300
+2020-10-01,Machala,Miscellaneous,233.4800
+2020-10-01,Machala,Total,697.1100
+2020-10-01,Quito,Clothing,55.4900
+2020-10-01,Quito,Food and beverages,234.7900
+2020-10-01,Quito,Housing,192.0800
+2020-10-01,Quito,Miscellaneous,239.1700
+2020-10-01,Quito,Total,721.5300
+2020-11-01,Ambato,Clothing,49.5500
+2020-11-01,Ambato,Food and beverages,236.6000
+2020-11-01,Ambato,Housing,180.7500
+2020-11-01,Ambato,Miscellaneous,233.1900
+2020-11-01,Ambato,Total,700.1000
+2020-11-01,Cuenca,Clothing,49.6800
+2020-11-01,Cuenca,Food and beverages,214.0300
+2020-11-01,Cuenca,Housing,228.2200
+2020-11-01,Cuenca,Miscellaneous,235.8300
+2020-11-01,Cuenca,Total,727.7700
+2020-11-01,Guayaquil,Clothing,47.5900
+2020-11-01,Guayaquil,Food and beverages,221.9300
+2020-11-01,Guayaquil,Housing,197.2000
+2020-11-01,Guayaquil,Miscellaneous,263.3700
+2020-11-01,Guayaquil,Total,730.0900
+2020-11-01,Machala,Clothing,50.5500
+2020-11-01,Machala,Food and beverages,237.3800
+2020-11-01,Machala,Housing,176.2400
+2020-11-01,Machala,Miscellaneous,233.3000
+2020-11-01,Machala,Total,697.4700
+2020-11-01,Quito,Clothing,55.3500
+2020-11-01,Quito,Food and beverages,236.1800
+2020-11-01,Quito,Housing,191.9600
+2020-11-01,Quito,Miscellaneous,236.5400
+2020-11-01,Quito,Total,720.0300
+2020-12-01,Ambato,Clothing,50.0100
+2020-12-01,Ambato,Food and beverages,237.6900
+2020-12-01,Ambato,Housing,179.4100
+2020-12-01,Ambato,Miscellaneous,232.5900
+2020-12-01,Ambato,Total,699.7100
+2020-12-01,Cuenca,Clothing,49.5800
+2020-12-01,Cuenca,Food and beverages,213.2600
+2020-12-01,Cuenca,Housing,227.4100
+2020-12-01,Cuenca,Miscellaneous,236.0500
+2020-12-01,Cuenca,Total,726.3000
+2020-12-01,Guayaquil,Clothing,47.3100
+2020-12-01,Guayaquil,Food and beverages,221.4200
+2020-12-01,Guayaquil,Housing,197.3200
+2020-12-01,Guayaquil,Miscellaneous,264.7400
+2020-12-01,Guayaquil,Total,730.8000
+2020-12-01,Machala,Clothing,50.2200
+2020-12-01,Machala,Food and beverages,237.6300
+2020-12-01,Machala,Housing,176.9900
+2020-12-01,Machala,Miscellaneous,232.1700
+2020-12-01,Machala,Total,697.0200
+2020-12-01,Quito,Clothing,56.3000
+2020-12-01,Quito,Food and beverages,235.2100
+2020-12-01,Quito,Housing,191.9000
+2020-12-01,Quito,Miscellaneous,237.7100
+2020-12-01,Quito,Total,721.1300
+2021-01-01,Ambato,Clothing,51.3700
+2021-01-01,Ambato,Food and beverages,239.8700
+2021-01-01,Ambato,Housing,179.2900
+2021-01-01,Ambato,Miscellaneous,232.2400
+2021-01-01,Ambato,Total,702.7700
+2021-01-01,Cuenca,Clothing,49.8000
+2021-01-01,Cuenca,Food and beverages,215.9000
+2021-01-01,Cuenca,Housing,228.1700
+2021-01-01,Cuenca,Miscellaneous,236.7700
+2021-01-01,Cuenca,Total,730.6400
+2021-01-01,Guayaquil,Clothing,46.4700
+2021-01-01,Guayaquil,Food and beverages,222.9800
+2021-01-01,Guayaquil,Housing,196.8900
+2021-01-01,Guayaquil,Miscellaneous,264.5300
+2021-01-01,Guayaquil,Total,730.8700
+2021-01-01,Machala,Clothing,50.9400
+2021-01-01,Machala,Food and beverages,238.9000
+2021-01-01,Machala,Housing,177.7800
+2021-01-01,Machala,Miscellaneous,232.1600
+2021-01-01,Machala,Total,699.7700
+2021-01-01,Quito,Clothing,56.4600
+2021-01-01,Quito,Food and beverages,234.4600
+2021-01-01,Quito,Housing,192.0600
+2021-01-01,Quito,Miscellaneous,238.4000
+2021-01-01,Quito,Total,721.3800
+2021-02-01,Ambato,Clothing,50.8700
+2021-02-01,Ambato,Food and beverages,234.9400
+2021-02-01,Ambato,Housing,179.2800
+2021-02-01,Ambato,Miscellaneous,231.7400
+2021-02-01,Ambato,Total,696.8400
+2021-02-01,Cuenca,Clothing,49.3200
+2021-02-01,Cuenca,Food and beverages,217.9200
+2021-02-01,Cuenca,Housing,229.6800
+2021-02-01,Cuenca,Miscellaneous,237.0900
+2021-02-01,Cuenca,Total,734.0100
+2021-02-01,Guayaquil,Clothing,47.0000
+2021-02-01,Guayaquil,Food and beverages,221.7200
+2021-02-01,Guayaquil,Housing,196.6000
+2021-02-01,Guayaquil,Miscellaneous,261.7700
+2021-02-01,Guayaquil,Total,727.0900
+2021-02-01,Machala,Clothing,50.4700
+2021-02-01,Machala,Food and beverages,240.0500
+2021-02-01,Machala,Housing,177.6800
+2021-02-01,Machala,Miscellaneous,232.0000
+2021-02-01,Machala,Total,700.2000
+2021-02-01,Quito,Clothing,56.3900
+2021-02-01,Quito,Food and beverages,233.2800
+2021-02-01,Quito,Housing,191.8600
+2021-02-01,Quito,Miscellaneous,238.1200
+2021-02-01,Quito,Total,719.6500
+2021-03-01,Ambato,Clothing,49.8500
+2021-03-01,Ambato,Food and beverages,241.4000
+2021-03-01,Ambato,Housing,180.2700
+2021-03-01,Ambato,Miscellaneous,232.0900
+2021-03-01,Ambato,Total,703.6000
+2021-03-01,Cuenca,Clothing,48.7400
+2021-03-01,Cuenca,Food and beverages,217.2000
+2021-03-01,Cuenca,Housing,229.3600
+2021-03-01,Cuenca,Miscellaneous,235.9100
+2021-03-01,Cuenca,Total,731.2000
+2021-03-01,Guayaquil,Clothing,47.2300
+2021-03-01,Guayaquil,Food and beverages,223.2400
+2021-03-01,Guayaquil,Housing,197.4000
+2021-03-01,Guayaquil,Miscellaneous,258.9700
+2021-03-01,Guayaquil,Total,726.8300
+2021-03-01,Machala,Clothing,50.2300
+2021-03-01,Machala,Food and beverages,240.5000
+2021-03-01,Machala,Housing,177.8300
+2021-03-01,Machala,Miscellaneous,232.3000
+2021-03-01,Machala,Total,700.8500
+2021-03-01,Quito,Clothing,54.9100
+2021-03-01,Quito,Food and beverages,233.1800
+2021-03-01,Quito,Housing,191.8800
+2021-03-01,Quito,Miscellaneous,237.6700
+2021-03-01,Quito,Total,717.6400
+2021-04-01,Ambato,Clothing,49.0300
+2021-04-01,Ambato,Food and beverages,242.3200
+2021-04-01,Ambato,Housing,180.7300
+2021-04-01,Ambato,Miscellaneous,231.2100
+2021-04-01,Ambato,Total,703.2900
+2021-04-01,Cuenca,Clothing,48.4300
+2021-04-01,Cuenca,Food and beverages,222.8500
+2021-04-01,Cuenca,Housing,229.1700
+2021-04-01,Cuenca,Miscellaneous,236.0900
+2021-04-01,Cuenca,Total,736.5500
+2021-04-01,Guayaquil,Clothing,46.7900
+2021-04-01,Guayaquil,Food and beverages,222.6300
+2021-04-01,Guayaquil,Housing,197.4000
+2021-04-01,Guayaquil,Miscellaneous,259.5200
+2021-04-01,Guayaquil,Total,726.3500
+2021-04-01,Machala,Clothing,50.1500
+2021-04-01,Machala,Food and beverages,227.6800
+2021-04-01,Machala,Housing,177.2500
+2021-04-01,Machala,Miscellaneous,235.2200
+2021-04-01,Machala,Total,690.3000
+2021-04-01,Quito,Clothing,54.4100
+2021-04-01,Quito,Food and beverages,242.4400
+2021-04-01,Quito,Housing,192.3300
+2021-04-01,Quito,Miscellaneous,235.8700
+2021-04-01,Quito,Total,725.0600
+2021-05-01,Ambato,Clothing,48.5400
+2021-05-01,Ambato,Food and beverages,241.1100
+2021-05-01,Ambato,Housing,180.5600
+2021-05-01,Ambato,Miscellaneous,232.1300
+2021-05-01,Ambato,Total,702.3400
+2021-05-01,Cuenca,Clothing,48.0300
+2021-05-01,Cuenca,Food and beverages,224.4500
+2021-05-01,Cuenca,Housing,228.8300
+2021-05-01,Cuenca,Miscellaneous,235.0000
+2021-05-01,Cuenca,Total,736.3100
+2021-05-01,Guayaquil,Clothing,46.6200
+2021-05-01,Guayaquil,Food and beverages,221.0100
+2021-05-01,Guayaquil,Housing,197.0000
+2021-05-01,Guayaquil,Miscellaneous,259.7800
+2021-05-01,Guayaquil,Total,724.4200
+2021-05-01,Machala,Clothing,53.2100
+2021-05-01,Machala,Food and beverages,229.0200
+2021-05-01,Machala,Housing,177.2800
+2021-05-01,Machala,Miscellaneous,236.2600
+2021-05-01,Machala,Total,695.7700
+2021-05-01,Quito,Clothing,54.3300
+2021-05-01,Quito,Food and beverages,240.5400
+2021-05-01,Quito,Housing,191.8800
+2021-05-01,Quito,Miscellaneous,235.1700
+2021-05-01,Quito,Total,721.9300
+2021-06-01,Ambato,Clothing,48.6300
+2021-06-01,Ambato,Food and beverages,236.8500
+2021-06-01,Ambato,Housing,179.9900
+2021-06-01,Ambato,Miscellaneous,232.7800
+2021-06-01,Ambato,Total,698.2500
+2021-06-01,Cuenca,Clothing,48.9500
+2021-06-01,Cuenca,Food and beverages,224.7500
+2021-06-01,Cuenca,Housing,228.9500
+2021-06-01,Cuenca,Miscellaneous,233.3700
+2021-06-01,Cuenca,Total,736.0300
+2021-06-01,Guayaquil,Clothing,46.3300
+2021-06-01,Guayaquil,Food and beverages,220.7200
+2021-06-01,Guayaquil,Housing,197.6400
+2021-06-01,Guayaquil,Miscellaneous,257.4800
+2021-06-01,Guayaquil,Total,722.1600
+2021-06-01,Machala,Clothing,52.5400
+2021-06-01,Machala,Food and beverages,227.8000
+2021-06-01,Machala,Housing,178.3700
+2021-06-01,Machala,Miscellaneous,236.3000
+2021-06-01,Machala,Total,695.0100
+2021-06-01,Quito,Clothing,53.9400
+2021-06-01,Quito,Food and beverages,240.1700
+2021-06-01,Quito,Housing,191.5600
+2021-06-01,Quito,Miscellaneous,237.9100
+2021-06-01,Quito,Total,723.5800
+2021-07-01,Ambato,Clothing,48.9800
+2021-07-01,Ambato,Food and beverages,241.2900
+2021-07-01,Ambato,Housing,180.3600
+2021-07-01,Ambato,Miscellaneous,233.3400
+2021-07-01,Ambato,Total,703.9700
+2021-07-01,Cuenca,Clothing,48.2200
+2021-07-01,Cuenca,Food and beverages,227.7100
+2021-07-01,Cuenca,Housing,229.4600
+2021-07-01,Cuenca,Miscellaneous,233.8600
+2021-07-01,Cuenca,Total,739.2400
+2021-07-01,Guayaquil,Clothing,45.9800
+2021-07-01,Guayaquil,Food and beverages,223.4600
+2021-07-01,Guayaquil,Housing,197.3000
+2021-07-01,Guayaquil,Miscellaneous,258.6900
+2021-07-01,Guayaquil,Total,725.4300
+2021-07-01,Machala,Clothing,50.0700
+2021-07-01,Machala,Food and beverages,223.4500
+2021-07-01,Machala,Housing,177.9200
+2021-07-01,Machala,Miscellaneous,237.0800
+2021-07-01,Machala,Total,688.5200
+2021-07-01,Quito,Clothing,54.6500
+2021-07-01,Quito,Food and beverages,244.1100
+2021-07-01,Quito,Housing,191.6000
+2021-07-01,Quito,Miscellaneous,238.5600
+2021-07-01,Quito,Total,728.9300
+2021-08-01,Ambato,Clothing,48.9100
+2021-08-01,Ambato,Food and beverages,242.2100
+2021-08-01,Ambato,Housing,180.6000
+2021-08-01,Ambato,Miscellaneous,233.1400
+2021-08-01,Ambato,Total,704.8700
+2021-08-01,Cuenca,Clothing,49.0100
+2021-08-01,Cuenca,Food and beverages,229.0800
+2021-08-01,Cuenca,Housing,229.7500
+2021-08-01,Cuenca,Miscellaneous,233.3000
+2021-08-01,Cuenca,Total,741.1500
+2021-08-01,Guayaquil,Clothing,46.7800
+2021-08-01,Guayaquil,Food and beverages,226.4300
+2021-08-01,Guayaquil,Housing,198.0800
+2021-08-01,Guayaquil,Miscellaneous,259.0700
+2021-08-01,Guayaquil,Total,730.3600
+2021-08-01,Machala,Clothing,51.0000
+2021-08-01,Machala,Food and beverages,222.0900
+2021-08-01,Machala,Housing,177.8800
+2021-08-01,Machala,Miscellaneous,236.4200
+2021-08-01,Machala,Total,687.3900
+2021-08-01,Quito,Clothing,54.4100
+2021-08-01,Quito,Food and beverages,244.7400
+2021-08-01,Quito,Housing,191.8300
+2021-08-01,Quito,Miscellaneous,239.4600
+2021-08-01,Quito,Total,730.4300
+2021-09-01,Ambato,Clothing,48.8800
+2021-09-01,Ambato,Food and beverages,242.9400
+2021-09-01,Ambato,Housing,181.3100
+2021-09-01,Ambato,Miscellaneous,233.3600
+2021-09-01,Ambato,Total,706.5000
+2021-09-01,Cuenca,Clothing,48.6300
+2021-09-01,Cuenca,Food and beverages,227.3900
+2021-09-01,Cuenca,Housing,229.3600
+2021-09-01,Cuenca,Miscellaneous,234.6100
+2021-09-01,Cuenca,Total,739.9900
+2021-09-01,Guayaquil,Clothing,47.0600
+2021-09-01,Guayaquil,Food and beverages,225.9800
+2021-09-01,Guayaquil,Housing,197.7600
+2021-09-01,Guayaquil,Miscellaneous,258.1700
+2021-09-01,Guayaquil,Total,728.9700
+2021-09-01,Machala,Clothing,50.2600
+2021-09-01,Machala,Food and beverages,221.3900
+2021-09-01,Machala,Housing,178.2500
+2021-09-01,Machala,Miscellaneous,242.7100
+2021-09-01,Machala,Total,692.6200
+2021-09-01,Quito,Clothing,54.4800
+2021-09-01,Quito,Food and beverages,244.1300
+2021-09-01,Quito,Housing,191.6500
+2021-09-01,Quito,Miscellaneous,239.0000
+2021-09-01,Quito,Total,729.2600
+2021-10-01,Ambato,Clothing,48.5200
+2021-10-01,Ambato,Food and beverages,239.2000
+2021-10-01,Ambato,Housing,182.5400
+2021-10-01,Ambato,Miscellaneous,233.3500
+2021-10-01,Ambato,Total,703.6100
+2021-10-01,Cuenca,Clothing,49.1600
+2021-10-01,Cuenca,Food and beverages,227.3400
+2021-10-01,Cuenca,Housing,228.5900
+2021-10-01,Cuenca,Miscellaneous,236.1200
+2021-10-01,Cuenca,Total,741.2000
+2021-10-01,Guayaquil,Clothing,46.7200
+2021-10-01,Guayaquil,Food and beverages,227.5700
+2021-10-01,Guayaquil,Housing,197.5800
+2021-10-01,Guayaquil,Miscellaneous,262.2500
+2021-10-01,Guayaquil,Total,734.1200
+2021-10-01,Machala,Clothing,49.9000
+2021-10-01,Machala,Food and beverages,220.9900
+2021-10-01,Machala,Housing,178.7400
+2021-10-01,Machala,Miscellaneous,240.3700
+2021-10-01,Machala,Total,689.9900
+2021-10-01,Quito,Clothing,53.5900
+2021-10-01,Quito,Food and beverages,243.0800
+2021-10-01,Quito,Housing,191.8400
+2021-10-01,Quito,Miscellaneous,239.8600
+2021-10-01,Quito,Total,728.3800
+2021-11-01,Ambato,Clothing,47.4300
+2021-11-01,Ambato,Food and beverages,240.6200
+2021-11-01,Ambato,Housing,182.4800
+2021-11-01,Ambato,Miscellaneous,233.9900
+2021-11-01,Ambato,Total,704.5200
+2021-11-01,Cuenca,Clothing,48.9400
+2021-11-01,Cuenca,Food and beverages,229.0000
+2021-11-01,Cuenca,Housing,229.4300
+2021-11-01,Cuenca,Miscellaneous,238.1800
+2021-11-01,Cuenca,Total,745.5500
+2021-11-01,Guayaquil,Clothing,46.4400
+2021-11-01,Guayaquil,Food and beverages,228.3600
+2021-11-01,Guayaquil,Housing,197.7400
+2021-11-01,Guayaquil,Miscellaneous,262.6400
+2021-11-01,Guayaquil,Total,735.1800
+2021-11-01,Machala,Clothing,50.4200
+2021-11-01,Machala,Food and beverages,223.9400
+2021-11-01,Machala,Housing,181.9500
+2021-11-01,Machala,Miscellaneous,243.8300
+2021-11-01,Machala,Total,700.1400
+2021-11-01,Quito,Clothing,53.1600
+2021-11-01,Quito,Food and beverages,247.7800
+2021-11-01,Quito,Housing,191.1800
+2021-11-01,Quito,Miscellaneous,243.4600
+2021-11-01,Quito,Total,735.5900
+2021-12-01,Ambato,Clothing,49.5200
+2021-12-01,Ambato,Food and beverages,245.9100
+2021-12-01,Ambato,Housing,183.1400
+2021-12-01,Ambato,Miscellaneous,235.0900
+2021-12-01,Ambato,Total,713.6600
+2021-12-01,Cuenca,Clothing,50.0200
+2021-12-01,Cuenca,Food and beverages,230.5300
+2021-12-01,Cuenca,Housing,229.9300
+2021-12-01,Cuenca,Miscellaneous,238.9900
+2021-12-01,Cuenca,Total,749.4600
+2021-12-01,Guayaquil,Clothing,46.5700
+2021-12-01,Guayaquil,Food and beverages,230.1100
+2021-12-01,Guayaquil,Housing,197.2200
+2021-12-01,Guayaquil,Miscellaneous,264.4700
+2021-12-01,Guayaquil,Total,738.3700
+2021-12-01,Machala,Clothing,51.1300
+2021-12-01,Machala,Food and beverages,224.5700
+2021-12-01,Machala,Housing,181.5100
+2021-12-01,Machala,Miscellaneous,243.3700
+2021-12-01,Machala,Total,700.5700
+2021-12-01,Quito,Clothing,52.9500
+2021-12-01,Quito,Food and beverages,248.0900
+2021-12-01,Quito,Housing,191.1200
+2021-12-01,Quito,Miscellaneous,244.3500
+2021-12-01,Quito,Total,736.5100
+2022-01-01,Ambato,Clothing,49.1500
+2022-01-01,Ambato,Food and beverages,248.0600
+2022-01-01,Ambato,Housing,183.5800
+2022-01-01,Ambato,Miscellaneous,233.0700
+2022-01-01,Ambato,Total,713.8600
+2022-01-01,Cuenca,Clothing,49.2500
+2022-01-01,Cuenca,Food and beverages,233.5500
+2022-01-01,Cuenca,Housing,229.9000
+2022-01-01,Cuenca,Miscellaneous,239.3300
+2022-01-01,Cuenca,Total,752.0300
+2022-01-01,Guayaquil,Clothing,46.9100
+2022-01-01,Guayaquil,Food and beverages,235.9400
+2022-01-01,Guayaquil,Housing,197.9100
+2022-01-01,Guayaquil,Miscellaneous,268.2800
+2022-01-01,Guayaquil,Total,749.0500
+2022-01-01,Machala,Clothing,51.2100
+2022-01-01,Machala,Food and beverages,232.6800
+2022-01-01,Machala,Housing,181.0900
+2022-01-01,Machala,Miscellaneous,245.3300
+2022-01-01,Machala,Total,710.3200
+2022-01-01,Quito,Clothing,53.4700
+2022-01-01,Quito,Food and beverages,250.3700
+2022-01-01,Quito,Housing,191.2700
+2022-01-01,Quito,Miscellaneous,245.5400
+2022-01-01,Quito,Total,740.6500
+2022-02-01,Ambato,Clothing,49.5600
+2022-02-01,Ambato,Food and beverages,250.6200
+2022-02-01,Ambato,Housing,183.1600
+2022-02-01,Ambato,Miscellaneous,234.6000
+2022-02-01,Ambato,Total,717.9400
+2022-02-01,Cuenca,Clothing,49.9300
+2022-02-01,Cuenca,Food and beverages,233.5000
+2022-02-01,Cuenca,Housing,231.6100
+2022-02-01,Cuenca,Miscellaneous,238.5900
+2022-02-01,Cuenca,Total,753.6300
+2022-02-01,Guayaquil,Clothing,47.2400
+2022-02-01,Guayaquil,Food and beverages,235.9800
+2022-02-01,Guayaquil,Housing,198.1800
+2022-02-01,Guayaquil,Miscellaneous,265.1500
+2022-02-01,Guayaquil,Total,746.5500
+2022-02-01,Machala,Clothing,52.8300
+2022-02-01,Machala,Food and beverages,230.3100
+2022-02-01,Machala,Housing,182.0300
+2022-02-01,Machala,Miscellaneous,244.2000
+2022-02-01,Machala,Total,709.3700
+2022-02-01,Quito,Clothing,53.8600
+2022-02-01,Quito,Food and beverages,250.6900
+2022-02-01,Quito,Housing,191.2400
+2022-02-01,Quito,Miscellaneous,246.3600
+2022-02-01,Quito,Total,742.1500
+2022-03-01,Ambato,Clothing,50.1200
+2022-03-01,Ambato,Food and beverages,247.7200
+2022-03-01,Ambato,Housing,182.4700
+2022-03-01,Ambato,Miscellaneous,237.0900
+2022-03-01,Ambato,Total,717.4000
+2022-03-01,Cuenca,Clothing,49.7700
+2022-03-01,Cuenca,Food and beverages,236.8900
+2022-03-01,Cuenca,Housing,232.0500
+2022-03-01,Cuenca,Miscellaneous,238.0800
+2022-03-01,Cuenca,Total,756.7900
+2022-03-01,Guayaquil,Clothing,48.0500
+2022-03-01,Guayaquil,Food and beverages,234.7700
+2022-03-01,Guayaquil,Housing,198.6200
+2022-03-01,Guayaquil,Miscellaneous,265.3300
+2022-03-01,Guayaquil,Total,746.7700
+2022-03-01,Machala,Clothing,55.3700
+2022-03-01,Machala,Food and beverages,231.2600
+2022-03-01,Machala,Housing,180.7200
+2022-03-01,Machala,Miscellaneous,237.9600
+2022-03-01,Machala,Total,705.3000
+2022-03-01,Quito,Clothing,53.7800
+2022-03-01,Quito,Food and beverages,249.7000
+2022-03-01,Quito,Housing,192.0000
+2022-03-01,Quito,Miscellaneous,246.1000
+2022-03-01,Quito,Total,741.5700
+2022-04-01,Ambato,Clothing,50.5300
+2022-04-01,Ambato,Food and beverages,250.7400
+2022-04-01,Ambato,Housing,181.6200
+2022-04-01,Ambato,Miscellaneous,237.6600
+2022-04-01,Ambato,Total,720.5500
+2022-04-01,Cuenca,Clothing,49.7500
+2022-04-01,Cuenca,Food and beverages,239.1300
+2022-04-01,Cuenca,Housing,233.9200
+2022-04-01,Cuenca,Miscellaneous,237.7800
+2022-04-01,Cuenca,Total,760.5800
+2022-04-01,Guayaquil,Clothing,48.8200
+2022-04-01,Guayaquil,Food and beverages,239.3800
+2022-04-01,Guayaquil,Housing,199.0400
+2022-04-01,Guayaquil,Miscellaneous,268.5200
+2022-04-01,Guayaquil,Total,755.7500
+2022-04-01,Machala,Clothing,53.2400
+2022-04-01,Machala,Food and beverages,234.6300
+2022-04-01,Machala,Housing,183.5900
+2022-04-01,Machala,Miscellaneous,242.1100
+2022-04-01,Machala,Total,713.5700
+2022-04-01,Quito,Clothing,54.1300
+2022-04-01,Quito,Food and beverages,250.5900
+2022-04-01,Quito,Housing,192.2700
+2022-04-01,Quito,Miscellaneous,246.7500
+2022-04-01,Quito,Total,743.7500
+2022-05-01,Ambato,Clothing,52.6700
+2022-05-01,Ambato,Food and beverages,258.4400
+2022-05-01,Ambato,Housing,181.7600
+2022-05-01,Ambato,Miscellaneous,237.8700
+2022-05-01,Ambato,Total,730.7400
+2022-05-01,Cuenca,Clothing,50.1800
+2022-05-01,Cuenca,Food and beverages,241.8300
+2022-05-01,Cuenca,Housing,236.2900
+2022-05-01,Cuenca,Miscellaneous,237.7100
+2022-05-01,Cuenca,Total,766.0100
+2022-05-01,Guayaquil,Clothing,48.6500
+2022-05-01,Guayaquil,Food and beverages,241.3000
+2022-05-01,Guayaquil,Housing,199.5800
+2022-05-01,Guayaquil,Miscellaneous,267.0900
+2022-05-01,Guayaquil,Total,756.6300
+2022-05-01,Machala,Clothing,52.4600
+2022-05-01,Machala,Food and beverages,238.2500
+2022-05-01,Machala,Housing,182.6000
+2022-05-01,Machala,Miscellaneous,245.8400
+2022-05-01,Machala,Total,719.1400
+2022-05-01,Quito,Clothing,53.9800
+2022-05-01,Quito,Food and beverages,254.5100
+2022-05-01,Quito,Housing,193.5500
+2022-05-01,Quito,Miscellaneous,245.7400
+2022-05-01,Quito,Total,747.7800
+2022-06-01,Ambato,Clothing,52.6500
+2022-06-01,Ambato,Food and beverages,263.4900
+2022-06-01,Ambato,Housing,181.9100
+2022-06-01,Ambato,Miscellaneous,250.7600
+2022-06-01,Ambato,Total,748.8000
+2022-06-01,Cuenca,Clothing,50.8500
+2022-06-01,Cuenca,Food and beverages,245.2700
+2022-06-01,Cuenca,Housing,236.0400
+2022-06-01,Cuenca,Miscellaneous,243.1600
+2022-06-01,Cuenca,Total,775.3200
+2022-06-01,Guayaquil,Clothing,48.3900
+2022-06-01,Guayaquil,Food and beverages,248.5200
+2022-06-01,Guayaquil,Housing,200.3900
+2022-06-01,Guayaquil,Miscellaneous,277.6200
+2022-06-01,Guayaquil,Total,774.9300
+2022-06-01,Machala,Clothing,57.2000
+2022-06-01,Machala,Food and beverages,243.7900
+2022-06-01,Machala,Housing,183.1200
+2022-06-01,Machala,Miscellaneous,253.0400
+2022-06-01,Machala,Total,737.1500
+2022-06-01,Quito,Clothing,54.6800
+2022-06-01,Quito,Food and beverages,259.5000
+2022-06-01,Quito,Housing,193.6100
+2022-06-01,Quito,Miscellaneous,256.7000
+2022-06-01,Quito,Total,764.4800
+2022-07-01,Ambato,Clothing,52.8200
+2022-07-01,Ambato,Food and beverages,261.1800
+2022-07-01,Ambato,Housing,183.0000
+2022-07-01,Ambato,Miscellaneous,252.8700
+2022-07-01,Ambato,Total,749.8700
+2022-07-01,Cuenca,Clothing,51.6800
+2022-07-01,Cuenca,Food and beverages,248.5500
+2022-07-01,Cuenca,Housing,237.2100
+2022-07-01,Cuenca,Miscellaneous,247.6000
+2022-07-01,Cuenca,Total,785.0300
+2022-07-01,Guayaquil,Clothing,48.3000
+2022-07-01,Guayaquil,Food and beverages,246.5700
+2022-07-01,Guayaquil,Housing,201.3700
+2022-07-01,Guayaquil,Miscellaneous,277.1300
+2022-07-01,Guayaquil,Total,773.3700
+2022-07-01,Machala,Clothing,55.7700
+2022-07-01,Machala,Food and beverages,242.1000
+2022-07-01,Machala,Housing,182.4200
+2022-07-01,Machala,Miscellaneous,256.4200
+2022-07-01,Machala,Total,736.7100
+2022-07-01,Quito,Clothing,54.8100
+2022-07-01,Quito,Food and beverages,261.9400
+2022-07-01,Quito,Housing,194.0000
+2022-07-01,Quito,Miscellaneous,257.8900
+2022-07-01,Quito,Total,768.6300
+2022-08-01,Ambato,Clothing,53.1300
+2022-08-01,Ambato,Food and beverages,261.3500
+2022-08-01,Ambato,Housing,184.6300
+2022-08-01,Ambato,Miscellaneous,248.6100
+2022-08-01,Ambato,Total,747.7200
+2022-08-01,Cuenca,Clothing,52.0000
+2022-08-01,Cuenca,Food and beverages,244.9000
+2022-08-01,Cuenca,Housing,237.8900
+2022-08-01,Cuenca,Miscellaneous,246.9900
+2022-08-01,Cuenca,Total,781.7800
+2022-08-01,Guayaquil,Clothing,48.1500
+2022-08-01,Guayaquil,Food and beverages,246.1500
+2022-08-01,Guayaquil,Housing,201.2500
+2022-08-01,Guayaquil,Miscellaneous,275.2800
+2022-08-01,Guayaquil,Total,770.8300
+2022-08-01,Machala,Clothing,54.7800
+2022-08-01,Machala,Food and beverages,241.3900
+2022-08-01,Machala,Housing,182.0300
+2022-08-01,Machala,Miscellaneous,258.5600
+2022-08-01,Machala,Total,736.7600
+2022-08-01,Quito,Clothing,54.8300
+2022-08-01,Quito,Food and beverages,265.8700
+2022-08-01,Quito,Housing,193.7000
+2022-08-01,Quito,Miscellaneous,257.7500
+2022-08-01,Quito,Total,772.1400
+2022-09-01,Ambato,Clothing,53.9300
+2022-09-01,Ambato,Food and beverages,265.3500
+2022-09-01,Ambato,Housing,184.4400
+2022-09-01,Ambato,Miscellaneous,253.5700
+2022-09-01,Ambato,Total,757.2900
+2022-09-01,Cuenca,Clothing,52.3100
+2022-09-01,Cuenca,Food and beverages,246.3400
+2022-09-01,Cuenca,Housing,239.6500
+2022-09-01,Cuenca,Miscellaneous,247.4500
+2022-09-01,Cuenca,Total,785.7500
+2022-09-01,Guayaquil,Clothing,48.5900
+2022-09-01,Guayaquil,Food and beverages,245.7400
+2022-09-01,Guayaquil,Housing,202.0600
+2022-09-01,Guayaquil,Miscellaneous,276.2500
+2022-09-01,Guayaquil,Total,772.6400
+2022-09-01,Machala,Clothing,54.7000
+2022-09-01,Machala,Food and beverages,243.3600
+2022-09-01,Machala,Housing,182.0800
+2022-09-01,Machala,Miscellaneous,260.0500
+2022-09-01,Machala,Total,740.1900
+2022-09-01,Quito,Clothing,61.5200
+2022-09-01,Quito,Food and beverages,267.4800
+2022-09-01,Quito,Housing,193.7000
+2022-09-01,Quito,Miscellaneous,259.6600
+2022-09-01,Quito,Total,782.3400
+2022-10-01,Ambato,Clothing,54.4900
+2022-10-01,Ambato,Food and beverages,266.1900
+2022-10-01,Ambato,Housing,183.8800
+2022-10-01,Ambato,Miscellaneous,256.1300
+2022-10-01,Ambato,Total,760.7000
+2022-10-01,Cuenca,Clothing,52.3500
+2022-10-01,Cuenca,Food and beverages,246.0300
+2022-10-01,Cuenca,Housing,239.9300
+2022-10-01,Cuenca,Miscellaneous,246.0400
+2022-10-01,Cuenca,Total,784.3500
+2022-10-01,Guayaquil,Clothing,47.8700
+2022-10-01,Guayaquil,Food and beverages,243.8900
+2022-10-01,Guayaquil,Housing,202.4600
+2022-10-01,Guayaquil,Miscellaneous,277.7500
+2022-10-01,Guayaquil,Total,771.9700
+2022-10-01,Machala,Clothing,53.9300
+2022-10-01,Machala,Food and beverages,242.2700
+2022-10-01,Machala,Housing,182.4000
+2022-10-01,Machala,Miscellaneous,255.4500
+2022-10-01,Machala,Total,734.0500
+2022-10-01,Quito,Clothing,62.0700
+2022-10-01,Quito,Food and beverages,269.5900
+2022-10-01,Quito,Housing,194.0000
+2022-10-01,Quito,Miscellaneous,261.3400
+2022-10-01,Quito,Total,787.0000
+2022-11-01,Ambato,Clothing,53.6900
+2022-11-01,Ambato,Food and beverages,265.1700
+2022-11-01,Ambato,Housing,183.6200
+2022-11-01,Ambato,Miscellaneous,256.4300
+2022-11-01,Ambato,Total,758.9100
+2022-11-01,Cuenca,Clothing,53.2300
+2022-11-01,Cuenca,Food and beverages,248.3600
+2022-11-01,Cuenca,Housing,240.1000
+2022-11-01,Cuenca,Miscellaneous,246.6900
+2022-11-01,Cuenca,Total,788.3800
+2022-11-01,Guayaquil,Clothing,47.9100
+2022-11-01,Guayaquil,Food and beverages,246.8600
+2022-11-01,Guayaquil,Housing,202.9400
+2022-11-01,Guayaquil,Miscellaneous,281.0100
+2022-11-01,Guayaquil,Total,778.7200
+2022-11-01,Machala,Clothing,54.2100
+2022-11-01,Machala,Food and beverages,242.7700
+2022-11-01,Machala,Housing,182.2400
+2022-11-01,Machala,Miscellaneous,259.2600
+2022-11-01,Machala,Total,738.4700
+2022-11-01,Quito,Clothing,62.5100
+2022-11-01,Quito,Food and beverages,270.1200
+2022-11-01,Quito,Housing,194.2600
+2022-11-01,Quito,Miscellaneous,264.5900
+2022-11-01,Quito,Total,791.4800
+2022-12-01,Ambato,Clothing,53.5600
+2022-12-01,Ambato,Food and beverages,264.6200
+2022-12-01,Ambato,Housing,183.0700
+2022-12-01,Ambato,Miscellaneous,255.5300
+2022-12-01,Ambato,Total,756.7800
+2022-12-01,Cuenca,Clothing,52.9200
+2022-12-01,Cuenca,Food and beverages,245.6200
+2022-12-01,Cuenca,Housing,240.3200
+2022-12-01,Cuenca,Miscellaneous,253.8700
+2022-12-01,Cuenca,Total,792.7200
+2022-12-01,Guayaquil,Clothing,47.6800
+2022-12-01,Guayaquil,Food and beverages,247.0800
+2022-12-01,Guayaquil,Housing,202.9500
+2022-12-01,Guayaquil,Miscellaneous,278.2600
+2022-12-01,Guayaquil,Total,775.9800
+2022-12-01,Machala,Clothing,53.8100
+2022-12-01,Machala,Food and beverages,245.7200
+2022-12-01,Machala,Housing,182.9100
+2022-12-01,Machala,Miscellaneous,258.1400
+2022-12-01,Machala,Total,740.5800
+2022-12-01,Quito,Clothing,61.4800
+2022-12-01,Quito,Food and beverages,269.5900
+2022-12-01,Quito,Housing,194.4000
+2022-12-01,Quito,Miscellaneous,266.8900
+2022-12-01,Quito,Total,792.3500
+2023-01-01,Ambato,Clothing,52.7100
+2023-01-01,Ambato,Food and beverages,262.9400
+2023-01-01,Ambato,Housing,183.5600
+2023-01-01,Ambato,Miscellaneous,254.4700
+2023-01-01,Ambato,Total,753.6800
+2023-01-01,Cuenca,Clothing,52.7400
+2023-01-01,Cuenca,Food and beverages,247.6500
+2023-01-01,Cuenca,Housing,240.7600
+2023-01-01,Cuenca,Miscellaneous,255.3700
+2023-01-01,Cuenca,Total,796.5200
+2023-01-01,Guayaquil,Clothing,48.9400
+2023-01-01,Guayaquil,Food and beverages,248.0200
+2023-01-01,Guayaquil,Housing,203.3500
+2023-01-01,Guayaquil,Miscellaneous,278.4900
+2023-01-01,Guayaquil,Total,778.7900
+2023-01-01,Machala,Clothing,54.9100
+2023-01-01,Machala,Food and beverages,247.0900
+2023-01-01,Machala,Housing,183.4800
+2023-01-01,Machala,Miscellaneous,259.2400
+2023-01-01,Machala,Total,744.7100
+2023-01-01,Quito,Clothing,60.9600
+2023-01-01,Quito,Food and beverages,267.8700
+2023-01-01,Quito,Housing,194.4500
+2023-01-01,Quito,Miscellaneous,270.2100
+2023-01-01,Quito,Total,793.4900
+2023-02-01,Ambato,Clothing,53.5800
+2023-02-01,Ambato,Food and beverages,264.1300
+2023-02-01,Ambato,Housing,188.5500
+2023-02-01,Ambato,Miscellaneous,256.5300
+2023-02-01,Ambato,Total,762.8000
+2023-02-01,Cuenca,Clothing,52.9900
+2023-02-01,Cuenca,Food and beverages,248.9200
+2023-02-01,Cuenca,Housing,241.7800
+2023-02-01,Cuenca,Miscellaneous,264.5500
+2023-02-01,Cuenca,Total,808.2400
+2023-02-01,Guayaquil,Clothing,49.0500
+2023-02-01,Guayaquil,Food and beverages,245.7200
+2023-02-01,Guayaquil,Housing,204.4100
+2023-02-01,Guayaquil,Miscellaneous,284.3100
+2023-02-01,Guayaquil,Total,783.5000
+2023-02-01,Machala,Clothing,51.2400
+2023-02-01,Machala,Food and beverages,247.0700
+2023-02-01,Machala,Housing,183.3900
+2023-02-01,Machala,Miscellaneous,259.6900
+2023-02-01,Machala,Total,741.3900
+2023-02-01,Quito,Clothing,60.2100
+2023-02-01,Quito,Food and beverages,265.1000
+2023-02-01,Quito,Housing,194.4000
+2023-02-01,Quito,Miscellaneous,267.0300
+2023-02-01,Quito,Total,786.7400
+2023-03-01,Ambato,Clothing,54.9600
+2023-03-01,Ambato,Food and beverages,254.5900
+2023-03-01,Ambato,Housing,184.1100
+2023-03-01,Ambato,Miscellaneous,255.6400
+2023-03-01,Ambato,Total,749.3000
+2023-03-01,Cuenca,Clothing,52.9500
+2023-03-01,Cuenca,Food and beverages,248.5000
+2023-03-01,Cuenca,Housing,242.1700
+2023-03-01,Cuenca,Miscellaneous,256.9900
+2023-03-01,Cuenca,Total,800.6100
+2023-03-01,Guayaquil,Clothing,50.0700
+2023-03-01,Guayaquil,Food and beverages,247.2900
+2023-03-01,Guayaquil,Housing,204.4600
+2023-03-01,Guayaquil,Miscellaneous,280.3700
+2023-03-01,Guayaquil,Total,782.1900
+2023-03-01,Machala,Clothing,51.4700
+2023-03-01,Machala,Food and beverages,246.2100
+2023-03-01,Machala,Housing,183.4100
+2023-03-01,Machala,Miscellaneous,266.8300
+2023-03-01,Machala,Total,747.9200
+2023-03-01,Quito,Clothing,60.5400
+2023-03-01,Quito,Food and beverages,266.9300
+2023-03-01,Quito,Housing,194.6600
+2023-03-01,Quito,Miscellaneous,269.1700
+2023-03-01,Quito,Total,791.3000
+2023-04-01,Ambato,Clothing,54.1600
+2023-04-01,Ambato,Food and beverages,252.6600
+2023-04-01,Ambato,Housing,185.5800
+2023-04-01,Ambato,Miscellaneous,263.4500
+2023-04-01,Ambato,Total,755.8500
+2023-04-01,Cuenca,Clothing,53.6700
+2023-04-01,Cuenca,Food and beverages,250.9100
+2023-04-01,Cuenca,Housing,242.2700
+2023-04-01,Cuenca,Miscellaneous,253.5400
+2023-04-01,Cuenca,Total,800.4000
+2023-04-01,Guayaquil,Clothing,48.9000
+2023-04-01,Guayaquil,Food and beverages,246.8100
+2023-04-01,Guayaquil,Housing,204.7900
+2023-04-01,Guayaquil,Miscellaneous,280.8700
+2023-04-01,Guayaquil,Total,781.3700
+2023-04-01,Machala,Clothing,49.9900
+2023-04-01,Machala,Food and beverages,245.9900
+2023-04-01,Machala,Housing,182.8600
+2023-04-01,Machala,Miscellaneous,261.6300
+2023-04-01,Machala,Total,740.4700
+2023-04-01,Quito,Clothing,60.5000
+2023-04-01,Quito,Food and beverages,262.2100
+2023-04-01,Quito,Housing,194.9300
+2023-04-01,Quito,Miscellaneous,272.5400
+2023-04-01,Quito,Total,790.1700
+2023-06-01,Ambato,Clothing,52.5800
+2023-06-01,Ambato,Food and beverages,263.2300
+2023-06-01,Ambato,Housing,186.0200
+2023-06-01,Ambato,Miscellaneous,259.0100
+2023-06-01,Ambato,Total,760.8500
+2023-06-01,Cuenca,Clothing,52.4600
+2023-06-01,Cuenca,Food and beverages,251.9700
+2023-06-01,Cuenca,Housing,242.7900
+2023-06-01,Cuenca,Miscellaneous,255.5100
+2023-06-01,Cuenca,Total,802.7300
+2023-06-01,Guayaquil,Clothing,48.6700
+2023-06-01,Guayaquil,Food and beverages,250.6800
+2023-06-01,Guayaquil,Housing,204.4400
+2023-06-01,Guayaquil,Miscellaneous,286.2200
+2023-06-01,Guayaquil,Total,790.0100
+2023-06-01,Machala,Clothing,51.2400
+2023-06-01,Machala,Food and beverages,246.2300
+2023-06-01,Machala,Housing,183.5700
+2023-06-01,Machala,Miscellaneous,260.8700
+2023-06-01,Machala,Total,741.9100
+2023-06-01,Quito,Clothing,60.1200
+2023-06-01,Quito,Food and beverages,268.3000
+2023-06-01,Quito,Housing,196.1700
+2023-06-01,Quito,Miscellaneous,275.3600
+2023-06-01,Quito,Total,799.9500
+2023-07-01,Ambato,Clothing,51.7000
+2023-07-01,Ambato,Food and beverages,266.7400
+2023-07-01,Ambato,Housing,186.7100
+2023-07-01,Ambato,Miscellaneous,262.8900
+2023-07-01,Ambato,Total,768.0500
+2023-07-01,Cuenca,Clothing,52.2000
+2023-07-01,Cuenca,Food and beverages,256.5800
+2023-07-01,Cuenca,Housing,242.7000
+2023-07-01,Cuenca,Miscellaneous,256.8400
+2023-07-01,Cuenca,Total,808.3200
+2023-07-01,Guayaquil,Clothing,49.5600
+2023-07-01,Guayaquil,Food and beverages,255.2600
+2023-07-01,Guayaquil,Housing,204.6400
+2023-07-01,Guayaquil,Miscellaneous,290.9900
+2023-07-01,Guayaquil,Total,800.4600
+2023-07-01,Machala,Clothing,50.9900
+2023-07-01,Machala,Food and beverages,248.9400
+2023-07-01,Machala,Housing,183.2000
+2023-07-01,Machala,Miscellaneous,262.0300
+2023-07-01,Machala,Total,745.1700
+2023-07-01,Quito,Clothing,59.0200
+2023-07-01,Quito,Food and beverages,281.0700
+2023-07-01,Quito,Housing,196.1900
+2023-07-01,Quito,Miscellaneous,275.6400
+2023-07-01,Quito,Total,811.9100
+2023-08-01,Ambato,Clothing,49.3900
+2023-08-01,Ambato,Food and beverages,270.2900
+2023-08-01,Ambato,Housing,187.5700
+2023-08-01,Ambato,Miscellaneous,265.7000
+2023-08-01,Ambato,Total,772.9500
+2023-08-01,Cuenca,Clothing,52.6200
+2023-08-01,Cuenca,Food and beverages,261.8100
+2023-08-01,Cuenca,Housing,242.8100
+2023-08-01,Cuenca,Miscellaneous,257.0300
+2023-08-01,Cuenca,Total,814.2700
+2023-08-01,Guayaquil,Clothing,50.0100
+2023-08-01,Guayaquil,Food and beverages,258.7600
+2023-08-01,Guayaquil,Housing,205.3900
+2023-08-01,Guayaquil,Miscellaneous,289.1600
+2023-08-01,Guayaquil,Total,803.3200
+2023-08-01,Machala,Clothing,51.1600
+2023-08-01,Machala,Food and beverages,250.3200
+2023-08-01,Machala,Housing,183.6400
+2023-08-01,Machala,Miscellaneous,263.7700
+2023-08-01,Machala,Total,748.9000
+2023-08-01,Quito,Clothing,60.6500
+2023-08-01,Quito,Food and beverages,283.2100
+2023-08-01,Quito,Housing,196.1700
+2023-08-01,Quito,Miscellaneous,279.2400
+2023-08-01,Quito,Total,819.2600
+2023-09-01,Ambato,Clothing,49.2000
+2023-09-01,Ambato,Food and beverages,268.6100
+2023-09-01,Ambato,Housing,186.7000
+2023-09-01,Ambato,Miscellaneous,260.4000
+2023-09-01,Ambato,Total,764.9200
+2023-09-01,Cuenca,Clothing,52.5900
+2023-09-01,Cuenca,Food and beverages,261.5100
+2023-09-01,Cuenca,Housing,243.1200
+2023-09-01,Cuenca,Miscellaneous,255.9600
+2023-09-01,Cuenca,Total,813.1800
+2023-09-01,Guayaquil,Clothing,49.9700
+2023-09-01,Guayaquil,Food and beverages,255.9200
+2023-09-01,Guayaquil,Housing,205.6200
+2023-09-01,Guayaquil,Miscellaneous,291.7700
+2023-09-01,Guayaquil,Total,803.2800
+2023-09-01,Machala,Clothing,50.2600
+2023-09-01,Machala,Food and beverages,248.9100
+2023-09-01,Machala,Housing,183.3000
+2023-09-01,Machala,Miscellaneous,264.4900
+2023-09-01,Machala,Total,746.9600
+2023-09-01,Quito,Clothing,61.2900
+2023-09-01,Quito,Food and beverages,280.6800
+2023-09-01,Quito,Housing,195.9900
+2023-09-01,Quito,Miscellaneous,279.3100
+2023-09-01,Quito,Total,817.2700
+2023-10-01,Ambato,Clothing,47.5600
+2023-10-01,Ambato,Food and beverages,269.2500
+2023-10-01,Ambato,Housing,187.3800
+2023-10-01,Ambato,Miscellaneous,261.7600
+2023-10-01,Ambato,Total,765.9600
+2023-10-01,Cuenca,Clothing,53.1000
+2023-10-01,Cuenca,Food and beverages,260.8500
+2023-10-01,Cuenca,Housing,243.5400
+2023-10-01,Cuenca,Miscellaneous,256.8400
+2023-10-01,Cuenca,Total,814.3300
+2023-10-01,Guayaquil,Clothing,48.7800
+2023-10-01,Guayaquil,Food and beverages,256.8500
+2023-10-01,Guayaquil,Housing,206.1400
+2023-10-01,Guayaquil,Miscellaneous,289.2700
+2023-10-01,Guayaquil,Total,801.0400
+2023-10-01,Machala,Clothing,52.3000
+2023-10-01,Machala,Food and beverages,248.6500
+2023-10-01,Machala,Housing,183.3700
+2023-10-01,Machala,Miscellaneous,267.4600
+2023-10-01,Machala,Total,751.7700
+2023-10-01,Quito,Clothing,63.5500
+2023-10-01,Quito,Food and beverages,287.5700
+2023-10-01,Quito,Housing,195.3000
+2023-10-01,Quito,Miscellaneous,275.2300
+2023-10-01,Quito,Total,821.6600
+2023-11-01,Ambato,Clothing,49.6400
+2023-11-01,Ambato,Food and beverages,274.0800
+2023-11-01,Ambato,Housing,187.7400
+2023-11-01,Ambato,Miscellaneous,265.2900
+2023-11-01,Ambato,Total,776.7500
+2023-11-01,Cuenca,Clothing,53.1400
+2023-11-01,Cuenca,Food and beverages,259.5000
+2023-11-01,Cuenca,Housing,243.7800
+2023-11-01,Cuenca,Miscellaneous,259.4300
+2023-11-01,Cuenca,Total,815.8500
+2023-11-01,Guayaquil,Clothing,48.6300
+2023-11-01,Guayaquil,Food and beverages,255.7500
+2023-11-01,Guayaquil,Housing,206.3300
+2023-11-01,Guayaquil,Miscellaneous,290.0700
+2023-11-01,Guayaquil,Total,800.7800
+2023-11-01,Machala,Clothing,51.2800
+2023-11-01,Machala,Food and beverages,248.1400
+2023-11-01,Machala,Housing,183.5900
+2023-11-01,Machala,Miscellaneous,268.8100
+2023-11-01,Machala,Total,751.8200
+2023-11-01,Quito,Clothing,63.1800
+2023-11-01,Quito,Food and beverages,283.4400
+2023-11-01,Quito,Housing,195.3200
+2023-11-01,Quito,Miscellaneous,277.4400
+2023-11-01,Quito,Total,819.3700
+2023-12-01,Ambato,Clothing,50.7100
+2023-12-01,Ambato,Food and beverages,274.7200
+2023-12-01,Ambato,Housing,188.5400
+2023-12-01,Ambato,Miscellaneous,265.6900
+2023-12-01,Ambato,Total,779.6600
+2023-12-01,Cuenca,Clothing,53.7600
+2023-12-01,Cuenca,Food and beverages,258.7600
+2023-12-01,Cuenca,Housing,243.9100
+2023-12-01,Cuenca,Miscellaneous,261.1100
+2023-12-01,Cuenca,Total,817.5400
+2023-12-01,Guayaquil,Clothing,49.7000
+2023-12-01,Guayaquil,Food and beverages,258.9800
+2023-12-01,Guayaquil,Housing,206.3900
+2023-12-01,Guayaquil,Miscellaneous,290.3200
+2023-12-01,Guayaquil,Total,805.3900
+2023-12-01,Machala,Clothing,50.6900
+2023-12-01,Machala,Food and beverages,247.3200
+2023-12-01,Machala,Housing,184.0600
+2023-12-01,Machala,Miscellaneous,269.7700
+2023-12-01,Machala,Total,751.8300
+2023-12-01,Quito,Clothing,62.8900
+2023-12-01,Quito,Food and beverages,286.2200
+2023-12-01,Quito,Housing,195.4300
+2023-12-01,Quito,Miscellaneous,286.2300
+2023-12-01,Quito,Total,830.7600
+2024-01-01,Ambato,Clothing,51.9100
+2024-01-01,Ambato,Food and beverages,274.0600
+2024-01-01,Ambato,Housing,189.3800
+2024-01-01,Ambato,Miscellaneous,266.6900
+2024-01-01,Ambato,Total,782.0400
+2024-01-01,Cuenca,Clothing,54.5100
+2024-01-01,Cuenca,Food and beverages,262.0700
+2024-01-01,Cuenca,Housing,243.1700
+2024-01-01,Cuenca,Miscellaneous,262.1300
+2024-01-01,Cuenca,Total,821.8800
+2024-01-01,Guayaquil,Clothing,50.0000
+2024-01-01,Guayaquil,Food and beverages,258.2500
+2024-01-01,Guayaquil,Housing,206.7000
+2024-01-01,Guayaquil,Miscellaneous,289.9600
+2024-01-01,Guayaquil,Total,804.9100
+2024-01-01,Machala,Clothing,50.7000
+2024-01-01,Machala,Food and beverages,252.0500
+2024-01-01,Machala,Housing,184.3700
+2024-01-01,Machala,Miscellaneous,269.6500
+2024-01-01,Machala,Total,756.7800
+2024-01-01,Quito,Clothing,62.1700
+2024-01-01,Quito,Food and beverages,289.3600
+2024-01-01,Quito,Housing,194.9900
+2024-01-01,Quito,Miscellaneous,287.4500
+2024-01-01,Quito,Total,833.9700
+2024-02-01,Ambato,Clothing,51.8500
+2024-02-01,Ambato,Food and beverages,277.1700
+2024-02-01,Ambato,Housing,189.2700
+2024-02-01,Ambato,Miscellaneous,268.3000
+2024-02-01,Ambato,Total,786.6000
+2024-02-01,Cuenca,Clothing,54.5000
+2024-02-01,Cuenca,Food and beverages,262.7500
+2024-02-01,Cuenca,Housing,243.9500
+2024-02-01,Cuenca,Miscellaneous,263.6800
+2024-02-01,Cuenca,Total,824.8700
+2024-02-01,Guayaquil,Clothing,49.8800
+2024-02-01,Guayaquil,Food and beverages,257.7100
+2024-02-01,Guayaquil,Housing,206.7800
+2024-02-01,Guayaquil,Miscellaneous,288.4600
+2024-02-01,Guayaquil,Total,802.8300
+2024-02-01,Machala,Clothing,51.4600
+2024-02-01,Machala,Food and beverages,246.7600
+2024-02-01,Machala,Housing,184.8200
+2024-02-01,Machala,Miscellaneous,270.2200
+2024-02-01,Machala,Total,753.2700
+2024-02-01,Quito,Clothing,62.2900
+2024-02-01,Quito,Food and beverages,295.6900
+2024-02-01,Quito,Housing,194.9700
+2024-02-01,Quito,Miscellaneous,285.1700
+2024-02-01,Quito,Total,838.1300
+2024-03-01,Ambato,Clothing,51.4800
+2024-03-01,Ambato,Food and beverages,275.4700
+2024-03-01,Ambato,Housing,189.2000
+2024-03-01,Ambato,Miscellaneous,269.7100
+2024-03-01,Ambato,Total,785.8600
+2024-03-01,Cuenca,Clothing,55.4100
+2024-03-01,Cuenca,Food and beverages,261.9600
+2024-03-01,Cuenca,Housing,244.1700
+2024-03-01,Cuenca,Miscellaneous,271.8500
+2024-03-01,Cuenca,Total,833.3800
+2024-03-01,Guayaquil,Clothing,49.3100
+2024-03-01,Guayaquil,Food and beverages,258.4000
+2024-03-01,Guayaquil,Housing,205.8600
+2024-03-01,Guayaquil,Miscellaneous,294.1100
+2024-03-01,Guayaquil,Total,807.6800
+2024-03-01,Machala,Clothing,51.9000
+2024-03-01,Machala,Food and beverages,249.9300
+2024-03-01,Machala,Housing,185.1300
+2024-03-01,Machala,Miscellaneous,271.3200
+2024-03-01,Machala,Total,758.2800
+2024-03-01,Quito,Clothing,62.6600
+2024-03-01,Quito,Food and beverages,289.1000
+2024-03-01,Quito,Housing,195.1000
+2024-03-01,Quito,Miscellaneous,284.0500
+2024-03-01,Quito,Total,830.9200
+2024-04-01,Ambato,Clothing,52.6900
+2024-04-01,Ambato,Food and beverages,269.9700
+2024-04-01,Ambato,Housing,188.5400
+2024-04-01,Ambato,Miscellaneous,271.6800
+2024-04-01,Ambato,Total,782.8800
+2024-04-01,Cuenca,Clothing,55.7900
+2024-04-01,Cuenca,Food and beverages,261.9900
+2024-04-01,Cuenca,Housing,246.7000
+2024-04-01,Cuenca,Miscellaneous,263.9900
+2024-04-01,Cuenca,Total,828.4700
+2024-04-01,Guayaquil,Clothing,50.3300
+2024-04-01,Guayaquil,Food and beverages,258.3100
+2024-04-01,Guayaquil,Housing,206.4900
+2024-04-01,Guayaquil,Miscellaneous,296.7500
+2024-04-01,Guayaquil,Total,811.8900
+2024-04-01,Machala,Clothing,53.2800
+2024-04-01,Machala,Food and beverages,253.7500
+2024-04-01,Machala,Housing,185.5500
+2024-04-01,Machala,Miscellaneous,275.6900
+2024-04-01,Machala,Total,768.2600
+2024-04-01,Quito,Clothing,63.9200
+2024-04-01,Quito,Food and beverages,287.5200
+2024-04-01,Quito,Housing,195.4800
+2024-04-01,Quito,Miscellaneous,282.1300
+2024-04-01,Quito,Total,829.0600
+2024-05-01,Ambato,Clothing,52.4300
+2024-05-01,Ambato,Food and beverages,270.1000
+2024-05-01,Ambato,Housing,187.3500
+2024-05-01,Ambato,Miscellaneous,272.8400
+2024-05-01,Ambato,Total,782.7200
+2024-05-01,Cuenca,Clothing,55.8100
+2024-05-01,Cuenca,Food and beverages,263.2700
+2024-05-01,Cuenca,Housing,246.8800
+2024-05-01,Cuenca,Miscellaneous,266.0400
+2024-05-01,Cuenca,Total,832.0000
+2024-05-01,Guayaquil,Clothing,50.4400
+2024-05-01,Guayaquil,Food and beverages,258.4000
+2024-05-01,Guayaquil,Housing,206.3100
+2024-05-01,Guayaquil,Miscellaneous,299.3600
+2024-05-01,Guayaquil,Total,814.5200
+2024-05-01,Machala,Clothing,52.9600
+2024-05-01,Machala,Food and beverages,253.6700
+2024-05-01,Machala,Housing,185.6100
+2024-05-01,Machala,Miscellaneous,277.7000
+2024-05-01,Machala,Total,769.9300
+2024-05-01,Quito,Clothing,64.0000
+2024-05-01,Quito,Food and beverages,284.5300
+2024-05-01,Quito,Housing,195.6000
+2024-05-01,Quito,Miscellaneous,282.7000
+2024-05-01,Quito,Total,826.8200
+2024-06-01,Ambato,Clothing,52.7400
+2024-06-01,Ambato,Food and beverages,268.8900
+2024-06-01,Ambato,Housing,182.0600
+2024-06-01,Ambato,Miscellaneous,273.8000
+2024-06-01,Ambato,Total,777.4800
+2024-06-01,Cuenca,Clothing,55.9400
+2024-06-01,Cuenca,Food and beverages,263.1800
+2024-06-01,Cuenca,Housing,242.7200
+2024-06-01,Cuenca,Miscellaneous,273.1100
+2024-06-01,Cuenca,Total,834.9500
+2024-06-01,Guayaquil,Clothing,51.0300
+2024-06-01,Guayaquil,Food and beverages,254.5500
+2024-06-01,Guayaquil,Housing,202.6300
+2024-06-01,Guayaquil,Miscellaneous,296.4700
+2024-06-01,Guayaquil,Total,804.6800
+2024-06-01,Machala,Clothing,53.0600
+2024-06-01,Machala,Food and beverages,252.8200
+2024-06-01,Machala,Housing,180.6000
+2024-06-01,Machala,Miscellaneous,276.2500
+2024-06-01,Machala,Total,762.7200
+2024-06-01,Quito,Clothing,64.7300
+2024-06-01,Quito,Food and beverages,280.3500
+2024-06-01,Quito,Housing,190.7800
+2024-06-01,Quito,Miscellaneous,278.8000
+2024-06-01,Quito,Total,814.6600
+2024-07-01,Ambato,Clothing,52.0300
+2024-07-01,Ambato,Food and beverages,265.6700
+2024-07-01,Ambato,Housing,187.1800
+2024-07-01,Ambato,Miscellaneous,273.1900
+2024-07-01,Ambato,Total,778.0700
+2024-07-01,Cuenca,Clothing,56.0600
+2024-07-01,Cuenca,Food and beverages,260.9700
+2024-07-01,Cuenca,Housing,249.0200
+2024-07-01,Cuenca,Miscellaneous,274.1900
+2024-07-01,Cuenca,Total,840.2400
+2024-07-01,Guayaquil,Clothing,50.0500
+2024-07-01,Guayaquil,Food and beverages,255.8800
+2024-07-01,Guayaquil,Housing,206.9300
+2024-07-01,Guayaquil,Miscellaneous,301.0500
+2024-07-01,Guayaquil,Total,813.9100
+2024-07-01,Machala,Clothing,52.4900
+2024-07-01,Machala,Food and beverages,255.6900
+2024-07-01,Machala,Housing,186.0700
+2024-07-01,Machala,Miscellaneous,276.8200
+2024-07-01,Machala,Total,771.0700
+2024-07-01,Quito,Clothing,64.8700
+2024-07-01,Quito,Food and beverages,281.0300
+2024-07-01,Quito,Housing,196.0000
+2024-07-01,Quito,Miscellaneous,282.7300
+2024-07-01,Quito,Total,824.6200
+2024-08-01,Ambato,Clothing,51.9500
+2024-08-01,Ambato,Food and beverages,265.6400
+2024-08-01,Ambato,Housing,187.2000
+2024-08-01,Ambato,Miscellaneous,277.9500
+2024-08-01,Ambato,Total,782.7300
+2024-08-01,Cuenca,Clothing,56.1800
+2024-08-01,Cuenca,Food and beverages,260.6800
+2024-08-01,Cuenca,Housing,249.9700
+2024-08-01,Cuenca,Miscellaneous,269.8900
+2024-08-01,Cuenca,Total,836.7200
+2024-08-01,Guayaquil,Clothing,50.6900
+2024-08-01,Guayaquil,Food and beverages,253.3300
+2024-08-01,Guayaquil,Housing,206.7300
+2024-08-01,Guayaquil,Miscellaneous,300.5100
+2024-08-01,Guayaquil,Total,811.2600
+2024-08-01,Machala,Clothing,54.3800
+2024-08-01,Machala,Food and beverages,256.4900
+2024-08-01,Machala,Housing,185.7100
+2024-08-01,Machala,Miscellaneous,280.9100
+2024-08-01,Machala,Total,777.4900
+2024-08-01,Quito,Clothing,64.0600
+2024-08-01,Quito,Food and beverages,286.6600
+2024-08-01,Quito,Housing,195.6500
+2024-08-01,Quito,Miscellaneous,282.4700
+2024-08-01,Quito,Total,828.8400
+2024-09-01,Ambato,Clothing,51.7800
+2024-09-01,Ambato,Food and beverages,270.5200
+2024-09-01,Ambato,Housing,188.4200
+2024-09-01,Ambato,Miscellaneous,278.3200
+2024-09-01,Ambato,Total,789.0400
+2024-09-01,Cuenca,Clothing,55.6900
+2024-09-01,Cuenca,Food and beverages,260.2500
+2024-09-01,Cuenca,Housing,249.8100
+2024-09-01,Cuenca,Miscellaneous,275.6900
+2024-09-01,Cuenca,Total,841.4400
+2024-09-01,Guayaquil,Clothing,51.1200
+2024-09-01,Guayaquil,Food and beverages,257.7500
+2024-09-01,Guayaquil,Housing,208.2400
+2024-09-01,Guayaquil,Miscellaneous,300.9700
+2024-09-01,Guayaquil,Total,818.0700
+2024-09-01,Machala,Clothing,53.7600
+2024-09-01,Machala,Food and beverages,257.9700
+2024-09-01,Machala,Housing,186.0400
+2024-09-01,Machala,Miscellaneous,282.3100
+2024-09-01,Machala,Total,780.0900
+2024-09-01,Quito,Clothing,64.1400
+2024-09-01,Quito,Food and beverages,292.1600
+2024-09-01,Quito,Housing,195.5900
+2024-09-01,Quito,Miscellaneous,285.6300
+2024-09-01,Quito,Total,837.5100
+2024-10-01,Ambato,Clothing,51.1400
+2024-10-01,Ambato,Food and beverages,270.9500
+2024-10-01,Ambato,Housing,189.4000
+2024-10-01,Ambato,Miscellaneous,289.7000
+2024-10-01,Ambato,Total,801.2000
+2024-10-01,Cuenca,Clothing,55.7400
+2024-10-01,Cuenca,Food and beverages,261.0900
+2024-10-01,Cuenca,Housing,250.4300
+2024-10-01,Cuenca,Miscellaneous,272.5100
+2024-10-01,Cuenca,Total,839.7700
+2024-10-01,Guayaquil,Clothing,49.9200
+2024-10-01,Guayaquil,Food and beverages,256.8400
+2024-10-01,Guayaquil,Housing,208.8300
+2024-10-01,Guayaquil,Miscellaneous,300.7300
+2024-10-01,Guayaquil,Total,816.3200
+2024-10-01,Machala,Clothing,53.8700
+2024-10-01,Machala,Food and beverages,259.0700
+2024-10-01,Machala,Housing,186.0800
+2024-10-01,Machala,Miscellaneous,283.0100
+2024-10-01,Machala,Total,782.0300
+2024-10-01,Quito,Clothing,63.6700
+2024-10-01,Quito,Food and beverages,290.8400
+2024-10-01,Quito,Housing,195.5700
+2024-10-01,Quito,Miscellaneous,285.6000
+2024-10-01,Quito,Total,835.6900
+2024-11-01,Ambato,Clothing,51.4700
+2024-11-01,Ambato,Food and beverages,270.1000
+2024-11-01,Ambato,Housing,189.5100
+2024-11-01,Ambato,Miscellaneous,280.9600
+2024-11-01,Ambato,Total,792.0400
+2024-11-01,Cuenca,Clothing,55.7600
+2024-11-01,Cuenca,Food and beverages,259.2800
+2024-11-01,Cuenca,Housing,251.3300
+2024-11-01,Cuenca,Miscellaneous,273.1200
+2024-11-01,Cuenca,Total,839.4900
+2024-11-01,Guayaquil,Clothing,49.1400
+2024-11-01,Guayaquil,Food and beverages,256.3600
+2024-11-01,Guayaquil,Housing,209.1700
+2024-11-01,Guayaquil,Miscellaneous,300.1900
+2024-11-01,Guayaquil,Total,814.8600
+2024-11-01,Machala,Clothing,53.8500
+2024-11-01,Machala,Food and beverages,259.6400
+2024-11-01,Machala,Housing,186.3200
+2024-11-01,Machala,Miscellaneous,283.6800
+2024-11-01,Machala,Total,783.4900
+2024-11-01,Quito,Clothing,62.8800
+2024-11-01,Quito,Food and beverages,289.4900
+2024-11-01,Quito,Housing,195.8300
+2024-11-01,Quito,Miscellaneous,291.5000
+2024-11-01,Quito,Total,839.7000
+2024-12-01,Ambato,Clothing,50.7900
+2024-12-01,Ambato,Food and beverages,269.7500
+2024-12-01,Ambato,Housing,178.5700
+2024-12-01,Ambato,Miscellaneous,280.4400
+2024-12-01,Ambato,Total,779.5500
+2024-12-01,Cuenca,Clothing,56.1900
+2024-12-01,Cuenca,Food and beverages,259.5000
+2024-12-01,Cuenca,Housing,241.6500
+2024-12-01,Cuenca,Miscellaneous,276.6900
+2024-12-01,Cuenca,Total,834.0300
+2024-12-01,Guayaquil,Clothing,50.2700
+2024-12-01,Guayaquil,Food and beverages,257.7500
+2024-12-01,Guayaquil,Housing,201.3100
+2024-12-01,Guayaquil,Miscellaneous,298.1200
+2024-12-01,Guayaquil,Total,807.4400
+2024-12-01,Machala,Clothing,54.4900
+2024-12-01,Machala,Food and beverages,257.0700
+2024-12-01,Machala,Housing,175.8800
+2024-12-01,Machala,Miscellaneous,282.3700
+2024-12-01,Machala,Total,769.8200
+2024-12-01,Quito,Clothing,62.9900
+2024-12-01,Quito,Food and beverages,284.6100
+2024-12-01,Quito,Housing,195.7000
+2024-12-01,Quito,Miscellaneous,303.0700
+2024-12-01,Quito,Total,846.3800
+2025-01-01,Ambato,Clothing,50.3200
+2025-01-01,Ambato,Food and beverages,272.9600
+2025-01-01,Ambato,Housing,179.0200
+2025-01-01,Ambato,Miscellaneous,280.8300
+2025-01-01,Ambato,Total,783.1400
+2025-01-01,Cuenca,Clothing,56.5700
+2025-01-01,Cuenca,Food and beverages,262.5900
+2025-01-01,Cuenca,Housing,241.7700
+2025-01-01,Cuenca,Miscellaneous,275.1300
+2025-01-01,Cuenca,Total,836.0600
+2025-01-01,Guayaquil,Clothing,51.2900
+2025-01-01,Guayaquil,Food and beverages,258.8800
+2025-01-01,Guayaquil,Housing,202.1900
+2025-01-01,Guayaquil,Miscellaneous,300.4900
+2025-01-01,Guayaquil,Total,812.8500
+2025-01-01,Machala,Clothing,55.8300
+2025-01-01,Machala,Food and beverages,252.0600
+2025-01-01,Machala,Housing,176.2200
+2025-01-01,Machala,Miscellaneous,283.7800
+2025-01-01,Machala,Total,767.8900
+2025-01-01,Quito,Clothing,61.3500
+2025-01-01,Quito,Food and beverages,284.6200
+2025-01-01,Quito,Housing,191.7600
+2025-01-01,Quito,Miscellaneous,303.3700
+2025-01-01,Quito,Total,841.1100
+2025-02-01,Ambato,Clothing,51.0000
+2025-02-01,Ambato,Food and beverages,269.3000
+2025-02-01,Ambato,Housing,179.1200
+2025-02-01,Ambato,Miscellaneous,280.9600
+2025-02-01,Ambato,Total,780.3800
+2025-02-01,Cuenca,Clothing,56.3200
+2025-02-01,Cuenca,Food and beverages,264.4500
+2025-02-01,Cuenca,Housing,242.4700
+2025-02-01,Cuenca,Miscellaneous,278.2600
+2025-02-01,Cuenca,Total,841.5000
+2025-02-01,Guayaquil,Clothing,51.0100
+2025-02-01,Guayaquil,Food and beverages,259.7000
+2025-02-01,Guayaquil,Housing,203.0600
+2025-02-01,Guayaquil,Miscellaneous,306.0300
+2025-02-01,Guayaquil,Total,819.8000
+2025-02-01,Machala,Clothing,55.8700
+2025-02-01,Machala,Food and beverages,255.0200
+2025-02-01,Machala,Housing,176.5300
+2025-02-01,Machala,Miscellaneous,279.7600
+2025-02-01,Machala,Total,767.1900
+2025-02-01,Quito,Clothing,60.8700
+2025-02-01,Quito,Food and beverages,280.8300
+2025-02-01,Quito,Housing,192.3200
+2025-02-01,Quito,Miscellaneous,289.4100
+2025-02-01,Quito,Total,823.4300
+2025-03-01,Ambato,Clothing,52.8200
+2025-03-01,Ambato,Food and beverages,267.9700
+2025-03-01,Ambato,Housing,179.1500
+2025-03-01,Ambato,Miscellaneous,285.1100
+2025-03-01,Ambato,Total,785.0500
+2025-03-01,Cuenca,Clothing,56.1900
+2025-03-01,Cuenca,Food and beverages,263.8300
+2025-03-01,Cuenca,Housing,243.2400
+2025-03-01,Cuenca,Miscellaneous,278.9400
+2025-03-01,Cuenca,Total,842.1900
+2025-03-01,Guayaquil,Clothing,51.2800
+2025-03-01,Guayaquil,Food and beverages,257.0600
+2025-03-01,Guayaquil,Housing,203.4800
+2025-03-01,Guayaquil,Miscellaneous,307.8300
+2025-03-01,Guayaquil,Total,819.6400
+2025-03-01,Machala,Clothing,55.7900
+2025-03-01,Machala,Food and beverages,259.8800
+2025-03-01,Machala,Housing,176.5300
+2025-03-01,Machala,Miscellaneous,280.1700
+2025-03-01,Machala,Total,772.3700
+2025-03-01,Quito,Clothing,61.0400
+2025-03-01,Quito,Food and beverages,285.3700
+2025-03-01,Quito,Housing,192.6700
+2025-03-01,Quito,Miscellaneous,287.2000
+2025-03-01,Quito,Total,826.2800
+2025-04-01,Ambato,Clothing,53.0100
+2025-04-01,Ambato,Food and beverages,264.4300
+2025-04-01,Ambato,Housing,191.3000
+2025-04-01,Ambato,Miscellaneous,283.8800
+2025-04-01,Ambato,Total,792.6300
+2025-04-01,Cuenca,Clothing,56.2100
+2025-04-01,Cuenca,Food and beverages,263.8500
+2025-04-01,Cuenca,Housing,244.0400
+2025-04-01,Cuenca,Miscellaneous,281.4300
+2025-04-01,Cuenca,Total,845.5400
+2025-04-01,Guayaquil,Clothing,52.0000
+2025-04-01,Guayaquil,Food and beverages,256.0500
+2025-04-01,Guayaquil,Housing,203.9400
+2025-04-01,Guayaquil,Miscellaneous,307.5900
+2025-04-01,Guayaquil,Total,819.5800
+2025-04-01,Machala,Clothing,56.2600
+2025-04-01,Machala,Food and beverages,259.0100
+2025-04-01,Machala,Housing,177.0500
+2025-04-01,Machala,Miscellaneous,284.0900
+2025-04-01,Machala,Total,776.4100
+2025-04-01,Quito,Clothing,60.9900
+2025-04-01,Quito,Food and beverages,284.4900
+2025-04-01,Quito,Housing,200.9600
+2025-04-01,Quito,Miscellaneous,286.9400
+2025-04-01,Quito,Total,833.3800
+2025-05-01,Ambato,Clothing,52.7100
+2025-05-01,Ambato,Food and beverages,262.4800
+2025-05-01,Ambato,Housing,191.5600
+2025-05-01,Ambato,Miscellaneous,286.4300
+2025-05-01,Ambato,Total,793.1900
+2025-05-01,Cuenca,Clothing,56.5000
+2025-05-01,Cuenca,Food and beverages,264.2600
+2025-05-01,Cuenca,Housing,255.7900
+2025-05-01,Cuenca,Miscellaneous,283.5300
+2025-05-01,Cuenca,Total,860.0700
+2025-05-01,Guayaquil,Clothing,51.7400
+2025-05-01,Guayaquil,Food and beverages,256.2000
+2025-05-01,Guayaquil,Housing,214.7100
+2025-05-01,Guayaquil,Miscellaneous,299.5100
+2025-05-01,Guayaquil,Total,822.1600
+2025-05-01,Machala,Clothing,56.8400
+2025-05-01,Machala,Food and beverages,256.8500
+2025-05-01,Machala,Housing,188.3000
+2025-05-01,Machala,Miscellaneous,294.4500
+2025-05-01,Machala,Total,796.4500
+2025-05-01,Quito,Clothing,60.9200
+2025-05-01,Quito,Food and beverages,285.2800
+2025-05-01,Quito,Housing,201.0500
+2025-05-01,Quito,Miscellaneous,289.8300
+2025-05-01,Quito,Total,837.0700
+2025-06-01,Ambato,Clothing,51.7700
+2025-06-01,Ambato,Food and beverages,261.4300
+2025-06-01,Ambato,Housing,191.2200
+2025-06-01,Ambato,Miscellaneous,286.0800
+2025-06-01,Ambato,Total,790.5000
+2025-06-01,Cuenca,Clothing,57.7100
+2025-06-01,Cuenca,Food and beverages,261.6800
+2025-06-01,Cuenca,Housing,257.5900
+2025-06-01,Cuenca,Miscellaneous,281.1600
+2025-06-01,Cuenca,Total,858.1400
+2025-06-01,Guayaquil,Clothing,51.5000
+2025-06-01,Guayaquil,Food and beverages,256.5700
+2025-06-01,Guayaquil,Housing,215.3100
+2025-06-01,Guayaquil,Miscellaneous,301.9900
+2025-06-01,Guayaquil,Total,825.3700
+2025-06-01,Machala,Clothing,55.6500
+2025-06-01,Machala,Food and beverages,253.8700
+2025-06-01,Machala,Housing,188.1300
+2025-06-01,Machala,Miscellaneous,298.3000
+2025-06-01,Machala,Total,795.9500
+2025-06-01,Quito,Clothing,60.7900
+2025-06-01,Quito,Food and beverages,287.2200
+2025-06-01,Quito,Housing,201.1100
+2025-06-01,Quito,Miscellaneous,291.8800
+2025-06-01,Quito,Total,841.0000
+2025-07-01,Ambato,Clothing,49.2700
+2025-07-01,Ambato,Food and beverages,263.7600
+2025-07-01,Ambato,Housing,189.9100
+2025-07-01,Ambato,Miscellaneous,285.0400
+2025-07-01,Ambato,Total,787.9800
+2025-07-01,Cuenca,Clothing,56.2300
+2025-07-01,Cuenca,Food and beverages,264.2500
+2025-07-01,Cuenca,Housing,257.1500
+2025-07-01,Cuenca,Miscellaneous,283.8300
+2025-07-01,Cuenca,Total,861.4600
+2025-07-01,Guayaquil,Clothing,50.8400
+2025-07-01,Guayaquil,Food and beverages,257.6200
+2025-07-01,Guayaquil,Housing,215.7300
+2025-07-01,Guayaquil,Miscellaneous,300.6700
+2025-07-01,Guayaquil,Total,824.8700
+2025-07-01,Machala,Clothing,55.2600
+2025-07-01,Machala,Food and beverages,257.2000
+2025-07-01,Machala,Housing,188.8700
+2025-07-01,Machala,Miscellaneous,294.3300
+2025-07-01,Machala,Total,795.6600
+2025-07-01,Quito,Clothing,60.7800
+2025-07-01,Quito,Food and beverages,288.7900
+2025-07-01,Quito,Housing,201.0300
+2025-07-01,Quito,Miscellaneous,291.1900
+2025-07-01,Quito,Total,841.8000
+2025-08-01,Ambato,Clothing,48.6000
+2025-08-01,Ambato,Food and beverages,265.0700
+2025-08-01,Ambato,Housing,189.5500
+2025-08-01,Ambato,Miscellaneous,285.0800
+2025-08-01,Ambato,Total,788.2900
+2025-08-01,Cuenca,Clothing,55.9700
+2025-08-01,Cuenca,Food and beverages,262.4800
+2025-08-01,Cuenca,Housing,257.0300
+2025-08-01,Cuenca,Miscellaneous,284.8700
+2025-08-01,Cuenca,Total,860.3500
+2025-08-01,Guayaquil,Clothing,51.0100
+2025-08-01,Guayaquil,Food and beverages,257.1400
+2025-08-01,Guayaquil,Housing,216.4000
+2025-08-01,Guayaquil,Miscellaneous,301.3400
+2025-08-01,Guayaquil,Total,825.8900
+2025-08-01,Machala,Clothing,55.3600
+2025-08-01,Machala,Food and beverages,257.5800
+2025-08-01,Machala,Housing,188.8400
+2025-08-01,Machala,Miscellaneous,293.6100
+2025-08-01,Machala,Total,795.3900
+2025-08-01,Quito,Clothing,61.3000
+2025-08-01,Quito,Food and beverages,285.7500
+2025-08-01,Quito,Housing,201.0600
+2025-08-01,Quito,Miscellaneous,292.8100
+2025-08-01,Quito,Total,840.9200
+2025-09-01,Ambato,Clothing,49.1400
+2025-09-01,Ambato,Food and beverages,269.8700
+2025-09-01,Ambato,Housing,189.5300
+2025-09-01,Ambato,Miscellaneous,292.1100
+2025-09-01,Ambato,Total,800.6500
+2025-09-01,Cuenca,Clothing,56.1200
+2025-09-01,Cuenca,Food and beverages,264.2800
+2025-09-01,Cuenca,Housing,256.4900
+2025-09-01,Cuenca,Miscellaneous,290.9600
+2025-09-01,Cuenca,Total,867.8500
+2025-09-01,Guayaquil,Clothing,51.5500
+2025-09-01,Guayaquil,Food and beverages,258.4300
+2025-09-01,Guayaquil,Housing,218.2400
+2025-09-01,Guayaquil,Miscellaneous,307.9500
+2025-09-01,Guayaquil,Total,836.1700
+2025-09-01,Machala,Clothing,54.6200
+2025-09-01,Machala,Food and beverages,255.3400
+2025-09-01,Machala,Housing,189.2800
+2025-09-01,Machala,Miscellaneous,297.0500
+2025-09-01,Machala,Total,796.3000
+2025-09-01,Quito,Clothing,61.9000
+2025-09-01,Quito,Food and beverages,287.8600
+2025-09-01,Quito,Housing,201.2500
+2025-09-01,Quito,Miscellaneous,291.0900
+2025-09-01,Quito,Total,842.0900
+2025-10-01,Ambato,Clothing,51.5100
+2025-10-01,Ambato,Food and beverages,269.4600
+2025-10-01,Ambato,Housing,189.7500
+2025-10-01,Ambato,Miscellaneous,297.4500
+2025-10-01,Ambato,Total,808.1600
+2025-10-01,Cuenca,Clothing,57.4400
+2025-10-01,Cuenca,Food and beverages,265.0600
+2025-10-01,Cuenca,Housing,256.8200
+2025-10-01,Cuenca,Miscellaneous,285.9800
+2025-10-01,Cuenca,Total,865.3000
+2025-10-01,Guayaquil,Clothing,51.7000
+2025-10-01,Guayaquil,Food and beverages,262.6900
+2025-10-01,Guayaquil,Housing,219.1800
+2025-10-01,Guayaquil,Miscellaneous,305.4200
+2025-10-01,Guayaquil,Total,838.9900
+2025-10-01,Machala,Clothing,55.2000
+2025-10-01,Machala,Food and beverages,261.5100
+2025-10-01,Machala,Housing,189.5800
+2025-10-01,Machala,Miscellaneous,295.0600
+2025-10-01,Machala,Total,801.3400
+2025-10-01,Quito,Clothing,61.4200
+2025-10-01,Quito,Food and beverages,296.3700
+2025-10-01,Quito,Housing,201.4400
+2025-10-01,Quito,Miscellaneous,295.1000
+2025-10-01,Quito,Total,854.3300
+2025-11-01,Ambato,Clothing,50.7200
+2025-11-01,Ambato,Food and beverages,265.6700
+2025-11-01,Ambato,Housing,187.8600
+2025-11-01,Ambato,Miscellaneous,288.0900
+2025-11-01,Ambato,Total,792.3500
+2025-11-01,Cuenca,Clothing,56.3800
+2025-11-01,Cuenca,Food and beverages,265.2000
+2025-11-01,Cuenca,Housing,252.6800
+2025-11-01,Cuenca,Miscellaneous,283.1900
+2025-11-01,Cuenca,Total,857.4600
+2025-11-01,Guayaquil,Clothing,50.3600
+2025-11-01,Guayaquil,Food and beverages,261.6700
+2025-11-01,Guayaquil,Housing,219.8100
+2025-11-01,Guayaquil,Miscellaneous,309.7600
+2025-11-01,Guayaquil,Total,841.6100
+2025-11-01,Machala,Clothing,55.0800
+2025-11-01,Machala,Food and beverages,259.0100
+2025-11-01,Machala,Housing,189.6000
+2025-11-01,Machala,Miscellaneous,299.1900
+2025-11-01,Machala,Total,802.8800
+2025-11-01,Quito,Clothing,60.9600
+2025-11-01,Quito,Food and beverages,295.2100
+2025-11-01,Quito,Housing,198.6100
+2025-11-01,Quito,Miscellaneous,291.8700
+2025-11-01,Quito,Total,846.6600
+2025-12-01,Ambato,Clothing,51.0500
+2025-12-01,Ambato,Food and beverages,264.8700
+2025-12-01,Ambato,Housing,187.4400
+2025-12-01,Ambato,Miscellaneous,286.2600
+2025-12-01,Ambato,Total,789.6100
+2025-12-01,Cuenca,Clothing,56.3300
+2025-12-01,Cuenca,Food and beverages,265.4600
+2025-12-01,Cuenca,Housing,253.2500
+2025-12-01,Cuenca,Miscellaneous,286.4100
+2025-12-01,Cuenca,Total,861.4500
+2025-12-01,Guayaquil,Clothing,50.5600
+2025-12-01,Guayaquil,Food and beverages,260.8900
+2025-12-01,Guayaquil,Housing,219.6000
+2025-12-01,Guayaquil,Miscellaneous,308.2800
+2025-12-01,Guayaquil,Total,839.3200
+2025-12-01,Machala,Clothing,55.0000
+2025-12-01,Machala,Food and beverages,258.4800
+2025-12-01,Machala,Housing,190.3900
+2025-12-01,Machala,Miscellaneous,294.6100
+2025-12-01,Machala,Total,798.4800
+2025-12-01,Quito,Clothing,60.4000
+2025-12-01,Quito,Food and beverages,292.7300
+2025-12-01,Quito,Housing,199.1700
+2025-12-01,Quito,Miscellaneous,290.6600
+2025-12-01,Quito,Total,842.9600
+2026-01-01,Ambato,Clothing,54.3200
+2026-01-01,Ambato,Food and beverages,264.8400
+2026-01-01,Ambato,Housing,188.3700
+2026-01-01,Ambato,Miscellaneous,288.5200
+2026-01-01,Ambato,Total,796.0400
+2026-01-01,Cuenca,Clothing,56.6800
+2026-01-01,Cuenca,Food and beverages,267.4900
+2026-01-01,Cuenca,Housing,254.5000
+2026-01-01,Cuenca,Miscellaneous,285.9800
+2026-01-01,Cuenca,Total,864.6500
+2026-01-01,Guayaquil,Clothing,50.2300
+2026-01-01,Guayaquil,Food and beverages,262.6600
+2026-01-01,Guayaquil,Housing,219.6800
+2026-01-01,Guayaquil,Miscellaneous,310.5400
+2026-01-01,Guayaquil,Total,843.1000
+2026-01-01,Machala,Clothing,54.8300
+2026-01-01,Machala,Food and beverages,258.0500
+2026-01-01,Machala,Housing,188.2200
+2026-01-01,Machala,Miscellaneous,296.3400
+2026-01-01,Machala,Total,797.4400
+2026-01-01,Quito,Clothing,61.4000
+2026-01-01,Quito,Food and beverages,292.1400
+2026-01-01,Quito,Housing,199.1600
+2026-01-01,Quito,Miscellaneous,292.5800
+2026-01-01,Quito,Total,845.2800
+2026-02-01,Ambato,Clothing,53.4600
+2026-02-01,Ambato,Food and beverages,266.0100
+2026-02-01,Ambato,Housing,193.6500
+2026-02-01,Ambato,Miscellaneous,293.0100
+2026-02-01,Ambato,Total,806.1100
+2026-02-01,Cuenca,Clothing,56.6300
+2026-02-01,Cuenca,Food and beverages,270.4300
+2026-02-01,Cuenca,Housing,255.7100
+2026-02-01,Cuenca,Miscellaneous,287.2100
+2026-02-01,Cuenca,Total,869.9800
+2026-02-01,Guayaquil,Clothing,49.6200
+2026-02-01,Guayaquil,Food and beverages,260.6400
+2026-02-01,Guayaquil,Housing,219.7200
+2026-02-01,Guayaquil,Miscellaneous,308.2800
+2026-02-01,Guayaquil,Total,838.2600
+2026-02-01,Machala,Clothing,55.5300
+2026-02-01,Machala,Food and beverages,260.0700
+2026-02-01,Machala,Housing,188.4900
+2026-02-01,Machala,Miscellaneous,300.7000
+2026-02-01,Machala,Total,804.7900
+2026-02-01,Quito,Clothing,62.2700
+2026-02-01,Quito,Food and beverages,291.1800
+2026-02-01,Quito,Housing,206.3500
+2026-02-01,Quito,Miscellaneous,293.8400
+2026-02-01,Quito,Total,853.6400
+2026-03-01,Ambato,Clothing,53.4300
+2026-03-01,Ambato,Food and beverages,272.0500
+2026-03-01,Ambato,Housing,194.7300
+2026-03-01,Ambato,Miscellaneous,293.1600
+2026-03-01,Ambato,Total,813.3800
+2026-03-01,Cuenca,Clothing,56.8100
+2026-03-01,Cuenca,Food and beverages,269.5400
+2026-03-01,Cuenca,Housing,261.5300
+2026-03-01,Cuenca,Miscellaneous,288.4900
+2026-03-01,Cuenca,Total,876.3800
+2026-03-01,Guayaquil,Clothing,50.1300
+2026-03-01,Guayaquil,Food and beverages,260.4600
+2026-03-01,Guayaquil,Housing,220.3400
+2026-03-01,Guayaquil,Miscellaneous,308.4300
+2026-03-01,Guayaquil,Total,839.3600
+2026-03-01,Machala,Clothing,54.7400
+2026-03-01,Machala,Food and beverages,264.3100
+2026-03-01,Machala,Housing,188.4400
+2026-03-01,Machala,Miscellaneous,297.3900
+2026-03-01,Machala,Total,804.8900
+2026-03-01,Quito,Clothing,62.4800
+2026-03-01,Quito,Food and beverages,291.3700
+2026-03-01,Quito,Housing,206.4400
+2026-03-01,Quito,Miscellaneous,300.1600
+2026-03-01,Quito,Total,860.4500
+2026-04-01,Ambato,Clothing,53.4200
+2026-04-01,Ambato,Food and beverages,266.8300
+2026-04-01,Ambato,Housing,196.2200
+2026-04-01,Ambato,Miscellaneous,290.9600
+2026-04-01,Ambato,Total,807.4300
+2026-04-01,Cuenca,Clothing,57.2600
+2026-04-01,Cuenca,Food and beverages,265.1000
+2026-04-01,Cuenca,Housing,262.3200
+2026-04-01,Cuenca,Miscellaneous,288.4600
+2026-04-01,Cuenca,Total,873.1400
+2026-04-01,Guayaquil,Clothing,50.1600
+2026-04-01,Guayaquil,Food and beverages,260.1200
+2026-04-01,Guayaquil,Housing,221.0100
+2026-04-01,Guayaquil,Miscellaneous,311.9600
+2026-04-01,Guayaquil,Total,843.2500
+2026-04-01,Machala,Clothing,55.1800
+2026-04-01,Machala,Food and beverages,261.3400
+2026-04-01,Machala,Housing,188.6900
+2026-04-01,Machala,Miscellaneous,298.8600
+2026-04-01,Machala,Total,804.0700
+2026-04-01,Quito,Clothing,63.8200
+2026-04-01,Quito,Food and beverages,295.4700
+2026-04-01,Quito,Housing,206.7200
+2026-04-01,Quito,Miscellaneous,299.2100
+2026-04-01,Quito,Total,865.2200

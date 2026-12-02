@@ -1,0 +1,17 @@
+{
+  "source": "data/raw/canasta/4.Ipc_canastabasica_nacional_ciudades_<mes>_<año>",
+  "archives_read": 67,
+  "month_mismatches": [],
+  "sum_check": {
+    "tolerance_usd": 0.05,
+    "max_abs_diff_usd": 0.02,
+    "failures": [],
+    "rows_with_missing_groups": []
+  },
+  "months_expected": 68,
+  "months_found": 67,
+  "months_missing": [
+    "2023-05"
+  ],
+  "months_with_fewer_than_5_cities": []
+}
