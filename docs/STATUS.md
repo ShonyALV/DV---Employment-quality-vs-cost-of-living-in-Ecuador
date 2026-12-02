@@ -10,11 +10,11 @@ _Last updated: 2026-12-02 (phase 1)._
     This included a file named `2022_I_trimestre_Tabulados_...zip` that actually contained microdata.
   - New structure: `data/raw/` (gitignored), `data/processed/`, `paper/`, `prototypes/altair/`, `docs/`.
   - `.gitignore` with microdata patterns, raw archives, LaTeX build files and caches.
-  - README skeleton, `DATA_NOTICE.md` (INEC, CC BY 4.0).
+  - README skeleton, `DATA_NOTICE.md` (INEC, CC BY 4.0), MIT `LICENSE` for the code.
 
 ## In progress
 
-- Code license (choice pending).
+- Phase 2 – data pipeline.
 
 ## Pending
 

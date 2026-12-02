@@ -51,7 +51,8 @@ them from a local folder given by the environment variable `ENEMDU_DIR` and publ
 
 ## Code license
 
-_To be decided._
+The code is released under the [MIT License](LICENSE). The data keep their original license
+(INEC, CC BY 4.0; see [DATA_NOTICE.md](DATA_NOTICE.md)).
 
 ## Use of AI
 
