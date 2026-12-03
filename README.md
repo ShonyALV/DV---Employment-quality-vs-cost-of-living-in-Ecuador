@@ -83,7 +83,9 @@ Opening `index.html` directly from disk does not work, because browsers block lo
 
 **Views:** A (composition of the labour force, with the brush), B (basket vs. minimum wage), C (household labour
 income / city basket, by quarter) and D (basket by spending group for the selected city). The group chips and the
-period selectors sit above the views. Pages: dashboard, method, data (downloads) and sources & AI use.
+period selectors sit above the views. On a desktop window (at least 1200 × 640 px) the dashboard fits on one screen;
+notes, sources and table views are behind the "i" button of each view. Light and dark themes (button in the top
+bar; follows the system setting by default). Pages: dashboard, method, data (downloads) and sources & AI use.
 
 **Browser tests** (headless Chromium):
 

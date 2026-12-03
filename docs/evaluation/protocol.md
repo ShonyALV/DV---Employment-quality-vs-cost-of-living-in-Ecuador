@@ -28,10 +28,13 @@ _Status: ready to run. No session has taken place yet._
 
 - Published dashboard: https://shonyalv.github.io/DV---Employment-quality-vs-cost-of-living-in-Ecuador/
   (record the commit of `web/` that was live on the day of the session).
-- Laptop with a mouse, Chromium-based browser, window at least 1280 px wide, zoom 100 %. Same device for all
-  participants if possible; note the device and browser on the observer sheet otherwise.
+- Laptop with a mouse, Chromium-based browser, browser window maximised and at least 1200 × 640 px (so the
+  whole dashboard is on one screen), zoom 100 %. Same device for all participants if possible; note the device
+  and browser on the observer sheet otherwise.
+- **Light theme for everyone** (button in the top-right corner): the theme is remembered by the browser, so
+  check it before each session.
 - Reload the page before each participant, so every session starts in the default state
-  (group National, whole period, city Quito).
+  (group National, whole period, city Quito, no "i" panel open).
 - One observer (the author), who reads the tasks, keeps time and takes notes.
 
 ## Session plan (about 30 minutes)

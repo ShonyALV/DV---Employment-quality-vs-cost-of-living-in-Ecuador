@@ -23,12 +23,12 @@ Help: **0** none · **1** "what would you try?" · **2** hint given.
 
 ## Interaction checklist (tick what the participant did without help)
 
-- [ ] T1: used the tooltip of view A  - [ ] used the table view  - [ ] read the value some other way: ______
+- [ ] T1: used the tooltip of view A  - [ ] the table in the "i" panel  - [ ] read the value some other way: ______
 - [ ] T2: found the group buttons
-- [ ] T3: used the tooltip of view B  - [ ] the headline  - [ ] the table view
+- [ ] T3: used the tooltip of view B  - [ ] the headline  - [ ] the table in the "i" panel
 - [ ] T4: used a period preset  - [ ] the brush  - [ ] the From/to selectors
 - [ ] T4: clicked (or pressed Enter on) a city in view C
-- [ ] T5: read the note under the title of view C  - [ ] the note under view D  - [ ] the shaded band label
+- [ ] T5: read the note under the title of view C  - [ ] the note next to the headline of view D  - [ ] the shaded band label
 
 ## Think-aloud notes and problems
 

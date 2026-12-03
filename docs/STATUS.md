@@ -52,6 +52,19 @@ _Last updated: 2026-12-02 (phase 4)._
     local and published; page load 0.25 s local, 0.41 s published (`latency.md`).
   - 42 tests pass in total.
 
+- **Frontend redesign (after phase 4 preparation, before the sessions).**
+  - One-screen layout on desktop windows ≥ 1200 × 640 px (checked at 1920 × 950, 1536 × 730 and 1366 × 650:
+    no scrolling, every chart inside its card); scrolling layout below that; still no horizontal scroll at 390 px.
+  - New design tokens; light and dark themes with a button in the top bar (follows the system, remembered).
+    Data keep Okabe–Ito; dark steps (`#0F77B8`, `#D18B00`, `#47A6DA`) validated against the dark surface
+    `#171b22` with the dataviz palette checker (all checks pass; same CVD WARN as light, handled by gaps,
+    legend and tables).
+  - Less text: notes, sources and table views behind an "i" panel per view (Escape closes it); shorter key
+    figures and headlines; missing-data notes of C and D stay visible.
+  - Evaluation materials updated (protocol: light theme and window size; observer sheet; T5 wording of the
+    missing-quarter reasons regenerated in `expected_answers.csv`).
+  - 48 tests pass (24 browser tests, including the 5 evaluation tasks).
+
 ## In progress
 
 - Nothing.
@@ -59,13 +72,15 @@ _Last updated: 2026-12-02 (phase 4)._
 ## Not tested
 
 - Real screen readers (only ARIA attributes and text alternatives were checked), browsers other than
-  Chromium, touch devices, dark mode (not implemented).
+  Chromium, touch devices. Dark mode was checked only in headless Chromium screenshots and tests.
 
 ## Pending
 
 - **Phase 4 – sessions with participants** (run by the author): pilot session, 5–8 sessions, then give the
   filled-in `results.csv` / `questionnaire.csv` for the analysis (`results.md`). No session has been run.
 - Ask the instructor whether the study needs ethics-committee approval (`protocol.md`).
+- Re-run `src/measure_latency.py` (local and published) after the redesign is published: `latency.md` was
+  measured on the previous layout.
 - **Phase 5 – Paper and final deliverables.** Draft is `paper/paper_main.tex` (Overleaf skeleton with
   `\todo`/`\unv` markers); the submitted progress report is kept in `docs/progress_report/`.
 
