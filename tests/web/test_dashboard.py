@@ -11,6 +11,7 @@ import re
 
 import pandas as pd
 import pytest
+from playwright.sync_api import expect
 
 from src.common import PROCESSED
 
@@ -76,7 +77,7 @@ def assert_c(page, start, end):
     for city, v in exp.items():
         assert abs(got[city] - v) <= 0.005 + 1e-9, (city, got[city], v)
     order = [page.locator("#viewC g.city-row").nth(i) for i in range(len(got))]
-    ys = [float(re.search(r"translate\(0,([\d.]+)\)", r.get_attribute("transform")).group(1)) for r in order]
+    ys = [float(re.search(r"translate\(0,\s*([\d.]+)\)", r.get_attribute("transform")).group(1)) for r in order]
     ranked = sorted(got, key=lambda c: ys[list(got).index(c)])
     assert ranked == sorted(exp, key=lambda c: -exp[c]), "bars must be sorted from highest to lowest"
 
@@ -140,7 +141,7 @@ def test_brush_drag_recomputes_c_and_d(dash):
     svg = dash.locator("#viewA .chart svg")
     box = svg.bounding_box()
     left, inner_w = box["x"] + 40, box["width"] - 40 - 12        # margins of view A
-    y = box["y"] + 150
+    y = box["y"] + box["height"] / 2
     dash.mouse.move(left + inner_w * 0.40, y)
     dash.mouse.down()
     dash.mouse.move(left + inner_w * 0.70, y, steps=8)
@@ -173,7 +174,7 @@ def test_empty_state_when_no_city_income(dash):
     assert dash.locator("#viewC .empty").is_visible()
     assert not dash.locator("#viewC .chart svg").is_visible()
     assert "No city income data" in dash.locator("#viewC-quarters").text_content()
-    assert "2021-Q1 (file has no household identifier)" in dash.locator("#viewC-quarters").text_content()
+    assert "2021-Q1 (no household ID in the file)" in dash.locator("#viewC-quarters").text_content()
     assert dash.locator("#viewD .chart svg").is_visible()                # D still has months
 
 
@@ -207,3 +208,64 @@ def test_data_page_fills_counts_and_sbu_table(page, web_url):
     counts = {r.get_attribute("data-file"): number(r.locator(".rows").text_content())
               for r in page.locator("#files tr").all()}
     assert counts["city_income_quarterly.csv"] == len(pd.read_csv(PROCESSED / "city_income_quarterly.csv"))
+
+
+# ---------------------------------------------------------------- one screen and theme
+@pytest.mark.parametrize("size", [(1920, 950), (1536, 730), (1366, 650)])
+def test_dashboard_fits_one_screen(page, web_url, size):
+    """Desktop windows (monitor 1080 px, laptop 864 and 768 px minus the browser bar): no scrolling."""
+    page.set_viewport_size({"width": size[0], "height": size[1]})
+    page.goto(f"{web_url}/index.html")
+    page.wait_for_selector("body.is-ready")
+    page.wait_for_timeout(500)
+    assert page.evaluate("document.documentElement.scrollHeight") <= size[1]
+    assert page.evaluate("document.documentElement.scrollWidth") <= size[0]
+    # every chart is inside its card (nothing clipped by the window)
+    for v in "ABCD":
+        card = page.locator(f"#view{v}").bounding_box()
+        svg = page.locator(f"#view{v} .chart svg").bounding_box()
+        assert svg["y"] + svg["height"] <= card["y"] + card["height"] + 1, v
+        assert card["y"] + card["height"] <= size[1], v
+
+
+def test_theme_toggle_and_persistence(page, web_url):
+    errors: list[str] = []
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    page.emulate_media(color_scheme="light")
+    page.goto(f"{web_url}/index.html")
+    page.wait_for_selector("body.is-ready")
+    html = page.locator("html")
+    assert html.get_attribute("data-theme") == "light"
+    surface = page.evaluate("getComputedStyle(document.querySelector('.card')).backgroundColor")
+    page.click("#theme-toggle")
+    assert html.get_attribute("data-theme") == "dark"
+    assert page.locator("#theme-toggle").get_attribute("aria-pressed") == "true"
+    assert page.evaluate("getComputedStyle(document.querySelector('.card')).backgroundColor") != surface
+    # the charts follow the theme without being redrawn (fills are CSS variables)
+    fill = page.evaluate("getComputedStyle(document.querySelector('#viewA path.layer')).fill")
+    assert fill == "rgb(15, 119, 184)"                      # dark step of Okabe-Ito blue (#0F77B8)
+    # the choice is remembered on other pages and after a reload
+    page.goto(f"{web_url}/method.html")
+    assert page.locator("html").get_attribute("data-theme") == "dark"
+    page.keyboard.press("Tab")                              # keyboard: the toggle is a normal button
+    page.focus("#theme-toggle")
+    page.keyboard.press("Enter")
+    assert page.locator("html").get_attribute("data-theme") == "light"
+    assert errors == []
+
+
+def test_follows_system_dark_mode(page, web_url):
+    page.emulate_media(color_scheme="dark")
+    page.goto(f"{web_url}/index.html")
+    page.wait_for_selector("body.is-ready")
+    assert page.locator("html").get_attribute("data-theme") == "dark"
+
+
+def test_info_panel_opens_and_escape_closes(dash):
+    dash.click("#viewC details summary")
+    assert dash.locator("#viewC .info-panel").is_visible()
+    assert dash.locator("#viewC .info-panel tbody tr").count() > 0
+    dash.click("#viewD details summary")                    # only one panel open at a time
+    expect(dash.locator("#viewC .info-panel")).to_be_hidden()
+    dash.keyboard.press("Escape")
+    expect(dash.locator("#viewD .info-panel")).to_be_hidden()

@@ -10,7 +10,7 @@
 //  * Keyed data join on cities: when the order changes, each row moves (transition) instead of being
 //    redrawn, so the eye can follow a city.
 
-import { CITIES, COLORS, fmt, MOTION } from '../config.js';
+import { CITIES, COLORS, fmt, MOTION, chartHeight, onResize } from '../config.js';
 import { state, dispatch, setCity } from '../state.js';
 import { cityRatios, quarterLabels, quartersInPeriod } from '../aggregate.js';
 import { showTooltip, hideTooltip } from '../ui/tooltip.js';
@@ -18,16 +18,16 @@ import { renderTable } from '../ui/table.js';
 import { hBarPath, asButton } from '../ui/marks.js';
 
 const margin = { top: 22, right: 44, bottom: 26, left: 84 };
-const ROW = 42;
-const BAR = 20;
-const HEIGHT = margin.top + margin.bottom + ROW * CITIES.length;
+const HEIGHT = margin.top + margin.bottom + 42 * CITIES.length;   // height when the page scrolls
 
 // Quarters of the study period without city income, and why (docs/data_notes.md).
+const NOT_PUBLISHED = 'not published by INEC';
+const NO_HOUSEHOLD_ID = 'no household ID in the file';
 const NO_DATA = [
-  { quarter: '2020-Q4', start: new Date(2020, 9, 1), why: 'microdata not published by INEC' },
-  { quarter: '2021-Q1', start: new Date(2021, 0, 1), why: 'file has no household identifier' },
-  { quarter: '2021-Q2', start: new Date(2021, 3, 1), why: 'microdata not published by INEC' },
-  { quarter: '2026-Q1', start: new Date(2026, 0, 1), why: 'microdata not published by INEC' },
+  { quarter: '2020-Q4', start: new Date(2020, 9, 1), why: NOT_PUBLISHED },
+  { quarter: '2021-Q1', start: new Date(2021, 0, 1), why: NO_HOUSEHOLD_ID },
+  { quarter: '2021-Q2', start: new Date(2021, 3, 1), why: NOT_PUBLISHED },
+  { quarter: '2026-Q1', start: new Date(2026, 0, 1), why: NOT_PUBLISHED },
 ];
 
 export function createViewC(container, data) {
@@ -42,13 +42,18 @@ export function createViewC(container, data) {
   const x = d3.scaleLinear();
   const y = d3.scaleBand().paddingInner(0).paddingOuter(0);
   const xMax = Math.max(1.25, d3.max(data.cityIncome, (d) => d.ratio)) * 1.04;   // fixed across periods
-  let width = 0, innerW = 0;
-  const innerH = HEIGHT - margin.top - margin.bottom;
+  let width = 0, innerW = 0, innerH = 0;
+  let ROW = 42, BAR = 20;                              // row and bar height, recomputed from the space
+  const chartNode = root.select('.chart').node();
 
   function layout() {
-    width = Math.max(280, root.select('.chart').node().clientWidth);
+    width = Math.max(280, chartNode.clientWidth);
+    const height = chartHeight(chartNode, HEIGHT, 100);
     innerW = width - margin.left - margin.right;
-    svg.attr('viewBox', `0 0 ${width} ${HEIGHT}`).attr('width', width).attr('height', HEIGHT);
+    innerH = height - margin.top - margin.bottom;
+    ROW = innerH / CITIES.length;
+    BAR = Math.max(10, Math.min(20, ROW * 0.5));
+    svg.attr('viewBox', `0 0 ${width} ${height}`).attr('width', width).attr('height', height);
     gPlot.attr('transform', `translate(${margin.left},${margin.top})`);
     x.domain([0, xMax]).range([0, innerW]);
     y.range([0, innerH]);
@@ -97,7 +102,7 @@ export function createViewC(container, data) {
     rows.select('.row-label').attr('y', ROW / 2).attr('dy', '0.32em').text((d) => d.city);
     const barY = (ROW - BAR) / 2;
     rows.select('.bar')
-      .attr('fill', (d) => (d.city === state.city ? COLORS.bar : COLORS.barMuted))
+      .style('fill', (d) => (d.city === state.city ? COLORS.bar : COLORS.barMuted))
       .transition(t).attr('d', (d) => hBarPath(0, x(d.ratio), barY, BAR));
     rows.select('.bar-value')
       .attr('y', ROW / 2).attr('dy', '0.32em')
@@ -131,8 +136,10 @@ export function createViewC(container, data) {
     const usedText = used.length
       ? `Quarters used: ${used[0]}${used.length > 1 ? ` to ${used[used.length - 1]}` : ''} (${used.length}).`
       : 'No city income data for this period.';
+    // Missing quarters grouped by reason: "Missing: 2020-Q4, 2021-Q2 (microdata not published by INEC)."
     const missText = missing.length
-      ? ` Not available: ${missing.map((q) => `${q.quarter} (${q.why})`).join('; ')}.` : '';
+      ? ` Missing: ${d3.groups(missing, (q) => q.why).map(([why, qs]) => `${qs.map((q) => q.quarter).join(', ')} (${why})`).join('; ')}.`
+      : '';
     root.select('#viewC-quarters').text(usedText + missText);
     root.select('#viewC-summary').text(summary.length
       ? `Ranking: ${summary.map((d) => `${d.city} ${fmt.ratio(d.ratio)}`).join(', ')}. ` +
@@ -152,9 +159,6 @@ export function createViewC(container, data) {
 
   dispatch.on('period.viewC', () => render(true));
   dispatch.on('city.viewC', () => render(false));
-  new ResizeObserver(() => {
-    const w = root.select('.chart').node().clientWidth;
-    if (Math.abs(w - width) > 4) layout();
-  }).observe(root.select('.chart').node());
+  onResize(chartNode, layout);
   layout();
 }

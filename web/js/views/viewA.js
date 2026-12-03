@@ -9,13 +9,13 @@
 //  * d3.brushX is a draggable horizontal selection. It reports pixel positions; x.invert() converts them
 //    back to dates.
 
-import { START, END, RECALC, GROUPS, COMPOSITION, COLORS, fmt, monthsBetween, MOTION } from '../config.js';
+import { START, END, RECALC, GROUPS, COMPOSITION, COLORS, fmt, MOTION, chartHeight, onResize } from '../config.js';
 import { state, dispatch, setPeriod } from '../state.js';
 import { showTooltip, hideTooltip } from '../ui/tooltip.js';
 import { renderTable } from '../ui/table.js';
 
 const margin = { top: 26, right: 12, bottom: 26, left: 40 };
-const HEIGHT = 300;
+const HEIGHT = 300;                                  // height when the page scrolls (small windows)
 
 export function createViewA(container, data) {
   const root = d3.select(container);
@@ -62,12 +62,15 @@ export function createViewA(container, data) {
   const brush = d3.brushX().on('brush end', brushed);
   let width = 0;
   let innerW = 0;
-  const innerH = HEIGHT - margin.top - margin.bottom;
+  let innerH = 0;
+  const chartNode = root.select('.chart').node();
 
   function layout() {
-    width = Math.max(280, root.select('.chart').node().clientWidth);
+    width = Math.max(280, chartNode.clientWidth);
+    const height = chartHeight(chartNode, HEIGHT, 90);
     innerW = width - margin.left - margin.right;
-    svg.attr('viewBox', `0 0 ${width} ${HEIGHT}`).attr('width', width).attr('height', HEIGHT);
+    innerH = height - margin.top - margin.bottom;
+    svg.attr('viewBox', `0 0 ${width} ${height}`).attr('width', width).attr('height', height);
     gPlot.attr('transform', `translate(${margin.left},${margin.top})`);
     x.range([0, innerW]);
     y.range([innerH, 0]);
@@ -76,8 +79,8 @@ export function createViewA(container, data) {
     const yearTicks = d3.timeYears(d3.timeYear.ceil(START), END);
     gX.attr('transform', `translate(0,${innerH})`)
       .call(d3.axisBottom(x).tickValues(yearTicks).tickFormat(d3.timeFormat('%Y')).tickSizeOuter(0));
-    gY.call(d3.axisLeft(y).tickValues([0, 25, 50, 75, 100]).tickFormat((d) => `${d}%`).tickSizeOuter(0));
-    gGrid.selectAll('line').data([25, 50, 75]).join('line')
+    gY.call(d3.axisLeft(y).tickValues(innerH < 160 ? [0, 50, 100] : [0, 25, 50, 75, 100]).tickFormat((d) => `${d}%`).tickSizeOuter(0));
+    gGrid.selectAll('line').data(innerH < 160 ? [50] : [25, 50, 75]).join('line')
       .attr('x1', 0).attr('x2', innerW).attr('y1', y).attr('y2', y);
 
     // Shaded period recalculated by INEC (R5).
@@ -112,7 +115,7 @@ export function createViewA(container, data) {
       .data(layers, (d) => d.key)
       .join('path')
       .attr('class', 'layer')
-      .attr('fill', (d) => COLORS[d.key]);
+      .style('fill', (d) => COLORS[d.key]);          // a CSS variable, so it follows the theme
     // D3 concept - transition: .transition().duration(ms) animates attributes from old to new values.
     (animate ? paths.transition().duration(500 * MOTION) : paths).attr('d', area);
     updateText();
@@ -182,9 +185,6 @@ export function createViewA(container, data) {
     if (source !== 'brush') moveBrush();
     updateText();
   });
-  new ResizeObserver(() => {
-    const w = root.select('.chart').node().clientWidth;
-    if (Math.abs(w - width) > 4) layout();
-  }).observe(root.select('.chart').node());
+  onResize(chartNode, layout);
   layout();
 }

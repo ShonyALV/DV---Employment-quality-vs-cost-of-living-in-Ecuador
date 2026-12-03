@@ -7,16 +7,16 @@
 //  * The y-domain is fixed from 0 to the maximum of the whole period, so zooming in time never
 //    exaggerates a change (CLAUDE.md: y-axis from 0).
 
-import { COLORS, fmt, MOTION } from '../config.js';
+import { COLORS, fmt, MOTION, chartHeight, onResize } from '../config.js';
 import { state, dispatch } from '../state.js';
 import { showTooltip, hideTooltip } from '../ui/tooltip.js';
 import { renderTable } from '../ui/table.js';
 
 const margin = { top: 14, right: 52, bottom: 26, left: 46 };
-const HEIGHT = 260;
+const HEIGHT = 260;                                  // height when the page scrolls (small windows)
 const SERIES = [
-  { key: 'basket', label: 'Basic family basket (national)', color: COLORS.basket },
-  { key: 'sbu', label: 'Unified basic wage (SBU)', color: COLORS.sbu },
+  { key: 'basket', label: 'Basket (national)', color: COLORS.basket },
+  { key: 'sbu', label: 'Minimum wage (SBU)', color: COLORS.sbu },
 ];
 
 export function createViewB(container, data) {
@@ -40,8 +40,8 @@ export function createViewB(container, data) {
   const x = d3.scaleTime();
   const yMax = Math.ceil(d3.max(rows, (d) => d.basket) / 100) * 100;
   const y = d3.scaleLinear().domain([0, yMax]);
-  let width = 0, innerW = 0;
-  const innerH = HEIGHT - margin.top - margin.bottom;
+  let width = 0, innerW = 0, innerH = 0;
+  const chartNode = root.select('.chart').node();
 
   function visibleRows() {
     const [s, e] = state.period;
@@ -52,14 +52,17 @@ export function createViewB(container, data) {
   }
 
   function layout() {
-    width = Math.max(280, root.select('.chart').node().clientWidth);
+    width = Math.max(280, chartNode.clientWidth);
+    const height = chartHeight(chartNode, HEIGHT, 90);
     innerW = width - margin.left - margin.right;
-    svg.attr('viewBox', `0 0 ${width} ${HEIGHT}`).attr('width', width).attr('height', HEIGHT);
+    innerH = height - margin.top - margin.bottom;
+    svg.attr('viewBox', `0 0 ${width} ${height}`).attr('width', width).attr('height', height);
     gPlot.attr('transform', `translate(${margin.left},${margin.top})`);
     x.range([0, innerW]);
     y.range([innerH, 0]);
-    gY.call(d3.axisLeft(y).ticks(5).tickFormat((d) => `$${d}`).tickSizeOuter(0));
-    gGrid.selectAll('line').data(y.ticks(5).slice(1)).join('line')
+    const yTicks = innerH < 170 ? 3 : 5;
+    gY.call(d3.axisLeft(y).ticks(yTicks).tickFormat((d) => `$${d}`).tickSizeOuter(0));
+    gGrid.selectAll('line').data(y.ticks(yTicks).slice(1)).join('line')
       .attr('x1', 0).attr('x2', innerW).attr('y1', y).attr('y2', y);
     crosshair.attr('y1', 0).attr('y2', innerH);
     hit.attr('width', innerW).attr('height', innerH)
@@ -78,7 +81,7 @@ export function createViewB(container, data) {
 
     const line = (key) => d3.line().x((d) => x(d.date)).y((d) => y(d[key])).curve(d3.curveStepAfter);
     const paths = gLines.selectAll('path').data(SERIES, (d) => d.key).join('path')
-      .attr('class', 'series-line').attr('stroke', (d) => d.color);
+      .attr('class', 'series-line').style('stroke', (d) => d.color);
     (animate ? paths.transition().duration(400 * MOTION) : paths).attr('d', (d) => line(d.key)(v));
 
     // Direct labels at the right end: the value of the last selected month (labels in text colour).
@@ -112,8 +115,8 @@ export function createViewB(container, data) {
     const last = v[v.length - 1];
     const mean = d3.mean(v, (d) => d.ratio);
     root.select('#viewB-headline').text(
-      `In ${fmt.month(last.date)} the minimum wage (${fmt.usd(last.sbu)}) covered ${fmt.pct0(last.ratio)} of the ` +
-      `basket (${fmt.usd2(last.basket)}). Mean over the selected period: ${fmt.pct0(mean)}.`);
+      `${fmt.month(last.date)}: the minimum wage (${fmt.usd(last.sbu)}) covered ${fmt.pct0(last.ratio)} of the ` +
+      `basket (${fmt.usd2(last.basket)}) · period mean ${fmt.pct0(mean)}`);
     root.select('#viewB-summary').text(
       `Basket from ${fmt.usd2(v[0].basket)} in ${fmt.month(v[0].date)} to ${fmt.usd2(last.basket)} in ` +
       `${fmt.month(last.date)}; SBU from ${fmt.usd(v[0].sbu)} to ${fmt.usd(last.sbu)}.`);
@@ -126,9 +129,6 @@ export function createViewB(container, data) {
   }
 
   dispatch.on('period.viewB', () => render(true));
-  new ResizeObserver(() => {
-    const w = root.select('.chart').node().clientWidth;
-    if (Math.abs(w - width) > 4) layout();
-  }).observe(root.select('.chart').node());
+  onResize(chartNode, layout);
   layout();
 }

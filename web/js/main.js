@@ -20,25 +20,42 @@ function keyFigures(data) {
 
   return [
     { value: fmt.pct0(last.ratio),
-      label: `of the national basket (${fmt.usd2(last.basket)}) was covered by the minimum wage (${fmt.usd(last.sbu)}) in ${fmt.month(last.date)}`,
+      label: `of the basket (${fmt.usd(last.basket)}) covered by the minimum wage (${fmt.usd(last.sbu)}), ${fmt.month(last.date)}`,
       source: 'basket_vs_sbu_monthly.csv, row 2026-04-01' },
     { value: `${fmt.pct(adequate[0].value)}% → ${fmt.pct(adequate[adequate.length - 1].value)}%`,
-      label: `of the labour force had adequate employment, ${fmt.month(adequate[0].date)} → ${fmt.month(adequate[adequate.length - 1].date)} (national)`,
+      label: `adequate employment (national), ${fmt.month(adequate[0].date)} → ${fmt.month(adequate[adequate.length - 1].date)}`,
       source: 'employment_rates_monthly.csv, National / Adequate employment' },
     { value: `${below.length} of ${qRows.length}`,
-      label: `cities where the median household's labour income was below the city basket in ${latestQ} (${below.map((d) => d.city).join(', ')})`,
+      label: `cities where median household income is below the basket, ${latestQ} (${below.map((d) => d.city).join(', ')})`,
       source: `city_income_quarterly.csv, rows ${latestQ}` },
     { value: `${fmt.usd(totals[0].cost - totals[totals.length - 1].cost)}`,
-      label: `monthly difference between the most expensive basket (${totals[0].city}, ${fmt.usd2(totals[0].cost)}) and the cheapest (${totals[totals.length - 1].city}, ${fmt.usd2(totals[totals.length - 1].cost)}) in ${fmt.month(END)}`,
+      label: `gap between the dearest (${totals[0].city}) and cheapest (${totals[totals.length - 1].city}) city basket, ${fmt.month(END)}`,
       source: 'basket_by_city_monthly.csv, Total, 2026-04-01' },
   ];
 }
 
 function renderFigures(container, figures) {
-  const items = d3.select(container).selectAll('li').data(figures).join('li').attr('class', 'stat');
+  // The source of each figure is kept for screen readers and as a hover title (the strip is compact).
+  const items = d3.select(container).selectAll('li').data(figures).join('li').attr('class', 'stat')
+    .attr('title', (d) => `${d.value} ${d.label}. Source: ${d.source}`);
   items.append('span').attr('class', 'stat-value').text((d) => d.value);
   items.append('span').attr('class', 'stat-label').text((d) => d.label);
-  items.append('span').attr('class', 'stat-source').text((d) => `Source: ${d.source}`);
+  items.append('span').attr('class', 'stat-source visually-hidden').text((d) => `Source: ${d.source}`);
+}
+
+/** The "i" panels of the cards: only one open at a time, Escape closes it and returns focus. */
+function setupInfoPanels() {
+  const panels = Array.from(document.querySelectorAll('details.card-info'));
+  for (const p of panels) {
+    p.addEventListener('toggle', () => {
+      if (p.open) panels.filter((o) => o !== p).forEach((o) => { o.open = false; });
+    });
+  }
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    const open = panels.find((p) => p.open);
+    if (open) { open.open = false; open.querySelector('summary').focus(); }
+  });
 }
 
 async function main() {
@@ -53,6 +70,7 @@ async function main() {
     return;
   }
   renderFigures('#key-figures', keyFigures(data));
+  setupInfoPanels();
   createChips(document.querySelector('#group-chips'));
   createPeriodControls(document.querySelector('#period-controls'));
   createViewA(document.querySelector('#viewA'), data);

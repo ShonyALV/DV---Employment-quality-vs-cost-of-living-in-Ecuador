@@ -23,20 +23,46 @@ export const COMPOSITION = [
 ];
 
 // Okabe-Ito palette (colour-blind safe). Colour follows the category, never its rank, and never changes
-// when the selection changes. Validated with the dataviz palette checker (all checks pass).
+// when the selection changes. The values are CSS custom properties defined in css/style.css, once for the
+// light theme and once for the dark theme, so a theme change recolours the charts without redrawing them.
+// Because of that they must be applied with .style('fill', ...), not .attr('fill', ...): SVG attributes do
+// not understand var(). Both sets were validated with the dataviz palette checker (all checks pass).
 export const COLORS = {
-  'Adequate employment': '#0072B2',
-  'Underemployment': '#E69F00',
-  'Other non-full employment': '#56B4E9',
-  'Unpaid employment': '#009E73',
-  'Unclassified employment': '#CC79A7',
-  'Unemployment': '#D55E00',
-  basket: '#0072B2',
-  sbu: '#D55E00',
-  bar: '#0072B2',
-  barMuted: '#9CC3DE',
-  context: '#6b6b6b',
+  'Adequate employment': 'var(--c-adequate)',
+  'Underemployment': 'var(--c-under)',
+  'Other non-full employment': 'var(--c-other)',
+  'Unpaid employment': 'var(--c-unpaid)',
+  'Unclassified employment': 'var(--c-unclass)',
+  'Unemployment': 'var(--c-unemp)',
+  basket: 'var(--c-basket)',
+  sbu: 'var(--c-sbu)',
+  bar: 'var(--c-bar)',
+  barMuted: 'var(--c-bar-muted)',
+  context: 'var(--c-context)',
 };
+
+// ---------------------------------------------------------------- layout
+// Desktop windows at least this large show the whole dashboard on one screen: the charts take the height
+// the CSS grid gives them. Keep in sync with the @media rule "one screen" in css/style.css.
+export const FIT = window.matchMedia('(min-width: 1200px) and (min-height: 640px)');
+
+/** Chart height: the height of its container in one-screen mode (never below `min`), else `fallback`. */
+export function chartHeight(node, fallback, min = 120) {
+  return FIT.matches ? Math.max(min, Math.floor(node.clientHeight)) : fallback;
+}
+
+/** Call `layout` when the chart container changes size (width, or height in one-screen mode). */
+export function onResize(node, layout) {
+  let last = [0, 0];
+  new ResizeObserver(() => {
+    const size = [node.clientWidth, FIT.matches ? node.clientHeight : 0];
+    if (Math.abs(size[0] - last[0]) > 4 || Math.abs(size[1] - last[1]) > 4) {
+      last = size;
+      layout();
+    }
+  }).observe(node);
+  FIT.addEventListener('change', layout);
+}
 
 // ---------------------------------------------------------------- formats
 export const fmt = {

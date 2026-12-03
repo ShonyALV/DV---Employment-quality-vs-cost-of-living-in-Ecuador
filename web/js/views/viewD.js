@@ -2,7 +2,7 @@
 // group over the selected months. Ticks show the other four cities for comparison.
 // The brush in view A changes WHICH months are averaged (the values change, not just the opacity).
 
-import { CITIES, SPENDING_GROUPS, COLORS, fmt, MOTION } from '../config.js';
+import { CITIES, SPENDING_GROUPS, COLORS, fmt, MOTION, chartHeight, onResize } from '../config.js';
 import { state, dispatch } from '../state.js';
 import { basketByGroup } from '../aggregate.js';
 import { showTooltip, hideTooltip } from '../ui/tooltip.js';
@@ -10,9 +10,7 @@ import { renderTable } from '../ui/table.js';
 import { hBarPath } from '../ui/marks.js';
 
 const margin = { top: 8, right: 52, bottom: 26, left: 128 };
-const ROW = 42;
-const BAR = 20;
-const HEIGHT = margin.top + margin.bottom + ROW * SPENDING_GROUPS.length;
+const HEIGHT = margin.top + margin.bottom + 42 * SPENDING_GROUPS.length;   // height when the page scrolls
 
 export function createViewD(container, data) {
   const root = d3.select(container);
@@ -30,13 +28,18 @@ export function createViewD(container, data) {
 
   const x = d3.scaleLinear();
   const y = d3.scaleBand().domain(SPENDING_GROUPS);
-  let width = 0, innerW = 0;
-  const innerH = HEIGHT - margin.top - margin.bottom;
+  let width = 0, innerW = 0, innerH = 0;
+  let ROW = 42, BAR = 20;                              // row and bar height, recomputed from the space
+  const chartNode = root.select('.chart').node();
 
   function layout() {
-    width = Math.max(280, root.select('.chart').node().clientWidth);
+    width = Math.max(280, chartNode.clientWidth);
+    const height = chartHeight(chartNode, HEIGHT, 90);
     innerW = width - margin.left - margin.right;
-    svg.attr('viewBox', `0 0 ${width} ${HEIGHT}`).attr('width', width).attr('height', HEIGHT);
+    innerH = height - margin.top - margin.bottom;
+    ROW = innerH / SPENDING_GROUPS.length;
+    BAR = Math.max(10, Math.min(22, ROW * 0.5));
+    svg.attr('viewBox', `0 0 ${width} ${height}`).attr('width', width).attr('height', height);
     gPlot.attr('transform', `translate(${margin.left},${margin.top})`);
     x.range([0, innerW]);
     y.range([0, innerH]);
@@ -78,9 +81,10 @@ export function createViewD(container, data) {
         g.append('text').attr('class', 'bar-value');
         return g;
       });
+    rows.attr('transform', (d) => `translate(0,${y(d.group)})`);   // rows move when the height changes
     const barY = (ROW - BAR) / 2;
     rows.select('.row-label').attr('y', ROW / 2).attr('dy', '0.32em').text((d) => d.group);
-    rows.select('.bar').attr('fill', COLORS.bar)
+    rows.select('.bar').style('fill', COLORS.bar)
       .on('pointermove', (event, d) => tooltip(event, d)).on('pointerleave', hideTooltip)
       .transition(t).attr('d', (d) => hBarPath(0, x(d.value), barY, BAR));
     rows.select('.bar-value').attr('y', ROW / 2).attr('dy', '0.32em')
@@ -111,9 +115,9 @@ export function createViewD(container, data) {
 
   function updateText(rowsData, monthsUsed, missing) {
     const total = d3.sum(rowsData, (d) => d.value);
-    root.select('#viewD-headline').text(`Mean monthly basket in ${state.city}: ${fmt.usd(total)}.`);
+    root.select('#viewD-headline').text(`Mean monthly basket: ${fmt.usd(total)}.`);
     root.select('#viewD-months').text(`Mean of ${monthsUsed} month${monthsUsed > 1 ? 's' : ''}.` +
-      (missing.length ? ` No INEC basket file for ${missing.map(fmt.month).join(', ')} (not filled in).` : ''));
+      (missing.length ? ` Missing: ${missing.map(fmt.month).join(', ')} (no INEC file).` : ''));
     root.select('#viewD-summary').text(`${state.city}: ` +
       rowsData.map((d) => `${d.group} ${fmt.usd(d.value)}`).join(', ') + '.');
     renderTable(root.select('.table-view').node(), [
@@ -124,9 +128,6 @@ export function createViewD(container, data) {
 
   dispatch.on('period.viewD', () => render(true));
   dispatch.on('city.viewD', () => render(true));
-  new ResizeObserver(() => {
-    const w = root.select('.chart').node().clientWidth;
-    if (Math.abs(w - width) > 4) layout();
-  }).observe(root.select('.chart').node());
+  onResize(chartNode, layout);
   layout();
 }

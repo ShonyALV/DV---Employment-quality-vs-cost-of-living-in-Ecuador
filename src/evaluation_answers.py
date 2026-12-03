@@ -27,10 +27,10 @@ BASKET_CITY = "basket_by_city_monthly.csv"
 
 # Quarters without city income and the reason shown in view C (docs/data_notes.md, web/js/views/viewC.js).
 NO_CITY_INCOME = {
-    "2020-Q4": "microdata not published by INEC",
-    "2021-Q1": "file has no household identifier",
-    "2021-Q2": "microdata not published by INEC",
-    "2026-Q1": "microdata not published by INEC",
+    "2020-Q4": "not published by INEC",
+    "2021-Q1": "no household ID in the file",
+    "2021-Q2": "not published by INEC",
+    "2026-Q1": "not published by INEC",
 }
 
 

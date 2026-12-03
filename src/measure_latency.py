@@ -127,7 +127,7 @@ def collect(page, event_type, action) -> list[float]:
 
 def brush_drags(page) -> list[float]:
     box = page.locator("#viewA .chart svg").bounding_box()
-    left, inner_w, y = box["x"] + 40, box["width"] - 40 - 12, box["y"] + 150   # margins of view A
+    left, inner_w, y = box["x"] + 40, box["width"] - 40 - 12, box["y"] + box["height"] / 2   # margins of view A
 
     def act():
         for i in range(DRAGS):
