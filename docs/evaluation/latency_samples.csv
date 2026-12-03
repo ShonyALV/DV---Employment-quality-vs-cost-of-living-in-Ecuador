@@ -1,0 +1,661 @@
+target,interaction,sample,latency_ms
+local,brush drag (each mouse move),1,16.0
+local,brush drag (each mouse move),2,20.2
+local,brush drag (each mouse move),3,14.7
+local,brush drag (each mouse move),4,14.9
+local,brush drag (each mouse move),5,15.9
+local,brush drag (each mouse move),6,14.0
+local,brush drag (each mouse move),7,16.1
+local,brush drag (each mouse move),8,13.7
+local,brush drag (each mouse move),9,14.1
+local,brush drag (each mouse move),10,15.1
+local,brush drag (each mouse move),11,17.1
+local,brush drag (each mouse move),12,12.0
+local,brush drag (each mouse move),13,15.8
+local,brush drag (each mouse move),14,13.5
+local,brush drag (each mouse move),15,16.5
+local,brush drag (each mouse move),16,16.1
+local,brush drag (each mouse move),17,12.5
+local,brush drag (each mouse move),18,15.0
+local,brush drag (each mouse move),19,15.1
+local,brush drag (each mouse move),20,15.9
+local,brush drag (each mouse move),21,22.2
+local,brush drag (each mouse move),22,12.9
+local,brush drag (each mouse move),23,13.4
+local,brush drag (each mouse move),24,16.0
+local,brush drag (each mouse move),25,15.5
+local,brush drag (each mouse move),26,13.9
+local,brush drag (each mouse move),27,15.4
+local,brush drag (each mouse move),28,14.1
+local,brush drag (each mouse move),29,16.8
+local,brush drag (each mouse move),30,13.2
+local,brush drag (each mouse move),31,14.3
+local,brush drag (each mouse move),32,14.4
+local,brush drag (each mouse move),33,15.8
+local,brush drag (each mouse move),34,14.6
+local,brush drag (each mouse move),35,18.1
+local,brush drag (each mouse move),36,27.2
+local,brush drag (each mouse move),37,16.1
+local,brush drag (each mouse move),38,14.2
+local,brush drag (each mouse move),39,16.5
+local,brush drag (each mouse move),40,13.3
+local,brush drag (each mouse move),41,15.9
+local,brush drag (each mouse move),42,19.7
+local,brush drag (each mouse move),43,24.9
+local,brush drag (each mouse move),44,15.5
+local,brush drag (each mouse move),45,15.1
+local,brush drag (each mouse move),46,14.7
+local,brush drag (each mouse move),47,15.4
+local,brush drag (each mouse move),48,15.7
+local,brush drag (each mouse move),49,14.4
+local,brush drag (each mouse move),50,15.9
+local,brush drag (each mouse move),51,15.7
+local,brush drag (each mouse move),52,16.2
+local,brush drag (each mouse move),53,17.0
+local,brush drag (each mouse move),54,11.7
+local,brush drag (each mouse move),55,15.1
+local,brush drag (each mouse move),56,15.0
+local,brush drag (each mouse move),57,14.7
+local,brush drag (each mouse move),58,14.6
+local,brush drag (each mouse move),59,15.8
+local,brush drag (each mouse move),60,15.1
+local,brush drag (each mouse move),61,19.7
+local,brush drag (each mouse move),62,13.3
+local,brush drag (each mouse move),63,13.7
+local,brush drag (each mouse move),64,15.6
+local,brush drag (each mouse move),65,16.2
+local,brush drag (each mouse move),66,14.0
+local,brush drag (each mouse move),67,16.6
+local,brush drag (each mouse move),68,12.9
+local,brush drag (each mouse move),69,14.6
+local,brush drag (each mouse move),70,15.5
+local,brush drag (each mouse move),71,15.6
+local,brush drag (each mouse move),72,13.1
+local,brush drag (each mouse move),73,19.6
+local,brush drag (each mouse move),74,24.5
+local,brush drag (each mouse move),75,14.5
+local,brush drag (each mouse move),76,16.6
+local,brush drag (each mouse move),77,11.7
+local,brush drag (each mouse move),78,15.8
+local,brush drag (each mouse move),79,16.0
+local,brush drag (each mouse move),80,14.3
+local,brush drag (each mouse move),81,20.0
+local,brush drag (each mouse move),82,14.9
+local,brush drag (each mouse move),83,14.7
+local,brush drag (each mouse move),84,16.2
+local,brush drag (each mouse move),85,15.7
+local,brush drag (each mouse move),86,14.6
+local,brush drag (each mouse move),87,14.7
+local,brush drag (each mouse move),88,19.8
+local,brush drag (each mouse move),89,25.9
+local,brush drag (each mouse move),90,16.5
+local,brush drag (each mouse move),91,14.0
+local,brush drag (each mouse move),92,15.8
+local,brush drag (each mouse move),93,15.1
+local,brush drag (each mouse move),94,14.7
+local,brush drag (each mouse move),95,16.4
+local,brush drag (each mouse move),96,16.5
+local,brush drag (each mouse move),97,12.0
+local,brush drag (each mouse move),98,15.6
+local,brush drag (each mouse move),99,16.8
+local,brush drag (each mouse move),100,13.0
+local,brush drag (each mouse move),101,23.0
+local,brush drag (each mouse move),102,15.2
+local,brush drag (each mouse move),103,14.6
+local,brush drag (each mouse move),104,15.1
+local,brush drag (each mouse move),105,14.2
+local,brush drag (each mouse move),106,15.8
+local,brush drag (each mouse move),107,13.7
+local,brush drag (each mouse move),108,16.8
+local,brush drag (each mouse move),109,14.6
+local,brush drag (each mouse move),110,15.4
+local,brush drag (each mouse move),111,16.2
+local,brush drag (each mouse move),112,12.7
+local,brush drag (each mouse move),113,15.6
+local,brush drag (each mouse move),114,15.3
+local,brush drag (each mouse move),115,15.8
+local,brush drag (each mouse move),116,14.9
+local,brush drag (each mouse move),117,16.2
+local,brush drag (each mouse move),118,13.8
+local,brush drag (each mouse move),119,14.5
+local,brush drag (each mouse move),120,9.1
+local,brush drag (each mouse move),121,18.6
+local,brush drag (each mouse move),122,15.5
+local,brush drag (each mouse move),123,15.0
+local,brush drag (each mouse move),124,16.1
+local,brush drag (each mouse move),125,13.4
+local,brush drag (each mouse move),126,16.1
+local,brush drag (each mouse move),127,15.5
+local,brush drag (each mouse move),128,15.6
+local,brush drag (each mouse move),129,16.6
+local,brush drag (each mouse move),130,13.2
+local,brush drag (each mouse move),131,17.3
+local,brush drag (each mouse move),132,15.2
+local,brush drag (each mouse move),133,13.4
+local,brush drag (each mouse move),134,14.9
+local,brush drag (each mouse move),135,15.8
+local,brush drag (each mouse move),136,14.9
+local,brush drag (each mouse move),137,15.9
+local,brush drag (each mouse move),138,16.7
+local,brush drag (each mouse move),139,13.6
+local,brush drag (each mouse move),140,15.7
+local,brush drag (each mouse move),141,21.2
+local,brush drag (each mouse move),142,13.8
+local,brush drag (each mouse move),143,14.9
+local,brush drag (each mouse move),144,15.9
+local,brush drag (each mouse move),145,14.2
+local,brush drag (each mouse move),146,15.7
+local,brush drag (each mouse move),147,15.9
+local,brush drag (each mouse move),148,13.3
+local,brush drag (each mouse move),149,16.9
+local,brush drag (each mouse move),150,14.6
+local,brush drag (each mouse move),151,15.1
+local,brush drag (each mouse move),152,14.9
+local,brush drag (each mouse move),153,17.3
+local,brush drag (each mouse move),154,12.6
+local,brush drag (each mouse move),155,14.2
+local,brush drag (each mouse move),156,8.3
+local,brush drag (each mouse move),157,14.4
+local,brush drag (each mouse move),158,16.3
+local,brush drag (each mouse move),159,14.0
+local,brush drag (each mouse move),160,15.3
+local,brush drag (each mouse move),161,17.8
+local,brush drag (each mouse move),162,14.4
+local,brush drag (each mouse move),163,14.1
+local,brush drag (each mouse move),164,15.5
+local,brush drag (each mouse move),165,14.9
+local,brush drag (each mouse move),166,15.9
+local,brush drag (each mouse move),167,15.2
+local,brush drag (each mouse move),168,16.9
+local,brush drag (each mouse move),169,15.6
+local,brush drag (each mouse move),170,13.0
+local,brush drag (each mouse move),171,16.6
+local,brush drag (each mouse move),172,15.7
+local,brush drag (each mouse move),173,15.2
+local,brush drag (each mouse move),174,14.1
+local,brush drag (each mouse move),175,17.0
+local,brush drag (each mouse move),176,13.8
+local,brush drag (each mouse move),177,14.9
+local,brush drag (each mouse move),178,15.0
+local,brush drag (each mouse move),179,15.3
+local,brush drag (each mouse move),180,16.0
+local,brush drag (each mouse move),181,20.3
+local,brush drag (each mouse move),182,16.4
+local,brush drag (each mouse move),183,15.3
+local,brush drag (each mouse move),184,15.4
+local,brush drag (each mouse move),185,15.6
+local,brush drag (each mouse move),186,14.1
+local,brush drag (each mouse move),187,15.1
+local,brush drag (each mouse move),188,15.8
+local,brush drag (each mouse move),189,16.2
+local,brush drag (each mouse move),190,15.5
+local,brush drag (each mouse move),191,12.0
+local,brush drag (each mouse move),192,15.7
+local,brush drag (each mouse move),193,8.9
+local,brush drag (each mouse move),194,14.1
+local,brush drag (each mouse move),195,14.7
+local,brush drag (each mouse move),196,16.5
+local,brush drag (each mouse move),197,13.1
+local,brush drag (each mouse move),198,15.8
+local,brush drag (each mouse move),199,16.5
+local,brush drag (each mouse move),200,14.4
+local,period preset click,1,15.2
+local,period preset click,2,17.0
+local,period preset click,3,15.4
+local,period preset click,4,16.9
+local,period preset click,5,16.7
+local,period preset click,6,15.8
+local,period preset click,7,17.1
+local,period preset click,8,16.2
+local,period preset click,9,16.6
+local,period preset click,10,15.8
+local,period preset click,11,14.8
+local,period preset click,12,16.5
+local,period preset click,13,14.9
+local,period preset click,14,17.6
+local,period preset click,15,17.5
+local,period preset click,16,18.2
+local,period preset click,17,17.5
+local,period preset click,18,16.5
+local,period preset click,19,16.9
+local,period preset click,20,15.2
+local,period preset click,21,16.9
+local,period preset click,22,17.7
+local,period preset click,23,16.9
+local,period preset click,24,16.5
+local,period preset click,25,16.2
+local,period preset click,26,16.6
+local,period preset click,27,18.5
+local,period preset click,28,18.8
+local,period preset click,29,16.7
+local,period preset click,30,17.5
+local,city click in view C,1,21.3
+local,city click in view C,2,16.0
+local,city click in view C,3,16.1
+local,city click in view C,4,16.9
+local,city click in view C,5,15.9
+local,city click in view C,6,15.8
+local,city click in view C,7,14.8
+local,city click in view C,8,17.0
+local,city click in view C,9,16.7
+local,city click in view C,10,16.6
+local,city click in view C,11,15.2
+local,city click in view C,12,16.7
+local,city click in view C,13,17.4
+local,city click in view C,14,16.5
+local,city click in view C,15,16.5
+local,city click in view C,16,14.2
+local,city click in view C,17,15.8
+local,city click in view C,18,16.5
+local,city click in view C,19,15.7
+local,city click in view C,20,16.1
+local,city click in view C,21,15.9
+local,city click in view C,22,16.3
+local,city click in view C,23,16.2
+local,city click in view C,24,16.7
+local,city click in view C,25,17.8
+local,city click in view C,26,17.7
+local,city click in view C,27,15.7
+local,city click in view C,28,16.3
+local,city click in view C,29,17.8
+local,city click in view C,30,16.6
+local,city Enter key in view C,1,13.6
+local,city Enter key in view C,2,14.5
+local,city Enter key in view C,3,22.2
+local,city Enter key in view C,4,16.4
+local,city Enter key in view C,5,17.6
+local,city Enter key in view C,6,26.1
+local,city Enter key in view C,7,21.0
+local,city Enter key in view C,8,16.1
+local,city Enter key in view C,9,10.5
+local,city Enter key in view C,10,19.3
+local,city Enter key in view C,11,14.1
+local,city Enter key in view C,12,23.7
+local,city Enter key in view C,13,17.7
+local,city Enter key in view C,14,11.0
+local,city Enter key in view C,15,20.3
+local,city Enter key in view C,16,13.4
+local,city Enter key in view C,17,18.8
+local,city Enter key in view C,18,14.9
+local,city Enter key in view C,19,19.2
+local,city Enter key in view C,20,15.5
+local,city Enter key in view C,21,24.1
+local,city Enter key in view C,22,15.9
+local,city Enter key in view C,23,21.4
+local,city Enter key in view C,24,14.4
+local,city Enter key in view C,25,21.6
+local,city Enter key in view C,26,13.1
+local,city Enter key in view C,27,9.4
+local,city Enter key in view C,28,18.7
+local,city Enter key in view C,29,11.5
+local,city Enter key in view C,30,24.8
+local,group chip click,1,15.3
+local,group chip click,2,16.4
+local,group chip click,3,15.1
+local,group chip click,4,16.5
+local,group chip click,5,17.4
+local,group chip click,6,15.7
+local,group chip click,7,16.1
+local,group chip click,8,15.4
+local,group chip click,9,15.9
+local,group chip click,10,16.2
+local,group chip click,11,15.5
+local,group chip click,12,16.2
+local,group chip click,13,15.3
+local,group chip click,14,17.3
+local,group chip click,15,16.1
+local,group chip click,16,15.8
+local,group chip click,17,16.3
+local,group chip click,18,16.2
+local,group chip click,19,16.0
+local,group chip click,20,16.1
+local,group chip click,21,16.3
+local,group chip click,22,16.4
+local,group chip click,23,17.5
+local,group chip click,24,16.2
+local,group chip click,25,16.5
+local,group chip click,26,15.4
+local,group chip click,27,15.8
+local,group chip click,28,16.2
+local,group chip click,29,15.6
+local,group chip click,30,17.2
+local,page load to ready,1,242.5
+local,page load to ready,2,251.7
+local,page load to ready,3,249.0
+local,page load to ready,4,246.8
+local,page load to ready,5,241.5
+local,page load to ready,6,247.2
+local,page load to ready,7,246.2
+local,page load to ready,8,240.2
+local,page load to ready,9,247.1
+local,page load to ready,10,241.8
+published,brush drag (each mouse move),1,26.6
+published,brush drag (each mouse move),2,27.3
+published,brush drag (each mouse move),3,14.7
+published,brush drag (each mouse move),4,15.2
+published,brush drag (each mouse move),5,16.2
+published,brush drag (each mouse move),6,14.7
+published,brush drag (each mouse move),7,14.9
+published,brush drag (each mouse move),8,15.7
+published,brush drag (each mouse move),9,14.8
+published,brush drag (each mouse move),10,14.7
+published,brush drag (each mouse move),11,14.2
+published,brush drag (each mouse move),12,16.4
+published,brush drag (each mouse move),13,14.5
+published,brush drag (each mouse move),14,15.0
+published,brush drag (each mouse move),15,16.3
+published,brush drag (each mouse move),16,13.5
+published,brush drag (each mouse move),17,15.2
+published,brush drag (each mouse move),18,15.7
+published,brush drag (each mouse move),19,14.4
+published,brush drag (each mouse move),20,15.7
+published,brush drag (each mouse move),21,19.9
+published,brush drag (each mouse move),22,21.4
+published,brush drag (each mouse move),23,26.1
+published,brush drag (each mouse move),24,15.9
+published,brush drag (each mouse move),25,14.0
+published,brush drag (each mouse move),26,16.4
+published,brush drag (each mouse move),27,28.8
+published,brush drag (each mouse move),28,16.7
+published,brush drag (each mouse move),29,14.0
+published,brush drag (each mouse move),30,20.7
+published,brush drag (each mouse move),31,26.2
+published,brush drag (each mouse move),32,27.8
+published,brush drag (each mouse move),33,16.2
+published,brush drag (each mouse move),34,15.0
+published,brush drag (each mouse move),35,17.4
+published,brush drag (each mouse move),36,27.5
+published,brush drag (each mouse move),37,31.2
+published,brush drag (each mouse move),38,15.6
+published,brush drag (each mouse move),39,13.2
+published,brush drag (each mouse move),40,11.9
+published,brush drag (each mouse move),41,25.0
+published,brush drag (each mouse move),42,13.3
+published,brush drag (each mouse move),43,15.2
+published,brush drag (each mouse move),44,14.6
+published,brush drag (each mouse move),45,15.1
+published,brush drag (each mouse move),46,15.2
+published,brush drag (each mouse move),47,16.1
+published,brush drag (each mouse move),48,15.3
+published,brush drag (each mouse move),49,15.3
+published,brush drag (each mouse move),50,16.1
+published,brush drag (each mouse move),51,15.2
+published,brush drag (each mouse move),52,16.1
+published,brush drag (each mouse move),53,14.1
+published,brush drag (each mouse move),54,15.9
+published,brush drag (each mouse move),55,14.7
+published,brush drag (each mouse move),56,12.6
+published,brush drag (each mouse move),57,15.7
+published,brush drag (each mouse move),58,14.7
+published,brush drag (each mouse move),59,16.8
+published,brush drag (each mouse move),60,16.8
+published,brush drag (each mouse move),61,20.1
+published,brush drag (each mouse move),62,12.9
+published,brush drag (each mouse move),63,15.0
+published,brush drag (each mouse move),64,16.3
+published,brush drag (each mouse move),65,14.8
+published,brush drag (each mouse move),66,15.1
+published,brush drag (each mouse move),67,14.8
+published,brush drag (each mouse move),68,15.6
+published,brush drag (each mouse move),69,13.3
+published,brush drag (each mouse move),70,15.9
+published,brush drag (each mouse move),71,15.6
+published,brush drag (each mouse move),72,15.5
+published,brush drag (each mouse move),73,14.7
+published,brush drag (each mouse move),74,15.4
+published,brush drag (each mouse move),75,15.0
+published,brush drag (each mouse move),76,14.4
+published,brush drag (each mouse move),77,13.4
+published,brush drag (each mouse move),78,15.3
+published,brush drag (each mouse move),79,15.8
+published,brush drag (each mouse move),80,16.8
+published,brush drag (each mouse move),81,16.1
+published,brush drag (each mouse move),82,14.9
+published,brush drag (each mouse move),83,14.7
+published,brush drag (each mouse move),84,14.3
+published,brush drag (each mouse move),85,15.1
+published,brush drag (each mouse move),86,18.1
+published,brush drag (each mouse move),87,13.3
+published,brush drag (each mouse move),88,15.1
+published,brush drag (each mouse move),89,16.9
+published,brush drag (each mouse move),90,12.9
+published,brush drag (each mouse move),91,15.7
+published,brush drag (each mouse move),92,15.1
+published,brush drag (each mouse move),93,15.4
+published,brush drag (each mouse move),94,17.0
+published,brush drag (each mouse move),95,13.3
+published,brush drag (each mouse move),96,15.0
+published,brush drag (each mouse move),97,15.2
+published,brush drag (each mouse move),98,15.4
+published,brush drag (each mouse move),99,14.8
+published,brush drag (each mouse move),100,15.3
+published,brush drag (each mouse move),101,22.5
+published,brush drag (each mouse move),102,13.2
+published,brush drag (each mouse move),103,14.1
+published,brush drag (each mouse move),104,16.8
+published,brush drag (each mouse move),105,14.3
+published,brush drag (each mouse move),106,15.2
+published,brush drag (each mouse move),107,14.7
+published,brush drag (each mouse move),108,14.6
+published,brush drag (each mouse move),109,15.9
+published,brush drag (each mouse move),110,16.8
+published,brush drag (each mouse move),111,12.7
+published,brush drag (each mouse move),112,15.1
+published,brush drag (each mouse move),113,15.4
+published,brush drag (each mouse move),114,13.9
+published,brush drag (each mouse move),115,16.7
+published,brush drag (each mouse move),116,14.8
+published,brush drag (each mouse move),117,12.1
+published,brush drag (each mouse move),118,15.4
+published,brush drag (each mouse move),119,18.4
+published,brush drag (each mouse move),120,4.8
+published,brush drag (each mouse move),121,19.1
+published,brush drag (each mouse move),122,13.6
+published,brush drag (each mouse move),123,16.3
+published,brush drag (each mouse move),124,13.1
+published,brush drag (each mouse move),125,13.5
+published,brush drag (each mouse move),126,15.7
+published,brush drag (each mouse move),127,15.2
+published,brush drag (each mouse move),128,16.1
+published,brush drag (each mouse move),129,15.8
+published,brush drag (each mouse move),130,13.9
+published,brush drag (each mouse move),131,16.3
+published,brush drag (each mouse move),132,14.9
+published,brush drag (each mouse move),133,16.3
+published,brush drag (each mouse move),134,14.5
+published,brush drag (each mouse move),135,15.0
+published,brush drag (each mouse move),136,15.8
+published,brush drag (each mouse move),137,13.8
+published,brush drag (each mouse move),138,15.8
+published,brush drag (each mouse move),139,15.2
+published,brush drag (each mouse move),140,15.7
+published,brush drag (each mouse move),141,24.2
+published,brush drag (each mouse move),142,12.2
+published,brush drag (each mouse move),143,14.6
+published,brush drag (each mouse move),144,19.5
+published,brush drag (each mouse move),145,11.6
+published,brush drag (each mouse move),146,16.7
+published,brush drag (each mouse move),147,14.6
+published,brush drag (each mouse move),148,13.3
+published,brush drag (each mouse move),149,15.8
+published,brush drag (each mouse move),150,15.4
+published,brush drag (each mouse move),151,14.4
+published,brush drag (each mouse move),152,16.1
+published,brush drag (each mouse move),153,14.7
+published,brush drag (each mouse move),154,14.9
+published,brush drag (each mouse move),155,15.0
+published,brush drag (each mouse move),156,7.1
+published,brush drag (each mouse move),157,16.4
+published,brush drag (each mouse move),158,13.1
+published,brush drag (each mouse move),159,15.4
+published,brush drag (each mouse move),160,15.3
+published,brush drag (each mouse move),161,20.4
+published,brush drag (each mouse move),162,15.0
+published,brush drag (each mouse move),163,15.4
+published,brush drag (each mouse move),164,14.8
+published,brush drag (each mouse move),165,14.5
+published,brush drag (each mouse move),166,16.6
+published,brush drag (each mouse move),167,16.1
+published,brush drag (each mouse move),168,13.1
+published,brush drag (each mouse move),169,15.8
+published,brush drag (each mouse move),170,15.7
+published,brush drag (each mouse move),171,15.6
+published,brush drag (each mouse move),172,15.1
+published,brush drag (each mouse move),173,15.2
+published,brush drag (each mouse move),174,15.4
+published,brush drag (each mouse move),175,17.2
+published,brush drag (each mouse move),176,14.2
+published,brush drag (each mouse move),177,16.4
+published,brush drag (each mouse move),178,12.1
+published,brush drag (each mouse move),179,15.9
+published,brush drag (each mouse move),180,14.3
+published,brush drag (each mouse move),181,23.1
+published,brush drag (each mouse move),182,15.6
+published,brush drag (each mouse move),183,13.5
+published,brush drag (each mouse move),184,14.1
+published,brush drag (each mouse move),185,14.6
+published,brush drag (each mouse move),186,15.1
+published,brush drag (each mouse move),187,14.8
+published,brush drag (each mouse move),188,16.9
+published,brush drag (each mouse move),189,16.0
+published,brush drag (each mouse move),190,11.6
+published,brush drag (each mouse move),191,14.5
+published,brush drag (each mouse move),192,16.1
+published,brush drag (each mouse move),193,8.1
+published,brush drag (each mouse move),194,13.0
+published,brush drag (each mouse move),195,15.9
+published,brush drag (each mouse move),196,14.0
+published,brush drag (each mouse move),197,16.1
+published,brush drag (each mouse move),198,15.2
+published,brush drag (each mouse move),199,13.2
+published,brush drag (each mouse move),200,15.2
+published,period preset click,1,16.7
+published,period preset click,2,16.6
+published,period preset click,3,17.9
+published,period preset click,4,17.6
+published,period preset click,5,17.6
+published,period preset click,6,16.0
+published,period preset click,7,18.1
+published,period preset click,8,16.7
+published,period preset click,9,18.2
+published,period preset click,10,16.2
+published,period preset click,11,18.3
+published,period preset click,12,15.8
+published,period preset click,13,16.2
+published,period preset click,14,18.0
+published,period preset click,15,16.8
+published,period preset click,16,17.6
+published,period preset click,17,15.3
+published,period preset click,18,16.9
+published,period preset click,19,15.5
+published,period preset click,20,16.0
+published,period preset click,21,17.6
+published,period preset click,22,17.0
+published,period preset click,23,16.5
+published,period preset click,24,15.9
+published,period preset click,25,17.1
+published,period preset click,26,16.2
+published,period preset click,27,17.4
+published,period preset click,28,16.9
+published,period preset click,29,18.2
+published,period preset click,30,16.5
+published,city click in view C,1,23.1
+published,city click in view C,2,16.4
+published,city click in view C,3,18.1
+published,city click in view C,4,16.7
+published,city click in view C,5,15.7
+published,city click in view C,6,17.7
+published,city click in view C,7,17.1
+published,city click in view C,8,16.0
+published,city click in view C,9,15.8
+published,city click in view C,10,16.3
+published,city click in view C,11,16.1
+published,city click in view C,12,17.1
+published,city click in view C,13,16.6
+published,city click in view C,14,15.5
+published,city click in view C,15,15.8
+published,city click in view C,16,16.0
+published,city click in view C,17,16.6
+published,city click in view C,18,16.9
+published,city click in view C,19,16.6
+published,city click in view C,20,16.2
+published,city click in view C,21,17.0
+published,city click in view C,22,16.7
+published,city click in view C,23,16.5
+published,city click in view C,24,18.0
+published,city click in view C,25,17.0
+published,city click in view C,26,16.4
+published,city click in view C,27,16.3
+published,city click in view C,28,16.0
+published,city click in view C,29,16.7
+published,city click in view C,30,16.8
+published,city Enter key in view C,1,19.3
+published,city Enter key in view C,2,16.9
+published,city Enter key in view C,3,21.5
+published,city Enter key in view C,4,15.1
+published,city Enter key in view C,5,20.8
+published,city Enter key in view C,6,14.9
+published,city Enter key in view C,7,24.9
+published,city Enter key in view C,8,18.9
+published,city Enter key in view C,9,11.6
+published,city Enter key in view C,10,22.4
+published,city Enter key in view C,11,18.2
+published,city Enter key in view C,12,13.1
+published,city Enter key in view C,13,22.9
+published,city Enter key in view C,14,14.2
+published,city Enter key in view C,15,10.3
+published,city Enter key in view C,16,23.9
+published,city Enter key in view C,17,17.6
+published,city Enter key in view C,18,15.7
+published,city Enter key in view C,19,11.1
+published,city Enter key in view C,20,18.3
+published,city Enter key in view C,21,12.7
+published,city Enter key in view C,22,23.2
+published,city Enter key in view C,23,14.8
+published,city Enter key in view C,24,23.8
+published,city Enter key in view C,25,19.2
+published,city Enter key in view C,26,24.3
+published,city Enter key in view C,27,19.6
+published,city Enter key in view C,28,14.0
+published,city Enter key in view C,29,23.3
+published,city Enter key in view C,30,16.4
+published,group chip click,1,15.6
+published,group chip click,2,16.3
+published,group chip click,3,16.5
+published,group chip click,4,14.7
+published,group chip click,5,18.0
+published,group chip click,6,16.3
+published,group chip click,7,16.4
+published,group chip click,8,14.9
+published,group chip click,9,15.4
+published,group chip click,10,15.2
+published,group chip click,11,15.2
+published,group chip click,12,15.9
+published,group chip click,13,15.1
+published,group chip click,14,15.8
+published,group chip click,15,17.6
+published,group chip click,16,15.8
+published,group chip click,17,15.3
+published,group chip click,18,16.0
+published,group chip click,19,14.6
+published,group chip click,20,16.1
+published,group chip click,21,15.7
+published,group chip click,22,16.3
+published,group chip click,23,15.6
+published,group chip click,24,15.6
+published,group chip click,25,17.2
+published,group chip click,26,15.9
+published,group chip click,27,14.9
+published,group chip click,28,17.5
+published,group chip click,29,14.2
+published,group chip click,30,16.1
+published,page load to ready,1,414.7
+published,page load to ready,2,394.5
+published,page load to ready,3,410.6
+published,page load to ready,4,440.8
+published,page load to ready,5,442.2
+published,page load to ready,6,382.3
+published,page load to ready,7,376.5
+published,page load to ready,8,439.5
+published,page load to ready,9,418.0
+published,page load to ready,10,400.9
