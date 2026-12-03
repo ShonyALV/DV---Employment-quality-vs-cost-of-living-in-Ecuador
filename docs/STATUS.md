@@ -48,8 +48,9 @@ _Last updated: 2026-12-02 (phase 4)._
   - Protocol, consent form, task sheet, observer sheet, SEQ + SUS questionnaire, empty result templates.
     SUS, SEQ and Lam et al. (2012) checked by web search.
   - Algorithm level: `src/measure_latency.py` (Playwright, headless Chromium 159, i7-9750H, Windows 11).
-    Median input-to-next-frame latency 15–18 ms for brush, presets, city click/Enter and chips (p95 ≤ 25 ms),
-    local and published; page load 0.25 s local, 0.41 s published (`latency.md`).
+    Re-measured on the redesigned layout (2026-12-02): median input-to-next-frame latency 15–20 ms for brush,
+    presets, city click/Enter and chips (p95 ≤ 30 ms, max 42 ms), local and published; page load median 0.26 s
+    local, 0.42 s published (`latency.md`).
   - 42 tests pass in total.
 
 - **Frontend redesign (after phase 4 preparation, before the sessions).**
@@ -63,7 +64,8 @@ _Last updated: 2026-12-02 (phase 4)._
     figures and headlines; missing-data notes of C and D stay visible.
   - Evaluation materials updated (protocol: light theme and window size; observer sheet; T5 wording of the
     missing-quarter reasons regenerated in `expected_answers.csv`).
-  - 48 tests pass (24 browser tests, including the 5 evaluation tasks).
+  - 48 tests pass (24 browser tests, including the 5 evaluation tasks); the 24 browser tests also pass
+    against the published site.
 
 ## In progress
 
@@ -79,8 +81,6 @@ _Last updated: 2026-12-02 (phase 4)._
 - **Phase 4 – sessions with participants** (run by the author): pilot session, 5–8 sessions, then give the
   filled-in `results.csv` / `questionnaire.csv` for the analysis (`results.md`). No session has been run.
 - Ask the instructor whether the study needs ethics-committee approval (`protocol.md`).
-- Re-run `src/measure_latency.py` (local and published) after the redesign is published: `latency.md` was
-  measured on the previous layout.
 - **Phase 5 – Paper and final deliverables.** Draft is `paper/paper_main.tex` (Overleaf skeleton with
   `\todo`/`\unv` markers); the submitted progress report is kept in `docs/progress_report/`.
 
