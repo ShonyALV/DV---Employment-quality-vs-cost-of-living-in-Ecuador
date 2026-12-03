@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sources and AI use · Is decent work affordable?</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="kicker">Ecuador · Sep 2020 – Apr 2026 · INEC open data</p>
+      <h1>Sources &amp; AI use</h1>
+      <nav class="site-nav" aria-label="Site">
+        <a href="index.html">Dashboard</a>
+        <a href="method.html">Method</a>
+        <a href="data.html">Data</a>
+        <a href="about.html" aria-current="page">Sources &amp; AI use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap prose">
+    <h2>Data sources</h2>
+    <p>All data come from the <strong>Instituto Nacional de Estadística y Censos (INEC)</strong> of Ecuador and are
+      used under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0
+      International (CC BY 4.0)</a> license. INEC does not endorse this project or its interpretations.</p>
+    <ul>
+      <li>ENEMDU (Encuesta Nacional de Empleo, Desempleo y Subempleo, the national labour force survey): labour
+        tabulados and quarterly microdata —
+        <a href="https://www.ecuadorencifras.gob.ec/estadisticas-laborales-enemdu/">ecuadorencifras.gob.ec/estadisticas-laborales-enemdu</a></li>
+      <li>Canasta Familiar Básica (basic family basket), national series and monthly files by city —
+        <a href="https://www.ecuadorencifras.gob.ec/informacion-de-anios-anteriores-cfbc/">ecuadorencifras.gob.ec/informacion-de-anios-anteriores-cfbc</a></li>
+      <li>Minimum wage (Salario Básico Unificado): Ministry of Labour agreements and press reports, listed year by
+        year on the <a href="data.html">Data</a> page.</li>
+    </ul>
+    <p><strong>Changes made:</strong> filtered to Sep 2020 – Apr 2026, reshaped, translated to English labels and
+      aggregated. ENEMDU microdata are person-level: they are never stored in the repository or published; only
+      aggregates (weighted medians with sample sizes) are.</p>
+
+    <h2>Software</h2>
+    <ul>
+      <li>D3.js v7.9.0 (ISC License), included in <code>vendor/</code>.</li>
+      <li>Data pipeline: Python 3.12 and pandas.</li>
+      <li>Code of this project: MIT License.</li>
+    </ul>
+
+    <h2>Use of AI</h2>
+    <p>AI assistance (Claude, by Anthropic, used through Claude Code) was used to write and test code, process the
+      data and draft documentation, as authorized by the course instructor. The author reviewed the outputs, made
+      the design and data decisions, and is responsible for the content. The instructions given to the assistant
+      are published in the repository (<code>CLAUDE.md</code> and <code>docs/ai/kickoff_prompt.md</code>).</p>
+
+    <h2>Author</h2>
+    <p>Jhony Peñaherrera Loor · Data Visualization (ECMC-COM-1128), 2026SEM02, Yachay Tech University ·
+      Instructor: Erick Cuenca.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><p>Data: INEC, CC BY 4.0. Code: MIT License. Author: Jhony Peñaherrera Loor.</p></div>
+  </footer>
+</body>
+</html>

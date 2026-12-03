@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data · Is decent work affordable?</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="vendor/d3.v7.min.js"></script>
+  <script type="module" src="js/pages/data-page.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="kicker">Ecuador · Sep 2020 – Apr 2026 · INEC open data</p>
+      <h1>Data</h1>
+      <nav class="site-nav" aria-label="Site">
+        <a href="index.html">Dashboard</a>
+        <a href="method.html">Method</a>
+        <a href="data.html" aria-current="page">Data</a>
+        <a href="about.html">Sources &amp; AI use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap prose">
+    <p>The dashboard reads four aggregated CSV files, built from INEC open data (CC BY 4.0) by the Python pipeline
+      in the repository (<code>src/</code>). No person-level data are published. Full definitions and the quality
+      checks are in <code>docs/data_notes.md</code> and <code>data/processed/qa/</code> of the repository.</p>
+
+    <h2>Files</h2>
+    <div class="table-scroll">
+    <table>
+      <thead><tr><th scope="col">File</th><th scope="col">View</th><th scope="col">Rows</th><th scope="col">Content</th></tr></thead>
+      <tbody id="files">
+        <tr data-file="employment_rates_monthly.csv"><td><a class="download" href="data/employment_rates_monthly.csv" download>employment_rates_monthly.csv</a></td><td>A</td><td class="rows">…</td>
+          <td>Monthly rates (% of the labour force) for 14 ENEMDU indicators and 5 groups. Columns: date, group, indicator, value_pct, inec_recalculated.</td></tr>
+        <tr data-file="basket_vs_sbu_monthly.csv"><td><a class="download" href="data/basket_vs_sbu_monthly.csv" download>basket_vs_sbu_monthly.csv</a></td><td>B</td><td class="rows">…</td>
+          <td>National basket cost, minimum wage (SBU) and their ratio, monthly. Columns: date, basket_usd, sbu_usd, sbu_to_basket, inec_family_income_usd, basket_source.</td></tr>
+        <tr data-file="city_income_quarterly.csv"><td><a class="download" href="data/city_income_quarterly.csv" download>city_income_quarterly.csv</a></td><td>C</td><td class="rows">…</td>
+          <td>Quarterly weighted median household labour income by city, the mean city basket of the quarter, their ratio and sample sizes.</td></tr>
+        <tr data-file="basket_by_city_monthly.csv"><td><a class="download" href="data/basket_by_city_monthly.csv" download>basket_by_city_monthly.csv</a></td><td>D</td><td class="rows">…</td>
+          <td>Monthly basket cost by city and spending group (Food and beverages, Housing, Clothing, Miscellaneous, Total).</td></tr>
+        <tr data-file="minimum_wage_sbu.csv"><td><a class="download" href="data/minimum_wage_sbu.csv" download>minimum_wage_sbu.csv</a></td><td>B</td><td class="rows">…</td>
+          <td>Minimum wage by year with its legal basis and source (table below).</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Known gaps (shown in the dashboard, never filled in)</h2>
+    <ul>
+      <li><strong>May 2023, city baskets (view D):</strong> INEC's monthly city file is not available. The national
+        basket (view B) has this month, from INEC's historical series.</li>
+      <li><strong>City income (view C):</strong> 2020-Q4, 2021-Q2 and 2026-Q1 microdata are not published; the
+        2021-Q1 file has no household identifier. Available: 2021-Q3 to 2025-Q4 (18 quarters).</li>
+      <li><strong>One blank cell</strong> in INEC's <em>2. Tasas.csv</em>: Rural, unclassified employment,
+        Jul 2025.</li>
+    </ul>
+
+    <h2>Quality checks</h2>
+    <ul>
+      <li>Basket by city: the four groups add up to the total in every city and month (largest difference
+        0.02 USD); the month written inside each file matches its name.</li>
+      <li>National basket: INEC's historical series and the monthly city files agree exactly in the 66 months they
+        share.</li>
+      <li>Employment: the six conditions add up to 100 % of the labour force (within 0.2 points of rounding).</li>
+      <li>City income: rates recomputed from the microdata reproduce INEC's quarterly tabulados within 0.05
+        percentage points (216 comparisons, national and by city). 2021-Q1 differs by up to 2 points; that quarter
+        lies inside INEC's recalculation period.</li>
+    </ul>
+
+    <h2>Minimum wage (SBU) and its sources</h2>
+    <div class="table-scroll" id="sbu-table"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><p>Data: INEC, CC BY 4.0. Code: MIT License. Author: Jhony Peñaherrera Loor.</p></div>
+  </footer>
+</body>
+</html>

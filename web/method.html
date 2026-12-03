@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Method · Is decent work affordable?</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="kicker">Ecuador · Sep 2020 – Apr 2026 · INEC open data</p>
+      <h1>Method</h1>
+      <nav class="site-nav" aria-label="Site">
+        <a href="index.html">Dashboard</a>
+        <a href="method.html" aria-current="page">Method</a>
+        <a href="data.html">Data</a>
+        <a href="about.html">Sources &amp; AI use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap prose">
+    <p>The design follows Munzner's nested model for visualization design and validation: a problem in a domain
+      is turned into data and tasks, then into visual encodings and interactions, then into an implementation.
+      Every view and every interaction answers one requirement (R1–R5).</p>
+
+    <h2>1. Problem</h2>
+    <p><strong>Question:</strong> is decent work affordable in Ecuador? How has the quality of employment changed
+      since September 2020, and how much of the basic family basket can wages and household labour income buy,
+      by population group and city?</p>
+    <p><strong>Intended users:</strong> data journalists and labour-policy analysts; students as a secondary
+      audience.</p>
+
+    <h2>2. Data and tasks</h2>
+    <ul>
+      <li><strong>Employment rates</strong> (ENEMDU tabulados): monthly, by group (national, urban, rural, men,
+        women). Quantitative shares of the labour force over time.</li>
+      <li><strong>Basket and minimum wage</strong>: monthly national basket cost and the yearly unified basic wage
+        (SBU).</li>
+      <li><strong>City household labour income</strong> (ENEMDU microdata): quarterly weighted medians for the
+        five self-representing cities. City estimates are only representative by quarter, not by month.</li>
+      <li><strong>City basket by spending group</strong>: monthly cost of four groups in five cities.</li>
+    </ul>
+    <p>Abstract tasks: see the trend of a composition (R1), compare groups (R2), compare two quantities over time
+      (R3), rank and compare cities and spending groups (R4), and select a period while seeing breaks and limits
+      in the data (R5).</p>
+
+    <h2>3. Requirements and how they are answered</h2>
+    <div class="table-scroll">
+    <table>
+      <thead><tr><th scope="col">Req.</th><th scope="col">Meaning</th><th scope="col">Answered by</th></tr></thead>
+      <tbody>
+        <tr><td>R1</td><td>Composition of employment over time</td><td>View A: 100 % stacked area, monthly</td></tr>
+        <tr><td>R2</td><td>Compare sex and area</td><td>Group chips at the top of the dashboard (change view A)</td></tr>
+        <tr><td>R3</td><td>Basket cost vs. minimum wage</td><td>View B: step lines, y-axis from 0</td></tr>
+        <tr><td>R4</td><td>Differences between cities and spending groups</td><td>View C (household income / basket by city) and View D (basket by spending group); clicking a city in C updates D</td></tr>
+        <tr><td>R5</td><td>Context: period selection, breaks, limits</td><td>Brush on A (or the period selectors) drives B, C and D; shaded INEC recalculation period; notes on missing data</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>4. Visual encoding and interaction</h2>
+    <ul>
+      <li><strong>View A.</strong> Position along a common 0–100 % scale; colour (Okabe–Ito, colour-blind safe) for
+        the six employment conditions, in a fixed order that never changes with the selection. A white gap separates
+        layers. The months INEC recalculated (Sep 2020 – May 2021) are shaded.</li>
+      <li><strong>View B.</strong> Two step lines on one axis that starts at 0, so a ratio between basket and wage is
+        not exaggerated. The value stays flat until the next month (monthly prices, yearly wage). The brush in A sets
+        the time range (focus + context); the y-axis stays fixed.</li>
+      <li><strong>View C.</strong> Horizontal bars sorted by value, with a reference line at 1.0 (income equals the
+        basket). Dots show each quarter, so the spread behind the mean stays visible.</li>
+      <li><strong>View D.</strong> Bars for the selected city and thin ticks for the other four cities, so a city is
+        read against the others without a second colour.</li>
+      <li><strong>Coordination.</strong> All views listen to one shared state (period, group, city). The brush changes
+        the data shown in B, C and D (instructor feedback 1). The group selector sits above the dashboard
+        (instructor feedback 2).</li>
+      <li><strong>Accessibility.</strong> Keyboard access to chips (arrow keys), period (selectors and presets) and
+        cities (Tab + Enter); a text summary and a table view for every chart; no horizontal scroll at 390 px.</li>
+    </ul>
+
+    <h2>5. How the brush recomputes C and D</h2>
+    <ul>
+      <li><strong>View C:</strong> a quarter is used when it overlaps the selected period. The bar is the mean of the
+        quarterly ratios (median household labour income ÷ mean city basket of the same quarter). Quarters without
+        data are listed under the title; if none is left, the view says so.</li>
+      <li><strong>View D:</strong> mean monthly cost of each spending group over the selected months that have data.
+        Months without an INEC file (May 2023) are skipped and named, never filled in.</li>
+    </ul>
+
+    <h2>6. Limits</h2>
+    <ul>
+      <li>City income is not available for 2020-Q4, 2021-Q2 and 2026-Q1 (microdata not published) or 2021-Q1 (no
+        household identifier in the file).</li>
+      <li>INEC's basket is for a household of four with 1.60 earners; view C compares it with the observed labour
+        income of real households of any size.</li>
+      <li>Basket and city data are not available by sex or area, so the group chips change view A only.</li>
+      <li>The old basket (CFB) is used throughout. From July 2026 INEC publishes a new basket (CFBC) that is not
+        comparable, so the study ends in April 2026.</li>
+      <li>The evaluation of the system (by Munzner level) is planned and has not been run yet.</li>
+    </ul>
+
+    <h2>References</h2>
+    <ul>
+      <li>Munzner, T. (2009). A nested model for visualization design and validation. <em>IEEE Transactions on
+        Visualization and Computer Graphics, 15</em>(6), 921–928.
+        <a href="https://ieeexplore.ieee.org/document/5290695/">IEEE Xplore</a></li>
+      <li>Bostock, M., Ogievetsky, V., &amp; Heer, J. (2011). D3: Data-Driven Documents. <em>IEEE Transactions on
+        Visualization and Computer Graphics, 17</em>(12), 2301–2309.
+        <a href="https://doi.org/10.1109/TVCG.2011.185">doi:10.1109/TVCG.2011.185</a></li>
+      <li>Okabe, M., &amp; Ito, K. (n.d.). <em>Color Universal Design (CUD): How to make figures and presentations
+        that are friendly to colorblind people.</em> J*Fly. <a href="https://jfly.uni-koeln.de/color/">jfly.uni-koeln.de/color</a></li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><p>Data: INEC, CC BY 4.0. Code: MIT License. Author: Jhony Peñaherrera Loor.</p></div>
+  </footer>
+</body>
+</html>

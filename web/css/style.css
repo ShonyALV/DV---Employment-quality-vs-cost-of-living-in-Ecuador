@@ -126,11 +126,11 @@ summary { cursor: pointer; color: var(--accent); padding: 4px 0; }
 /* ------------------------------------------------------------------ tooltip */
 .tooltip { position: absolute; z-index: 20; pointer-events: none; background: var(--surface); color: var(--ink);
   border: 1px solid var(--line-strong); border-radius: 6px; padding: 8px 10px; font-size: 12.5px;
-  box-shadow: 0 4px 16px rgba(0,0,0,.10); max-width: 280px; transition: opacity .1s; }
+  box-shadow: 0 4px 16px rgba(0,0,0,.10); max-width: 340px; }
 .tooltip-title { font-weight: 600; margin-bottom: 4px; color: var(--ink-2); }
 .tooltip-row { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
 .tooltip-row strong { font-variant-numeric: tabular-nums; }
-.tooltip-label { color: var(--ink-3); white-space: normal; }
+.tooltip-label { color: var(--ink-3); }
 .tooltip-key { width: 12px; height: 2px; flex: none; }
 
 /* ------------------------------------------------------------------ tables & text pages */

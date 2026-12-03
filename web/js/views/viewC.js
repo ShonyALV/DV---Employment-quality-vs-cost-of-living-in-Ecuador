@@ -115,12 +115,12 @@ export function createViewC(container, data) {
   }
 
   function tooltip(event, d) {
-    showTooltip(event, `${d.city} · ${d.quarters.length} quarter${d.quarters.length > 1 ? 's' : ''}`, [
-      { label: 'income / basket (mean)', value: fmt.ratio(d.ratio) },
-      { label: 'median household labour income (mean)', value: fmt.usd(d.median) },
-      { label: 'city basket (mean)', value: fmt.usd(d.basket) },
-      { label: 'households covering the basket', value: `${fmt.pct(d.covering)}%` },
-      { label: 'households in the sample (sum)', value: fmt.int(d.households) },
+    showTooltip(event, `${d.city} · mean of ${d.quarters.length} quarter${d.quarters.length > 1 ? 's' : ''}`, [
+      { label: 'income / basket', value: fmt.ratio(d.ratio) },
+      { label: 'median household income', value: fmt.usd(d.median) },
+      { label: 'city basket', value: fmt.usd(d.basket) },
+      { label: 'of households cover it', value: `${fmt.pct(d.covering)}%` },
+      { label: 'households in sample', value: fmt.int(d.households) },
     ]);
   }
 
