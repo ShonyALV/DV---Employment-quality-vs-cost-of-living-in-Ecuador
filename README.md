@@ -5,6 +5,8 @@
 An interactive visualization system with coordinated views (D3.js v7), built for the course
 *Data Visualization* (ECMC-COM-1128, 2026SEM02, Yachay Tech University). Author: Jhony Peñaherrera Loor.
 
+> **Live dashboard:** https://shonyalv.github.io/DV---Employment-quality-vs-cost-of-living-in-Ecuador/
+>
 > **Status:** work in progress. See [docs/STATUS.md](docs/STATUS.md).
 
 ## Question and requirements
@@ -90,7 +92,7 @@ period selectors sit above the views. Pages: dashboard, method, data (downloads)
 .venv/Scripts/python -m pytest tests/web
 ```
 
-They check that the page loads without errors, that the chips, the brush, the period selectors and the city
+Set `WEB_URL` to run them against the published site instead of a local server. They check that the page loads without errors, that the chips, the brush, the period selectors and the city
 selection (mouse and keyboard) update the views, that the numbers shown in C and D equal the values computed
 in Python from the CSVs, the empty states, and that there is no horizontal scroll at 390 px.
 

@@ -1,6 +1,6 @@
 # Project status
 
-_Last updated: 2026-12-02 (phase 2)._
+_Last updated: 2026-12-03 (phase 3)._
 
 ## Done
 
@@ -34,10 +34,12 @@ _Last updated: 2026-12-02 (phase 2)._
   - 13 Playwright tests pass (headless Chromium, 1280 px and 390 px); 32 tests in total.
   - GitHub Pages workflow added (`.github/workflows/pages.yml`).
 
+  - Published on GitHub Pages: https://shonyalv.github.io/DV---Employment-quality-vs-cost-of-living-in-Ecuador/
+    (deployed 2026-12-03; the 13 browser tests also pass against the published site with `WEB_URL`).
+
 ## In progress
 
-- GitHub Pages: the author must set *Settings → Pages → Source: GitHub Actions* once; then check the
-  published URL.
+- Phase 4 – evaluation: prompt ready in `docs/ai/phase4_prompt.md`.
 
 ## Not tested
 
