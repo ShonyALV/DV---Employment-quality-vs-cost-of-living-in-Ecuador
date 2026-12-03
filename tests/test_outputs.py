@@ -90,3 +90,13 @@ def test_city_income_validated_against_inec():
         pytest.skip("view C not built")
     qa = json.loads(path.read_text(encoding="utf-8"))
     assert qa["validation"]["max_abs_diff_pp_excluding_recalculated"] <= 0.15
+
+
+# ---------------------------------------------------------------- web copies
+def test_web_data_copies_are_identical():
+    from src.export_web import FILES, WEB_DATA
+    for src in FILES:
+        copy = WEB_DATA / src.name
+        if not copy.exists():
+            pytest.skip("web/data not exported yet")
+        assert copy.read_bytes() == src.read_bytes(), f"{copy.name} is stale: run python -m src.export_web"

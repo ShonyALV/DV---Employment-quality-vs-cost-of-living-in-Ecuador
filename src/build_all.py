@@ -7,7 +7,7 @@ data/processed/city_income_quarterly.csv is kept and a warning is printed.
 """
 import os
 
-from src import build_basket_city, build_basket_sbu, build_city_income, build_employment
+from src import build_basket_city, build_basket_sbu, build_city_income, build_employment, export_web
 
 
 def main() -> None:
@@ -18,6 +18,7 @@ def main() -> None:
         build_city_income.build()     # View C
     else:
         print("View C skipped: ENEMDU_DIR is not set (keeping the committed city_income_quarterly.csv).")
+    export_web.export()               # copies for the dashboard (web/data/)
 
 
 if __name__ == "__main__":
