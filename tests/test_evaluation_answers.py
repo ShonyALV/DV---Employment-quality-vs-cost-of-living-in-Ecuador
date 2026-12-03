@@ -56,3 +56,10 @@ def test_t4_matches_dashboard_rule():
     r = df[df.quarter.str.startswith("2024")].groupby("city").income_to_basket.mean()
     t4a = next(x for x in committed() if x["item"] == "T4a")
     assert t4a["expected"].startswith(r.idxmin())
+
+
+def test_task_sheet_uses_the_same_questions():
+    sheet = (ev.OUT.parent / "task_sheet.md").read_text(encoding="utf-8").replace("**", "")
+    sheet = " ".join(sheet.split())
+    for q in {r["question"] for r in committed()}:
+        assert q in sheet, q[:60]
