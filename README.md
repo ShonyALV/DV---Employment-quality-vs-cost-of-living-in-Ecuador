@@ -99,6 +99,21 @@ in Python from the CSVs, the empty states, and that there is no horizontal scrol
 **GitHub Pages:** `.github/workflows/pages.yml` publishes `web/` on every push to `main` that changes it.
 One-time setup in the repository: *Settings → Pages → Build and deployment → Source: GitHub Actions*.
 
+## Evaluation
+
+Planned by Munzner level in [docs/evaluation/evaluation_plan.md](docs/evaluation/evaluation_plan.md):
+tasks T1–T5 (one per requirement R1–R5), a session protocol, consent form, task and observer sheets,
+questionnaires (Single Ease Question, System Usability Scale) and empty result templates.
+
+```bash
+.venv/Scripts/python -m src.evaluation_answers     # expected answers -> docs/evaluation/expected_answers.csv
+.venv/Scripts/python -m src.measure_latency --url https://shonyalv.github.io/DV---Employment-quality-vs-cost-of-living-in-Ecuador/
+```
+
+The expected answers record the source file and line numbers of every number; `tests/web/test_evaluation_tasks.py`
+checks that the dashboard shows each of them. Interaction latency measured on one machine is in
+[docs/evaluation/latency.md](docs/evaluation/latency.md). **Sessions with participants have not been run yet.**
+
 ## Data sources and license notice
 
 All data come from the **Instituto Nacional de Estadística y Censos (INEC)** of Ecuador and are used under

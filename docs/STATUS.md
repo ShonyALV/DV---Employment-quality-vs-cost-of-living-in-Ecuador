@@ -1,6 +1,6 @@
 # Project status
 
-_Last updated: 2026-12-03 (phase 3)._
+_Last updated: 2026-12-02 (phase 4)._
 
 ## Done
 
@@ -35,11 +35,26 @@ _Last updated: 2026-12-03 (phase 3)._
   - GitHub Pages workflow added (`.github/workflows/pages.yml`).
 
   - Published on GitHub Pages: https://shonyalv.github.io/DV---Employment-quality-vs-cost-of-living-in-Ecuador/
-    (deployed 2026-12-03; the 13 browser tests also pass against the published site with `WEB_URL`).
+    (deployed 2026-12-02; the 13 browser tests also pass against the published site with `WEB_URL`).
+
+- **Phase 4 – Evaluation (preparation; `docs/evaluation/`).**
+  - Plan by Munzner level (domain, abstraction, encoding/interaction, algorithm), each with its threat and
+    validation method (`evaluation_plan.md`). Participants: classmates and students only; the primary
+    audience (journalists, analysts) is not reached, so the domain level is only partly validated.
+  - Tasks T1–T5 (one per requirement R1–R5). Expected answers computed by `src/evaluation_answers.py`
+    (`expected_answers.csv`, with source file and line numbers); the script stops if an answer is not clear
+    after rounding. `tests/web/test_evaluation_tasks.py` performs every task in the dashboard: passes locally
+    and against the published site (2026-12-02).
+  - Protocol, consent form, task sheet, observer sheet, SEQ + SUS questionnaire, empty result templates.
+    SUS, SEQ and Lam et al. (2012) checked by web search.
+  - Algorithm level: `src/measure_latency.py` (Playwright, headless Chromium 159, i7-9750H, Windows 11).
+    Median input-to-next-frame latency 15–18 ms for brush, presets, city click/Enter and chips (p95 ≤ 25 ms),
+    local and published; page load 0.25 s local, 0.41 s published (`latency.md`).
+  - 42 tests pass in total.
 
 ## In progress
 
-- Phase 4 – evaluation: prompt ready in `docs/ai/phase4_prompt.md`.
+- Nothing.
 
 ## Not tested
 
@@ -48,7 +63,9 @@ _Last updated: 2026-12-03 (phase 3)._
 
 ## Pending
 
-- **Phase 4 – Evaluation protocol.**
+- **Phase 4 – sessions with participants** (run by the author): pilot session, 5–8 sessions, then give the
+  filled-in `results.csv` / `questionnaire.csv` for the analysis (`results.md`). No session has been run.
+- Ask the instructor whether the study needs ethics-committee approval (`protocol.md`).
 - **Phase 5 – Paper and final deliverables.** Draft is `paper/paper_main.tex` (Overleaf skeleton with
   `\todo`/`\unv` markers); the submitted progress report is kept in `docs/progress_report/`.
 
@@ -60,6 +77,8 @@ _Last updated: 2026-12-03 (phase 3)._
 - INEC leaves one cell blank in `2. Tasas.csv` (Rural, Unclassified employment, Jul 2025).
 
 ## UNVERIFIED
+
+- Page ranges of Brooke (1996) and Sauro & Dumas (2009) (sources disagree or were not found).
 
 - Meaning of the `ENEMDU*` label on every month since Sep 2020.
 - Ministerial agreement numbers for the SBU of 2020 and 2021 (amounts are confirmed).

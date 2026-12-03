@@ -253,7 +253,7 @@ def write_md(summary: pd.DataFrame, info: dict, urls: dict, when: str) -> None:
         f"- RAM: {info.get('ram_gb', 'unknown')} GB",
         f"- OS: {info['os']}",
         f"- Browser: {info['browser']} (headless, driven by Playwright), Python {info['python']}",
-        "- Other programs were running on the machine as in normal use (not a controlled benchmark).",
+        "- The machine was not dedicated to the measurement (a normal desktop session; background load not controlled).",
         "",
         "## Targets",
         "",
