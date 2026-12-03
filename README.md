@@ -28,7 +28,7 @@ data/processed/      aggregated CSVs used by the dashboard (committed); qa/ hold
 data/reference/      small hand-curated tables with sources (minimum wage)
 src/                 Python pipeline: one script per view, plus build_all.py
 tests/               pytest checks (synthetic unit tests + checks on data/processed/)
-web/                 D3 dashboard (to be added in phase 3)
+web/                 D3 dashboard: index/method/data/about pages, css/, js/ (views, ui), data/, vendor/
 paper/               LaTeX paper (paper_main.tex, references.bib, figures/)
 prototypes/altair/   earlier Altair prototype and notebooks, kept as history
 docs/                status, proposal, progress report, design and evaluation notes
@@ -69,7 +69,33 @@ Definitions, sources and known gaps: [docs/data_notes.md](docs/data_notes.md).
 
 ### Dashboard
 
-_To be completed in phase 3._ It will run locally with `python -m http.server` from `web/` and on GitHub Pages.
+Plain HTML, CSS and ES modules with D3.js v7.9.0 (included in `web/vendor/`); no build step.
+
+```bash
+cd web
+python -m http.server 8000          # then open http://localhost:8000
+```
+
+Opening `index.html` directly from disk does not work, because browsers block loading the CSV files from
+`file://`. After rebuilding the data, `python -m src.build_all` also copies the CSVs to `web/data/`.
+
+**Views:** A (composition of the labour force, with the brush), B (basket vs. minimum wage), C (household labour
+income / city basket, by quarter) and D (basket by spending group for the selected city). The group chips and the
+period selectors sit above the views. Pages: dashboard, method, data (downloads) and sources & AI use.
+
+**Browser tests** (headless Chromium):
+
+```bash
+.venv/Scripts/python -m playwright install chromium     # once
+.venv/Scripts/python -m pytest tests/web
+```
+
+They check that the page loads without errors, that the chips, the brush, the period selectors and the city
+selection (mouse and keyboard) update the views, that the numbers shown in C and D equal the values computed
+in Python from the CSVs, the empty states, and that there is no horizontal scroll at 390 px.
+
+**GitHub Pages:** `.github/workflows/pages.yml` publishes `web/` on every push to `main` that changes it.
+One-time setup in the repository: *Settings → Pages → Build and deployment → Source: GitHub Actions*.
 
 ## Data sources and license notice
 

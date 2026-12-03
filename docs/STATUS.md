@@ -22,13 +22,30 @@ _Last updated: 2026-12-02 (phase 2)._
   - 18 pytest tests pass; the pipeline is reproducible (identical outputs on a second run).
   - Superseded prototype outputs moved to `prototypes/altair/data/`.
 
+- **Phase 3 – D3 dashboard (`web/`).**
+  - Views A–D with group chips and period controls at the top; brush on A drives B (time range) and
+    recomputes C (quarters overlapping the period) and D (mean of the months with data); click/Enter on a
+    city in C updates D. Shaded INEC recalculation period, empty states, notes on gaps, tooltips, a text
+    summary and a table view for every chart.
+  - Pages: dashboard with key figures computed from the CSVs, method (R1–R5), data (downloads, gaps,
+    SBU sources), sources & AI use.
+  - Okabe–Ito palette validated with the dataviz palette checker (all checks pass; two WARNs handled with
+    legend, gaps and table views). Reduced-motion respected.
+  - 13 Playwright tests pass (headless Chromium, 1280 px and 390 px); 32 tests in total.
+  - GitHub Pages workflow added (`.github/workflows/pages.yml`).
+
 ## In progress
 
-- Phase 3 – D3 dashboard (`web/`): not started.
+- GitHub Pages: the author must set *Settings → Pages → Source: GitHub Actions* once; then check the
+  published URL.
+
+## Not tested
+
+- Real screen readers (only ARIA attributes and text alternatives were checked), browsers other than
+  Chromium, touch devices, dark mode (not implemented).
 
 ## Pending
 
-- **Phase 3 – D3 dashboard (`web/`).**
 - **Phase 4 – Evaluation protocol.**
 - **Phase 5 – Paper and final deliverables.** Draft is `paper/paper_main.tex` (Overleaf skeleton with
   `\todo`/`\unv` markers); the submitted progress report is kept in `docs/progress_report/`.
