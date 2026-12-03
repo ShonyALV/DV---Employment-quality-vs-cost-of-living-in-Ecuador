@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Is decent work affordable? Employment quality vs. cost of living in Ecuador</title>
+  <meta name="description" content="Interactive coordinated views of employment quality, minimum wage, household labour income and the cost of the basic basket in Ecuador, Sep 2020 – Apr 2026 (INEC open data).">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="vendor/d3.v7.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#dashboard">Skip to the dashboard</a>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="kicker">Ecuador · Sep 2020 – Apr 2026 · INEC open data</p>
+      <h1>Is decent work affordable?</h1>
+      <p class="lede">How the quality of employment has changed, and how much of the basic family basket wages and
+        household labour income can buy, by population group and city.</p>
+      <nav class="site-nav" aria-label="Site">
+        <a href="index.html" aria-current="page">Dashboard</a>
+        <a href="method.html">Method</a>
+        <a href="data.html">Data</a>
+        <a href="about.html">Sources &amp; AI use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap overview" aria-labelledby="overview-title">
+      <h2 id="overview-title">Key figures</h2>
+      <ul id="key-figures" class="stats"></ul>
+      <p id="load-error" class="error" role="alert" style="display:none"></p>
+    </section>
+
+    <section id="dashboard" class="wrap" aria-labelledby="dashboard-title">
+      <h2 id="dashboard-title" class="visually-hidden">Dashboard</h2>
+
+      <!-- Filter row: everything below responds to these controls (R2, R5) -->
+      <div class="filters" role="region" aria-label="Filters">
+        <div class="filter">
+          <span class="filter-label" id="chips-label">Population group <small>(view A)</small></span>
+          <div id="group-chips" class="chips" role="radiogroup" aria-labelledby="chips-label"></div>
+        </div>
+        <div class="filter" id="period-controls">
+          <span class="filter-label">Period <small>(all views) · drag on view A or choose</small></span>
+          <div class="period-row">
+            <label>From <select id="period-start"></select></label>
+            <label>to <select id="period-end"></select></label>
+            <div class="presets" role="group" aria-label="Period presets"></div>
+          </div>
+          <p class="selected-period" aria-live="polite">Selected: <strong id="period-label"></strong></p>
+        </div>
+        <p class="filter-note">Basket and city data are not published by sex or area, so the group choice changes
+          view A only.</p>
+      </div>
+
+      <div class="views">
+        <article id="viewA" class="card card-wide" aria-labelledby="viewA-title">
+          <h3 id="viewA-title">A · Composition of the labour force — <span id="viewA-group">National</span></h3>
+          <p class="card-sub">Share of the labour force (%) by employment condition, monthly. Drag across the chart to
+            select a period.</p>
+          <ul class="legend"></ul>
+          <div class="chart"></div>
+          <p class="note">Source: INEC, ENEMDU labour tabulados (<em>2. Tasas.csv</em>, Apr 2026 release). Shaded:
+            months INEC recalculated after the pandemic changes. One blank cell in INEC's file (Rural, unclassified
+            employment, Jul 2025) is shown as "no data".</p>
+          <p id="viewA-summary" class="visually-hidden" aria-live="polite"></p>
+          <details><summary>Show table</summary><div class="table-view"></div></details>
+        </article>
+
+        <article id="viewB" class="card" aria-labelledby="viewB-title">
+          <h3 id="viewB-title">B · Basic basket vs. minimum wage</h3>
+          <p id="viewB-headline" class="headline"></p>
+          <ul class="legend"></ul>
+          <div class="chart"></div>
+          <p class="note">Source: INEC, Canasta Familiar Básica (basic family basket; national historical series and
+            monthly city files). The basket is for a household of four with 1.60 earners. SBU: Ministry of Labour
+            agreements (see Data). From Jul 2026 INEC uses a new basket (CFBC) that is not comparable; it is not shown.</p>
+          <p id="viewB-summary" class="visually-hidden" aria-live="polite"></p>
+          <details><summary>Show table</summary><div class="table-view"></div></details>
+        </article>
+
+        <article id="viewC" class="card" aria-labelledby="viewC-title">
+          <h3 id="viewC-title">C · Household labour income / city basket</h3>
+          <p class="card-sub">Median household labour income divided by the city basket. Bar: mean of the selected
+            quarters; dots: each quarter. Select a city to see its basket in view D.</p>
+          <p id="viewC-quarters" class="headline-small" aria-live="polite"></p>
+          <div class="chart"></div>
+          <p class="empty" style="display:none">No city income data for this period. City medians are quarterly and
+            start in 2021-Q3 (see the note above).</p>
+          <p class="note">Source: INEC, ENEMDU quarterly microdata (weighted medians computed by the author; only
+            aggregates are published) and city basket files. Validated against INEC's quarterly rates.</p>
+          <p id="viewC-summary" class="visually-hidden" aria-live="polite"></p>
+          <details><summary>Show table</summary><div class="table-view"></div></details>
+        </article>
+
+        <article id="viewD" class="card" aria-labelledby="viewD-title">
+          <h3 id="viewD-title">D · Basket by spending group — <span class="viewD-city">Quito</span></h3>
+          <p id="viewD-headline" class="headline"></p>
+          <ul class="legend"></ul>
+          <div class="chart"></div>
+          <p class="empty" style="display:none">No basket data for this period.</p>
+          <p id="viewD-months" class="note" aria-live="polite"></p>
+          <p class="note">Source: INEC, Canasta Familiar Básica, monthly files by city (column "Costo Actual en
+            Dólares").</p>
+          <p id="viewD-summary" class="visually-hidden" aria-live="polite"></p>
+          <details><summary>Show table</summary><div class="table-view"></div></details>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Data: Instituto Nacional de Estadística y Censos (INEC), Ecuador, CC BY 4.0. Code: MIT License.
+        Author: Jhony Peñaherrera Loor · Data Visualization (ECMC-COM-1128), Yachay Tech University, 2026.
+        Built with D3.js v7. AI assistance declared on the <a href="about.html">Sources &amp; AI use</a> page.</p>
+    </div>
+  </footer>
+</body>
+</html>
