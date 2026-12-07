@@ -7,7 +7,10 @@ An interactive visualization system with coordinated views (D3.js v7), built for
 
 > **Live dashboard:** https://shonyalv.github.io/DV---Employment-quality-vs-cost-of-living-in-Ecuador/
 >
-> **Status:** work in progress. See [docs/STATUS.md](docs/STATUS.md).
+> **Paper:** [paper/paper_main.pdf](paper/paper_main.pdf)
+>
+> **Status:** dashboard, paper and automated evaluation done; sessions with participants not run yet.
+> See [docs/STATUS.md](docs/STATUS.md).
 
 ## Question and requirements
 
@@ -116,6 +119,21 @@ The expected answers record the source file and line numbers of every number; `t
 checks that the dashboard shows each of them. Interaction latency measured on one machine is in
 [docs/evaluation/latency.md](docs/evaluation/latency.md). **Sessions with participants have not been run yet.**
 
+## Paper
+
+The final paper is [paper/paper_main.pdf](paper/paper_main.pdf) (source `paper/paper_main.tex`, bibliography
+`paper/references.bib`). Every number it quotes names its source file; the findings of Section 6.1 are computed by
+`src/paper_numbers.py` (`paper/paper_numbers.csv`, with file and line numbers) and the dashboard figures by
+`src/paper_figures.py`.
+
+```bash
+.venv/Scripts/python -m src.paper_numbers      # paper/paper_numbers.csv
+.venv/Scripts/python -m src.paper_figures      # paper/figures/*.png (Playwright, light theme)
+cd paper && latexmk -pdf paper_main.tex         # paper/paper_main.pdf
+```
+
+Build notes (also for Overleaf): [paper/OVERLEAF_NOTES.md](paper/OVERLEAF_NOTES.md).
+
 ## Data sources and license notice
 
 All data come from the **Instituto Nacional de Estadística y Censos (INEC)** of Ecuador and are used under
@@ -136,5 +154,6 @@ The code is released under the [MIT License](LICENSE). The data keep their origi
 ## Use of AI
 
 AI assistance (Claude, Anthropic, via Claude Code) was used for code, data processing and drafting, as
-authorized by the course instructor. All outputs were reviewed by the author. The kickoff instructions given
-to the assistant are in [docs/ai/kickoff_prompt.md](docs/ai/kickoff_prompt.md) and [CLAUDE.md](CLAUDE.md).
+authorized by the course instructor. All outputs were reviewed by the author. The instructions given to the
+assistant are in [docs/ai/](docs/ai/) (kickoff, phase 4 and phase 5 prompts) and [CLAUDE.md](CLAUDE.md). The same
+declaration is in the paper.

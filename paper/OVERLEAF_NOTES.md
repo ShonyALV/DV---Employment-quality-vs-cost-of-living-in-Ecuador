@@ -1,31 +1,43 @@
-# Article skeleton: "Is Decent Work Affordable?" (Overleaf package)
+# Paper: "Is Decent Work Affordable?" — build notes
 
 Course: Data Visualization (ECMC-COM-1128, 2026SEM02). Author: Jhony Peñaherrera Loor.
 
-## Upload to Overleaf
-1. Overleaf > New Project > Upload Project > select this .zip.
-2. Menu > Compiler: **pdfLaTeX**. Main document: `main.tex`. Overleaf runs BibTeX automatically.
-3. Put the figure(s) from the Colab notebook in `figures/` (see `figures/README.txt`).
+## Build locally
+
+```bash
+cd paper
+latexmk -pdf paper_main.tex        # pdfLaTeX + BibTeX; output: paper_main.pdf
+```
+
+## Build on Overleaf
+
+1. Upload `paper_main.tex`, `references.bib` and the folder `figures/`.
+2. Menu > Compiler: **pdfLaTeX**. Main document: **`paper_main.tex`**. Overleaf runs BibTeX automatically.
 
 ## Files
-- `main.tex`: the whole article (sections follow the course brief: abstract; introduction and related work; data and methodology; requirements and design; implementation, results and evaluation; discussion; conclusion; declarations).
-- `references.bib`: bibliography. Entries at the top are verified against the course statement or the project notes; the ones below the "UNVERIFIED" line were written from memory and must be checked.
-- `figures/`: images used by the article.
 
-## Draft markers (search for them before submitting)
-- `\todo{...}`: red, something you still have to write, run or decide.
-- `\unv{...}`: dark orange, a claim not yet checked against a source.
-- For the very last build only, set `\showtodofalse` in the preamble. Do it only after every marker has been resolved, not to hide them.
+- `paper_main.tex`: the whole paper (abstract; introduction; related work; data and methodology; requirements and
+  design; implementation and reproducibility; results: findings and evaluation; discussion and limitations;
+  conclusion; declarations).
+- `references.bib`: bibliography. Every entry was checked by web search on 2026-12-07; fields that could not be
+  confirmed are left out (see the header of the file).
+- `paper_numbers.csv`: every number of Section 6.1 with its source file and line numbers. Regenerate with
+  `python -m src.paper_numbers`.
+- `figures/`: screenshots of the dashboard (light theme). Regenerate with `python -m src.paper_figures`
+  (Playwright, headless Chromium; serves `web/` locally, or `--url` for the published site).
+- `paper_main.pdf`: the compiled paper (committed as the deliverable).
 
-## What the text already states, and from where
-- Figures such as 3.1%, 34.3%, 19.5% (Apr 2026): `2. Tasas.csv`. Informality 55.8%: `4. Sectorización del Empleo.csv`. Basket US$828.06: `1.Costo_serie.csv`.
-- Transformation check (Table 3) and the 48 non-response incomes: output of notebook cell 4. Re-run it and confirm.
-- Task ground truth (Table 6): computed from `employment_rates_tidy.csv`, `basket_vs_sbu_monthly.csv`, `city_income_vs_basket.csv`, `basket_by_city_2026_08.csv`.
-- **Nothing in the text claims a user evaluation, a latency measurement, or a finished D3 port.** Those are `\todo` items.
+## Where the numbers come from
 
-## To verify or complete before submitting
-- SBU values against Ministry of Labor decrees; CFBC household size; wording of INEC's notes (Sep 2020-May 2021 recalculation; gap in 2020); city code-name mapping (DPA).
-- Page limit, format and deadline: not in the project files; check Moodle.
-- Related-work paragraph on labor-market or cost-of-living visualizations: only a placeholder.
-- Every entry marked UNVERIFIED in `references.bib` (title, venue, pages), or delete it and its citation.
-- Repository URL, run instructions, reused code, AI-use statement (confirm the wording).
+- Section 1 and the abstract: `data/processed/employment_rates_monthly.csv` and `basket_vs_sbu_monthly.csv`
+  (file and line in the footnotes).
+- Section 3 (quality checks): `data/processed/qa/*.json` and `qa/enemdu_validation_quarterly.csv`.
+- Section 6.1 (findings): `paper_numbers.csv` (keys in the text) and `docs/evaluation/expected_answers.csv` (T1–T5).
+- Table 7 (latency): `docs/evaluation/latency_results.csv` (measured 2026-12-02).
+- Nothing in the paper claims sessions with people: none have been run.
+
+## Draft markers
+
+`\todo{}` and `\unv{}` are still defined in the preamble for future drafts. The final build uses
+`\showtodofalse`, and the text contains no markers (`grep -n '\\todo\|\\unv' paper_main.tex` returns only the
+definitions).

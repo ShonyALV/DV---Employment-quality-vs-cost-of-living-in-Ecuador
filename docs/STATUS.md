@@ -1,6 +1,6 @@
 # Project status
 
-_Last updated: 2026-12-02 (phase 4)._
+_Last updated: 2026-12-07 (phase 5)._
 
 ## Done
 
@@ -67,9 +67,22 @@ _Last updated: 2026-12-02 (phase 4)._
   - 48 tests pass (24 browser tests, including the 5 evaluation tasks); the 24 browser tests also pass
     against the published site.
 
+- **Phase 5 – Final paper** (`paper/`).
+  - `paper/paper_main.tex` rewritten for the D3 system (structure of the course brief and rubric); old content
+    removed (Altair as product, May 2026 microdata, CFBC, Aug 2026 snapshot, income by sex). No `\todo`/`\unv`
+    markers left; final build with `\showtodofalse`. Compiles with `latexmk -pdf` (16 pages, no errors, no
+    undefined references; one overfull box of 1.7 pt; 3 BibTeX warnings for web pages without a year).
+  - `paper/references.bib`: 22 entries, all cited, all checked by web search on 2026-12-07; unconfirmed fields
+    omitted (pages of Brooke 1996, DOI of Sauro & Dumas 2009, year of Okabe & Ito).
+  - `src/paper_numbers.py` → `paper/paper_numbers.csv`: 42 numbers of the findings with source file and lines.
+  - `src/paper_figures.py` → `paper/figures/` (Playwright, light theme): staged dashboard, annotated dashboard,
+    coordination sequence. Figure 1 (traceability) in TikZ.
+  - Re-checked on 2026-12-07: `build_all` reproduces the committed outputs; 48 tests pass locally; the 24 browser
+    tests pass against the published site.
+
 ## In progress
 
-- Nothing.
+- Page limit of the paper: 16 pages now; the limit has to be confirmed before cutting.
 
 ## Not tested
 
@@ -81,8 +94,8 @@ _Last updated: 2026-12-02 (phase 4)._
 - **Phase 4 – sessions with participants** (run by the author): pilot session, 5–8 sessions, then give the
   filled-in `results.csv` / `questionnaire.csv` for the analysis (`results.md`). No session has been run.
 - Ask the instructor whether the study needs ethics-committee approval (`protocol.md`).
-- **Phase 5 – Paper and final deliverables.** Draft is `paper/paper_main.tex` (Overleaf skeleton with
-  `\todo`/`\unv` markers); the submitted progress report is kept in `docs/progress_report/`.
+- Update the paper's evaluation (Section 6.3, Table 6) once sessions have been run.
+- Retrieval dates of the INEC files were not recorded per file; the paper gives retrieval windows only.
 
 ## Known gaps (not errors; must be shown in the dashboard and paper)
 
