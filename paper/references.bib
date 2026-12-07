@@ -1,12 +1,46 @@
 % =====================================================================
-% VERIFIED against the course statement or the project notes:
-%   munzner2009, inec_enemdu, inec_cfbc
-% UNVERIFIED (written from memory, check title, venue, pages and DOI
-% before submitting; correct or delete any entry you cannot confirm):
-%   munzner2014, sedlmair2012, cleveland1984, byron2008, heer2012,
-%   bostock2011, satyanarayan2017, vanderplas2018, mckinney2010, okabe2008
+% References of "Is Decent Work Affordable?" (paper_main.tex).
+% Every entry was checked by web search on 7 December 2026 (authors, title, venue, volume, pages, DOI).
+% Fields that could not be confirmed are left out on purpose:
+%   brooke1996  - page range (sources disagree; 189--194 is the most common but was not confirmed by
+%                 the publisher)
+%   sauro2009   - DOI (pages 1599--1608 confirmed by DBLP; DOI not found in the sources checked)
+%   okabe_ito   - year (the web page has no stable publication date)
 % =====================================================================
 
+% ---------------- data sources ---------------------------------------
+@misc{inec_enemdu,
+  author       = {{Instituto Nacional de Estad{\'\i}stica y Censos (INEC)}},
+  title        = {Estad{\'\i}sticas laborales: {ENEMDU} (tabulados and microdata)},
+  howpublished = {\url{https://www.ecuadorencifras.gob.ec/estadisticas-laborales-enemdu/}},
+  note         = {Monthly tabulados up to April 2026 and quarterly microdata 2021-Q1 to 2025-Q4. License CC BY 4.0. Retrieved October--December 2026},
+  year         = {2026}
+}
+
+@misc{inec_cfb,
+  author       = {{Instituto Nacional de Estad{\'\i}stica y Censos (INEC)}},
+  title        = {Canasta Familiar B{\'a}sica: informaci{\'o}n de a{\~n}os anteriores},
+  howpublished = {\url{https://www.ecuadorencifras.gob.ec/informacion-de-anios-anteriores-cfbc/}},
+  note         = {Monthly files ``4.Ipc\_canastabasica\_nacional\_ciudades'' and the historical series, September 2020 to April 2026. License CC BY 4.0. Retrieved May--November 2026},
+  year         = {2026}
+}
+
+@misc{ilo_profiles,
+  author       = {{International Labour Organization}},
+  title        = {The {ILO} launches dynamic country profiles offering real-time data and insights on decent work},
+  howpublished = {\url{https://www.ilo.org/resource/news/ilo-launches-dynamic-country-profiles-offering-real-time-data-and-insights}},
+  note         = {News release, 24 October 2025. Accessed 7 December 2026},
+  year         = {2025}
+}
+
+@misc{mit_living_wage,
+  author       = {Glasmeier, Amy K.},
+  title        = {Living Wage Calculator: Methodology},
+  howpublished = {\url{https://livingwage.mit.edu/pages/methodology}},
+  note         = {Massachusetts Institute of Technology. Accessed 7 December 2026}
+}
+
+% ---------------- design and validation ------------------------------
 @article{munzner2009,
   author  = {Munzner, Tamara},
   title   = {A Nested Model for Visualization Design and Validation},
@@ -15,29 +49,16 @@
   number  = {6},
   pages   = {921--928},
   year    = {2009},
-  url     = {https://www.cs.ubc.ca/labs/imager/tr/2009/NestedModel/NestedModel.pdf}
+  url     = {https://www.cs.ubc.ca/labs/imager/tr/2009/NestedModel/}
 }
 
-@misc{inec_enemdu,
-  author       = {{Instituto Nacional de Estad{\'\i}stica y Censos (INEC)}},
-  title        = {Estad{\'\i}sticas laborales: {ENEMDU} (tabulados and microdata)},
-  howpublished = {\url{https://www.ecuadorencifras.gob.ec/estadisticas-laborales-enemdu/}},
-  note         = {Accessed 4 October 2026. License CC BY 4.0}
-}
-
-@misc{inec_cfbc,
-  author       = {{Instituto Nacional de Estad{\'\i}stica y Censos (INEC)}},
-  title        = {Canasta Familiar B{\'a}sica de Consumo ({CFBC})},
-  howpublished = {\url{https://www.ecuadorencifras.gob.ec/canasta-familiar-basica-de-consumo-cfbc/}},
-  note         = {Accessed 4 October 2026. License CC BY 4.0}
-}
-
-% ---------------- UNVERIFIED: check before submitting -----------------
 @book{munzner2014,
   author    = {Munzner, Tamara},
   title     = {Visualization Analysis and Design},
-  publisher = {CRC Press},
-  year      = {2014}
+  publisher = {A K Peters/CRC Press},
+  address   = {Boca Raton, FL},
+  year      = {2014},
+  isbn      = {9781466508910}
 }
 
 @article{sedlmair2012,
@@ -47,9 +68,11 @@
   volume  = {18},
   number  = {12},
   pages   = {2431--2440},
-  year    = {2012}
+  year    = {2012},
+  doi     = {10.1109/TVCG.2012.213}
 }
 
+% ---------------- encoding and perception ----------------------------
 @article{cleveland1984,
   author  = {Cleveland, William S. and McGill, Robert},
   title   = {Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods},
@@ -57,19 +80,29 @@
   volume  = {79},
   number  = {387},
   pages   = {531--554},
-  year    = {1984}
+  year    = {1984},
+  doi     = {10.1080/01621459.1984.10478080}
 }
 
 @article{byron2008,
   author  = {Byron, Lee and Wattenberg, Martin},
-  title   = {Stacked Graphs---Geometry \& Aesthetics},
+  title   = {Stacked Graphs -- Geometry \& Aesthetics},
   journal = {IEEE Transactions on Visualization and Computer Graphics},
   volume  = {14},
   number  = {6},
   pages   = {1245--1252},
-  year    = {2008}
+  year    = {2008},
+  doi     = {10.1109/TVCG.2008.166}
 }
 
+@misc{okabe_ito,
+  author       = {Okabe, Masataka and Ito, Kei},
+  title        = {Color Universal Design ({CUD}): How to Make Figures and Presentations that are Friendly to Colorblind People},
+  howpublished = {\url{https://jfly.uni-koeln.de/color/}},
+  note         = {J*Fly. Accessed 7 December 2026}
+}
+
+% ---------------- interaction and coordinated views ------------------
 @article{heer2012,
   author  = {Heer, Jeffrey and Shneiderman, Ben},
   title   = {Interactive Dynamics for Visual Analysis},
@@ -77,50 +110,115 @@
   volume  = {55},
   number  = {4},
   pages   = {45--54},
-  year    = {2012}
+  year    = {2012},
+  doi     = {10.1145/2133806.2133821}
 }
 
+@inproceedings{wangbaldonado2000,
+  author    = {Wang Baldonado, Michelle Q. and Woodruff, Allison and Kuchinsky, Allan},
+  title     = {Guidelines for Using Multiple Views in Information Visualization},
+  booktitle = {Proceedings of the Working Conference on Advanced Visual Interfaces (AVI 2000)},
+  pages     = {110--119},
+  publisher = {ACM},
+  year      = {2000},
+  doi       = {10.1145/345513.345271}
+}
+
+@inproceedings{roberts2007,
+  author    = {Roberts, Jonathan C.},
+  title     = {State of the Art: Coordinated \& Multiple Views in Exploratory Visualization},
+  booktitle = {Fifth International Conference on Coordinated and Multiple Views in Exploratory Visualization (CMV 2007)},
+  pages     = {61--71},
+  publisher = {IEEE},
+  year      = {2007},
+  doi       = {10.1109/CMV.2007.20}
+}
+
+@article{liu2014,
+  author  = {Liu, Zhicheng and Heer, Jeffrey},
+  title   = {The Effects of Interactive Latency on Exploratory Visual Analysis},
+  journal = {IEEE Transactions on Visualization and Computer Graphics},
+  volume  = {20},
+  number  = {12},
+  pages   = {2122--2131},
+  year    = {2014},
+  doi     = {10.1109/TVCG.2014.2346452}
+}
+
+@misc{nielsen_response,
+  author       = {Nielsen, Jakob},
+  title        = {Response Times: The 3 Important Limits},
+  howpublished = {\url{https://www.nngroup.com/articles/response-times-3-important-limits/}},
+  note         = {Nielsen Norman Group. Accessed 7 December 2026},
+  year         = {1993}
+}
+
+% ---------------- labour-market visualization ------------------------
+@misc{mancini2016,
+  author        = {Mancini, Peter and Bengfort, Benjamin and Shneiderman, Ben},
+  title         = {Interactive Exploration of the Employment Situation Report: From Fixed Tables to Dynamic Discovery},
+  year          = {2016},
+  eprint        = {1608.03569},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.HC},
+  howpublished  = {arXiv preprint arXiv:1608.03569}
+}
+
+% ---------------- evaluation -----------------------------------------
+@article{lam2012,
+  author  = {Lam, Heidi and Bertini, Enrico and Isenberg, Petra and Plaisant, Catherine and Carpendale, Sheelagh},
+  title   = {Empirical Studies in Information Visualization: Seven Scenarios},
+  journal = {IEEE Transactions on Visualization and Computer Graphics},
+  volume  = {18},
+  number  = {9},
+  pages   = {1520--1536},
+  year    = {2012},
+  doi     = {10.1109/TVCG.2011.279}
+}
+
+@incollection{brooke1996,
+  author    = {Brooke, John},
+  title     = {{SUS}: A ``Quick and Dirty'' Usability Scale},
+  booktitle = {Usability Evaluation in Industry},
+  editor    = {Jordan, Patrick W. and Thomas, B. and Weerdmeester, Bernard A. and McClelland, Ian L.},
+  publisher = {Taylor \& Francis},
+  address   = {London},
+  year      = {1996}
+}
+
+@inproceedings{sauro2009,
+  author    = {Sauro, Jeff and Dumas, Joseph S.},
+  title     = {Comparison of Three One-Question, Post-Task Usability Questionnaires},
+  booktitle = {Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2009)},
+  pages     = {1599--1608},
+  publisher = {ACM},
+  year      = {2009}
+}
+
+% ---------------- tools ----------------------------------------------
 @article{bostock2011,
   author  = {Bostock, Michael and Ogievetsky, Vadim and Heer, Jeffrey},
-  title   = {{D3}: Data-Driven Documents},
+  title   = {{D$^3$}: Data-Driven Documents},
   journal = {IEEE Transactions on Visualization and Computer Graphics},
   volume  = {17},
   number  = {12},
   pages   = {2301--2309},
-  year    = {2011}
-}
-
-@article{satyanarayan2017,
-  author  = {Satyanarayan, Arvind and Moritz, Dominik and Wongsuphasawat, Kanit and Heer, Jeffrey},
-  title   = {Vega-Lite: A Grammar of Interactive Graphics},
-  journal = {IEEE Transactions on Visualization and Computer Graphics},
-  volume  = {23},
-  number  = {1},
-  pages   = {341--350},
-  year    = {2017}
-}
-
-@article{vanderplas2018,
-  author  = {VanderPlas, Jacob and Granger, Brian and Heer, Jeffrey and Moritz, Dominik and Wongsuphasawat, Kanit and Satyanarayan, Arvind and Lees, Eitan and Timofeev, Ilia and Welsh, Ben and Sievert, Scott},
-  title   = {Altair: Interactive Statistical Visualizations for {Python}},
-  journal = {Journal of Open Source Software},
-  volume  = {3},
-  number  = {32},
-  pages   = {1057},
-  year    = {2018}
+  year    = {2011},
+  doi     = {10.1109/TVCG.2011.185}
 }
 
 @inproceedings{mckinney2010,
   author    = {McKinney, Wes},
   title     = {Data Structures for Statistical Computing in {Python}},
-  booktitle = {Proceedings of the 9th Python in Science Conference},
+  booktitle = {Proceedings of the 9th Python in Science Conference (SciPy 2010)},
   pages     = {56--61},
-  year      = {2010}
+  year      = {2010},
+  doi       = {10.25080/Majora-92bf1922-00a}
 }
 
-@misc{okabe2008,
-  author = {Okabe, Masataka and Ito, Kei},
-  title  = {Color Universal Design ({CUD}): How to Make Figures and Presentations That Are Friendly to Colorblind People},
-  year   = {2008},
-  note   = {Check the exact source and URL before citing}
+@misc{mdt_adequate,
+  author       = {{Ministerio del Trabajo del Ecuador}},
+  title        = {Ficha metodol{\'o}gica: tasa de empleo adecuado},
+  howpublished = {\url{https://www.trabajo.gob.ec/wp-content/uploads/2025/08/FM-Empleo-adecuado.pdf}},
+  note         = {Reproduces INEC's definition of adequate employment. Accessed 7 December 2026}
 }
