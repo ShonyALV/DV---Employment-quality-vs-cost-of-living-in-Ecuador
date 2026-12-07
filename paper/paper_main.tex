@@ -44,6 +44,13 @@
 \newcommand{\unv}[1]{\ifshowtodo{\textcolor{okvermil}{\textbf{[UNVERIFIED: #1]}}}\fi}
 
 % ---- look ------------------------------------------------------------
+% tighter heading spacing (same fonts as the article class)
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{-2.2ex \@plus -.6ex \@minus -.2ex}{1.0ex \@plus .2ex}{\normalfont\Large\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-1.8ex \@plus -.5ex \@minus -.2ex}{0.7ex \@plus .2ex}{\normalfont\large\bfseries}}
+\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}{1.0ex \@plus .4ex \@minus .2ex}{-0.8em}{\normalfont\normalsize\bfseries}}
+\makeatother
+\setlength{\textfloatsep}{12pt plus 2pt minus 4pt}
 \setlist{itemsep=1pt,topsep=2pt,parsep=0pt}
 \captionsetup{font=small,labelfont=bf,labelsep=period}
 \renewcommand{\arraystretch}{1.12}
@@ -80,8 +87,7 @@ We ask whether decent work is affordable: how employment quality evolved from Se
 Following Munzner's nested model, we turned open INEC data into four aggregate-only datasets with documented quality checks (the quarterly microdata reproduce 216 of 228 published rates within 0.05 percentage points), derived five requirements, and built a D3.js dashboard with four coordinated views.
 A brush on the employment view changes the data shown in the other three; group chips and a city selection complete the coordination.
 With the system, a user finds that the urban--rural gap in adequate employment exceeded the men--women gap in all 68 months, that the minimum wage covered 56--59\% of the basket, and that the median household of Guayaquil earned the least relative to its city basket.
-The evaluation is automated (task walkthroughs run in a browser, numeric checks against the data, latency) and no sessions with people have been run, so the domain and encoding levels are only partly validated.
-The contribution is a reproducible, requirement-traced design for a local problem, not a new technique.
+The evaluation is automated (browser task walkthroughs, numeric checks, latency); no sessions with people have been run, so the domain and encoding levels are only partly validated. The contribution is a reproducible, requirement-traced design for a local problem, not a new technique.
 \medskip
 
 \noindent\textbf{Keywords:} labor market, cost of living, Ecuador, coordinated multiple views, nested model, open data.
@@ -122,8 +128,7 @@ We apply the nested model to order and justify decisions (Table~\ref{tab:nested}
 \paragraph{Encoding and perception.}
 Graphical-perception experiments rank position along a common scale as the most accurate channel for comparing quantities, ahead of length, angle and area \citep{cleveland1984}.
 Stacked graphs show many series and their sum at once, but every layer above the bottom one lacks a common baseline, which makes its values harder to compare \citep{byron2008}.
-We use these results to assign each comparison to an idiom: shares of a whole over time to a 100\% stacked area, and comparisons between quantities to lines or bars on a common scale that starts at zero.
-For color we use the Okabe--Ito palette, designed to stay distinguishable for people with color-vision deficiencies \citep{okabe_ito}.
+We therefore show shares of a whole over time as a 100\% stacked area and compare quantities with lines or bars on a common zero-based scale. For color we use the Okabe--Ito palette, designed to stay distinguishable for people with color-vision deficiencies \citep{okabe_ito}.
 
 \paragraph{Interaction and coordinated multiple views.}
 Heer and Shneiderman's taxonomy of interactive dynamics lists selecting, filtering, and coordinating multiple views among the core operations of visual analysis \citep{heer2012}.
@@ -135,8 +140,7 @@ Mancini et al.\ replaced the fixed tables of the U.S.\ Employment Situation repo
 The ILO publishes interactive country profiles on employment, wages and informality that update with its statistics database \citep{ilo_profiles}.
 The MIT Living Wage Calculator estimates the wage a family needs to cover basic needs by U.S.\ county and family type \citep{mit_living_wage}.
 INEC itself publishes ENEMDU results and the basket on separate pages \citep{inec_enemdu,inec_cfb}.
-These examples address either employment or cost of living, or another country; none we found links Ecuadorian employment quality to the basket by group, city and period.
-Our review of this area was a targeted web search, not a systematic review, so other examples may exist.
+They address employment or cost of living, or another country; none we found links Ecuadorian employment quality to the basket by group, city and period. This review was a targeted web search, not a systematic one.
 
 % =====================================================================
 \section{Data and Methodology}\label{sec:data}
@@ -165,12 +169,11 @@ L4 Algorithm & Weighted medians, quarter overlap rule, client-side re-aggregatio
 \end{tabularx}
 \end{table}
 
-\paragraph{Upstream assumptions.}
-Munzner asks designers to state the assumptions that lower levels inherit \citep{munzner2009}. Ours are:
-(a)~the SBU table matches the official decrees: verified for 2022--2026 against Ministry of Labour agreements, while for 2020 and 2021 the amounts (US\$400) are confirmed by press reports but the agreement numbers are not (\file{data/reference/minimum\_wage\_sbu.csv}, column \texttt{verification});
-(b)~the basket household is comparable with the survey household: the basket header defines a reference household of four members with 1.60 minimum-wage earners, while ENEMDU households vary in size, so this assumption does \emph{not} hold and is treated as a caveat (Section~\ref{sec:limits});
-(c)~the city samples are large enough for medians: every city-quarter has 1,416 to 2,420 households, none below the 100-household flag, but no confidence intervals were computed;
-(d)~the microdata reproduce INEC's published rates: verified (Section~\ref{sec:qa}).
+\paragraph{Upstream assumptions} \citep{munzner2009}.
+(a)~The SBU table matches the official decrees: verified for 2022--2026 against Ministry of Labour agreements; for 2020--2021 the amounts (US\$400) are confirmed by press reports but the agreement numbers are not (\file{data/reference/minimum\_wage\_sbu.csv}, column \texttt{verification}).
+(b)~The basket household is comparable with the survey household: it is \emph{not} (four members and 1.60 earners in the basket header vs.\ any size in ENEMDU), so it is treated as a caveat (Section~\ref{sec:limits}).
+(c)~City samples are large enough for medians: 1,416 to 2,420 households per city-quarter, none below the 100-household flag, but no confidence intervals.
+(d)~The microdata reproduce INEC's published rates: verified (Section~\ref{sec:qa}).
 
 \subsection{Data sources}\label{sec:sources}
 Table~\ref{tab:sources} lists the sources. All are open data from INEC under the CC BY 4.0 license, except the minimum-wage table, which we compiled from official agreements and press reports.
@@ -200,50 +203,39 @@ The pipeline is a set of Python~3.12 scripts using pandas \citep{mckinney2010}; 
 
 \begin{table}[t]
 \centering\footnotesize
-\caption{Pipeline: raw file $\rightarrow$ script $\rightarrow$ processed file $\rightarrow$ view. \texttt{python -m src.build\_all} runs all scripts and copies the outputs to \file{web/data/}.}\label{tab:pipeline}
-\begin{tabularx}{\textwidth}{@{}L{3.6cm}L{3.3cm}L{4.1cm}Y@{}}
+\caption{Pipeline: raw file $\rightarrow$ script (\file{src/}) $\rightarrow$ processed file (\file{data/processed/}) $\rightarrow$ view. \texttt{python -m src.build\_all} runs all scripts and copies the outputs to \file{web/data/}.}\label{tab:pipeline}
+\begin{tabularx}{\textwidth}{@{}L{2.6cm}L{2.5cm}YL{3.4cm}L{0.7cm}@{}}
 \toprule
-\textbf{Raw input} & \textbf{Script (\file{src/})} & \textbf{Output (\file{data/processed/})} & \textbf{View} \\
+\textbf{Raw input} & \textbf{Script} & \textbf{Main steps} & \textbf{Output} & \textbf{View} \\
 \midrule
-\file{2.~Tasas.csv} (tabulados) & \file{build\_employment.py} & \file{employment\_rates\_monthly.csv} (68 months $\times$ 5 groups $\times$ 14 indicators) & A \\
-Basket series + Apr 2026 city file; SBU table & \file{build\_basket\_sbu.py} & \file{basket\_vs\_sbu\_monthly.csv} (68 months) & B \\
-68 city-basket archives & \file{build\_basket\_city.py} & \file{basket\_by\_city\_monthly.csv} (67 months $\times$ 5 cities $\times$ 5 rows) & D \\
-Quarterly microdata (\texttt{ENEMDU\_DIR}) + city baskets & \file{build\_city\_income.py} & \file{city\_income\_quarterly.csv} (18 quarters $\times$ 5 cities) & C \\
+\file{2.~Tasas.csv} (tabulados) & \file{build\_employment.py} & Parse INEC's wide CSV with Spanish labels; translate 14 indicators; reshape to month $\times$ group $\times$ indicator; flag the months INEC recalculated (\texttt{inec\_recalculated}) & \file{employment\_rates\_monthly.csv} (68 months) & A \\
+Basket series, Apr 2026 city file, SBU table & \file{build\_basket\_sbu.py} & National basket from the series until Mar 2026 and from the national row of the Apr 2026 file; join the SBU of each year; derive \texttt{sbu\_to\_basket} & \file{basket\_vs\_sbu\_monthly.csv} (68 months) & B \\
+68 city-basket archives & \file{build\_basket\_city.py} & Detect ZIP/RAR by magic bytes; read ``Costo Actual en D\'olares'' (never the theoretical-income column) of four spending groups and TOTAL in five cities; check the month inside each CSV & \file{basket\_by\_city\_monthly.csv} (67 months) & D \\
+Quarterly microdata, city baskets & \file{build\_city\_income.py} & Household labor income, weighted medians, ratio to the city basket (see text) & \file{city\_income\_quarterly.csv} (18 quarters) & C \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-\paragraph{Employment (\file{build\_employment.py}).}
-The script parses INEC's wide CSV with Spanish labels, keeps the study period and the five groups, translates the 14 indicator names, and reshapes the table to one row per month, group and indicator.
-It flags September 2020 -- May 2021, the months INEC recalculated to restore comparability after the pandemic changes to sample and weights, as \texttt{inec\_recalculated}.
-
-\paragraph{Basket and minimum wage (\file{build\_basket\_sbu.py}).}
-The national basket comes from INEC's historical series until March 2026 and from the national row of the April 2026 city file; the SBU of each year is joined from the reference table, and the ratio \texttt{sbu\_to\_basket} is derived.
-
-\paragraph{Basket by city (\file{build\_basket\_city.py}).}
-For each month the script extracts the city CSVs, reads the column ``Costo Actual en D\'olares'' (never ``Distribuci\'on del ingreso actual'', which is a theoretical income) for the four spending groups of the old basket (Food and beverages, Housing, Clothing, Miscellaneous) and TOTAL, in Quito, Guayaquil, Cuenca, Ambato and Machala, and checks that the month written inside each CSV matches the archive name.
-
-\paragraph{City income (\file{build\_city\_income.py}).}
-For each quarter, household labor income is the sum of \texttt{ingrl} over the employed members (\texttt{condact} 1--6) of each household. The code \texttt{999999} means ``no answer'': households with such a member are excluded (1,161 households over all city-quarters); \texttt{-1} is counted as 0, following the IHSN catalogue of ENEMDU rather than an INEC document; blank income (e.g.\ unpaid family workers) is 0.
-Each household carries the expansion factor of its head (\texttt{p04}~=~1).
-The script then computes, per city and quarter, the \emph{weighted median} of household labor income (not the mean, because income is skewed), the mean city basket over the months of the quarter, their ratio \texttt{income\_to\_basket}, the weighted share of households whose income reaches the basket, and the unweighted sample size \texttt{households\_n}.
+\paragraph{City income.}
+For each quarter, household labor income is the sum of \texttt{ingrl} over the employed members (\texttt{condact} 1--6) of each household. The code \texttt{999999} means ``no answer'': households with such a member are excluded (1,161 households over all city-quarters); \texttt{-1} is counted as 0, following the IHSN catalogue of ENEMDU rather than an INEC document; blank income (e.g.\ unpaid family workers) is 0. Each household carries the expansion factor of its head (\texttt{p04}~=~1).
+Per city and quarter, the script computes the \emph{weighted median} of household labor income (not the mean, because income is skewed), the mean city basket over the months of the quarter, their ratio \texttt{income\_to\_basket}, the weighted share of households whose income reaches the basket, and the unweighted sample size \texttt{households\_n}.
 
 \subsection{Quality checks}\label{sec:qa}
 The checks are written to \file{data/processed/qa/} and repeated by the test suite (Section~\ref{sec:repro}):
 \begin{itemize}[leftmargin=*]
-  \item \textbf{Composition} (\file{employment\_qa.json}): for every month and group, the six employment conditions add up to the global employment rate within 0.2 percentage points (pp), and employment plus unemployment equals 100 exactly.
-  \item \textbf{Basket series} (\file{basket\_sbu\_qa.json}): the national series and the national rows of the city files agree exactly (difference US\$0.00) in the 66 months present in both.
-  \item \textbf{Basket by city} (\file{basket\_city\_qa.json}): 67 of 68 months found; in every city and month the four groups add up to TOTAL within US\$0.02 (tolerance 0.05); no month written inside a CSV differs from its file name.
-  \item \textbf{Microdata vs.\ INEC} (\file{enemdu\_validation\_quarterly.csv}, \file{city\_income\_qa.json}): adequate employment and unemployment computed from the microdata, national and by city, match INEC's quarterly tabulados within 0.05~pp in 216 of 228 comparisons. The other 12 belong to 2021-Q1, inside INEC's recalculation period, and differ by up to 1.96~pp; 2021-Q1 is not used for income.
+  \item \textbf{Composition} (\file{employment\_qa.json}): in every month and group the six conditions add up to the global employment rate within 0.2 percentage points (pp); employment plus unemployment is exactly 100.
+  \item \textbf{Basket series} (\file{basket\_sbu\_qa.json}): the national series and the city files' national rows are identical in the 66 months present in both.
+  \item \textbf{Basket by city} (\file{basket\_city\_qa.json}): 67 of 68 months found; the four groups add up to TOTAL within US\$0.02 (tolerance 0.05); every month inside a CSV matches its file name.
+  \item \textbf{Microdata vs.\ INEC} (\file{enemdu\_validation\_quarterly.csv}): adequate employment and unemployment from the microdata, national and by city, match INEC's quarterly tabulados within 0.05~pp in 216 of 228 comparisons; the other 12 (2021-Q1, inside INEC's recalculation period, not used for income) differ by up to 1.96~pp.
 \end{itemize}
 
 \subsection{Limitations of the data}\label{sec:limits}
 \begin{itemize}[leftmargin=*]
   \item \textbf{Missing data.} City income is missing for 2020-Q4, 2021-Q2 and 2026-Q1 (microdata not published by INEC) and for 2021-Q1 (no household identifier in the file). The city basket is missing for May 2023 (no INEC file); 2023-Q2 therefore uses two basket months. INEC leaves one tabulado cell blank (Rural, unclassified employment, July 2025). Nothing is interpolated: the dashboard names every gap.
   \item \textbf{Breaks.} INEC's monthly series starts in September 2020, and INEC recalculated September 2020 -- May 2021. In July 2026 INEC replaced the CFB with a new basket (CFBC) that is not comparable; ending the study in April 2026 avoids mixing both baskets.
-  \item \textbf{Uncertainty.} All employment and income figures are survey estimates. We report sample sizes (1,416 to 2,420 households per city-quarter) and flag cells below 100 households (none), but we did not compute confidence intervals, because the survey design variables (strata and primary sampling units) were not used.
+  \item \textbf{Uncertainty.} All figures are survey estimates. We report sample sizes and flag cells below 100 households (none), but compute no confidence intervals, because the design variables (strata, primary sampling units) were not used.
   \item \textbf{Units.} The basket is for a four-member household with 1.60 minimum-wage earners; view~C compares it with the observed labor income of real households of any size. A ratio below 1 means that the median household's labor income is below the reference basket, not that it cannot meet its own needs. Labor income is self-reported and excludes transfers and non-labor income.
-  \item \textbf{Open questions.} The meaning of the \texttt{ENEMDU*} label on every month since September 2020 is not documented in the files, so it is not used. Why the 2021-Q1 microdata differ from the tabulados is unknown; one hypothesis is that the public file keeps the original weights.
+  \item \textbf{Open questions.} The \texttt{ENEMDU*} label on every month since September 2020 is undocumented, so it is not used; why the 2021-Q1 microdata differ from the tabulados is unknown (perhaps the public file keeps the original weights).
 \end{itemize}
 
 \paragraph{Ethics and licensing.}
@@ -264,19 +256,19 @@ These abstract tasks give five requirements, stated before any chart:
 \end{description}
 Table~\ref{tab:trace} traces each requirement to its data, encoding, interaction, justification and evidence, and Figure~\ref{fig:trace} summarizes the mapping from requirements to views and controls.
 
-\begin{table*}[tbp]
+\begin{table*}[t]
 \centering\scriptsize
-\caption{Traceability matrix. Evaluation evidence: browser tests in \file{tests/web/} (passed locally on 7 Dec 2026 and against the published site on the same day); sessions with people were \textbf{not run} for any requirement.}\label{tab:trace}
-\renewcommand{\arraystretch}{1.25}
-\begin{tabularx}{\textwidth}{@{}L{0.55cm}L{2.2cm}L{2.5cm}L{2.5cm}L{2.2cm}YL{2.4cm}@{}}
+\caption{Traceability matrix. Evidence: task T1--T5 performed by a browser test (Table~\ref{tab:evidence}; passed locally and on the published site, 7 Dec 2026); sessions with people were \textbf{not run} for any requirement.}\label{tab:trace}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}L{0.5cm}L{2.1cm}L{2.6cm}L{2.7cm}L{2.0cm}YL{1.5cm}@{}}
 \toprule
-\textbf{ID} & \textbf{User need / abstract task} & \textbf{Data (file: variables)} & \textbf{Visual encoding} & \textbf{Interaction} & \textbf{Justification} & \textbf{Evaluation evidence} \\
+\textbf{ID} & \textbf{User need / abstract task} & \textbf{Data (file: variables)} & \textbf{Visual encoding} & \textbf{Interaction} & \textbf{Justification} & \textbf{Evidence} \\
 \midrule
-\req{1} & Discover the trend of a composition over time & \file{employment\_rates\_monthly}: \texttt{date}, \texttt{indicator}, \texttt{value\_pct} & \textbf{A}: 100\% stacked area, six conditions in a fixed order, adequate employment at the bottom & Tooltip; table view; brush & Part-to-whole over time; the most important layer sits on the common baseline \citep{byron2008,cleveland1984} & T1 / \texttt{test\_t1\_composition}: pass; people: not run \\
-\req{2} & Compare groups (sex, area) & same file: \texttt{group} & \textbf{A} redrawn for the chosen group, same scale and colors & Group chips at the top (radio group, arrow keys) & Identical encoding makes a switch a like-for-like comparison; chips at the top follow instructor feedback & T2 / \texttt{test\_t2\_groups}, \texttt{test\_chips\_keyboard}: pass; people: not run \\
-\req{3} & Compare two quantities over time; derive their ratio & \file{basket\_vs\_sbu\_monthly}: \texttt{basket\_usd}, \texttt{sbu\_usd}, \texttt{sbu\_to\_basket} & \textbf{B}: two step lines on one US\$ axis from 0; headline states the ratio & Time range set by the brush; tooltip; table & Position on a common zero-based scale keeps the ratio readable \citep{cleveland1984}; steps match monthly prices and yearly wages & T3 / \texttt{test\_t3\_basket\_vs\_wage}: pass; people: not run \\
-\req{4} & Rank and compare cities; look up the parts of a city's basket & \file{city\_income\_quarterly}: \texttt{income\_to\_basket}, \texttt{households\_n}; \file{basket\_by\_city\_monthly}: \texttt{cost\_usd} & \textbf{C}: sorted bars of the mean ratio, dots per quarter, rule at 1.0; \textbf{D}: bars by spending group for one city, ticks for the other four & Click or Enter on a city in C selects it in D; brush & Sorted position for ranking; reference line turns the ratio into ``covers / does not cover''; ticks give context without a second hue \citep{cleveland1984,wangbaldonado2000} & T4 / \texttt{test\_t4\_cities\_and\_groups}, \texttt{test\_city\_click\_and\_keyboard\_update\_d}: pass; people: not run \\
-\req{5} & Filter by period; see breaks and gaps & all files: \texttt{date}/\texttt{quarter}, \texttt{inec\_recalculated}, missing rows & Shaded recalculation band in A; lists of used and missing quarters (C) and months (D); empty states & Brush on A, period selectors and year presets drive B, C and D & Filtering with context \citep{heer2012}; brushing and linking \citep{roberts2007}; gaps shown, never filled & T5 / \texttt{test\_t5\_period\_breaks\_and\_limits}, \texttt{test\_brush\_drag\_recomputes\_c\_and\_d}, \texttt{test\_empty\_state\_when\_no\_city\_income}: pass; people: not run \\
+\req{1} & Discover the trend of a composition & \file{employment\_rates\_monthly}: \texttt{indicator}, \texttt{value\_pct} & \textbf{A}: 100\% stacked area, fixed order, adequate employment at the bottom & Tooltip; table; brush & Part-to-whole over time; key layer on the common baseline \citep{byron2008,cleveland1984} & T1 pass; people not run \\
+\req{2} & Compare groups (sex, area) & same file: \texttt{group} & \textbf{A} redrawn for the chosen group, same scale and colors & Chips at the top & Same encoding gives like-for-like switches; chips on top (instructor feedback) & T2 pass; people not run \\
+\req{3} & Compare two quantities; derive ratio & \file{basket\_vs\_sbu\_monthly}: \texttt{basket\_usd}, \texttt{sbu\_usd} & \textbf{B}: two step lines, one US\$ axis from 0; headline ratio & Brush sets time range; tooltip & Common zero-based scale keeps the ratio readable \citep{cleveland1984} & T3 pass; people not run \\
+\req{4} & Rank cities; look up the parts of a basket & \file{city\_income\_quarterly}: \texttt{income\_to\_basket}; \file{basket\_by\_city\_monthly}: \texttt{cost\_usd} & \textbf{C}: sorted bars, quarter dots, rule at 1.0; \textbf{D}: bars for one city, ticks for others & City click / Enter in C; brush & Sorted position for ranking; rule reads as covers / does not; ticks without a second hue \citep{cleveland1984,wangbaldonado2000} & T4 pass; people not run \\
+\req{5} & Filter by period; see breaks and gaps & all files: dates, \texttt{inec\_recalculated}, missing rows & Shaded band in A; used and missing quarters (C) and months (D); empty states & Brush, selectors, presets drive B--D & Filter with context \citep{heer2012}; brushing and linking \citep{roberts2007} & T5 pass; people not run \\
 \bottomrule
 \end{tabularx}
 \end{table*}
@@ -319,7 +311,7 @@ Table~\ref{tab:trace} traces each requirement to its data, encoding, interaction
 \end{figure}
 
 \subsection{View design rationale}\label{sec:views}
-Figure~\ref{fig:dashboard} shows the dashboard in a staged state, and Figure~\ref{fig:annotated} labels its parts.
+Figure~\ref{fig:annotated} shows the dashboard in a staged state, with its parts labelled.
 
 \paragraph{View A: composition of the labor force (\req{1}, \req{2}, \req{5}).}
 Marks are areas; channels are vertical position on a 0--100\% scale and hue for the six conditions (adequate employment, underemployment, other non-full employment, unpaid, unclassified, unemployment).
@@ -336,8 +328,7 @@ The headline states the ratio for the last month of the selected period and its 
 \paragraph{View C: household income relative to the city basket (\req{4}).}
 Each city is a horizontal bar whose length is the mean, over the quarters in the selected period, of the median household labor income divided by the mean city basket of the same quarter; dots show the individual quarters, and a dashed rule marks 1.0 (income equals the basket).
 Bars are sorted, so ranking is a matter of reading the order.
-We rejected a map: only five cities have data, they are far apart, and area would encode geography rather than the ratio.
-We also rejected two bars per city (income and basket), because the task is the ratio, which would then have to be estimated mentally.
+A map was rejected (five distant cities; area would encode geography, not the ratio), as were two bars per city, which would leave the ratio to mental arithmetic.
 
 \paragraph{View D: basket by spending group (\req{4}).}
 Bars show the mean monthly cost of each spending group for the selected city over the selected months; thin gray ticks show the same value in the other four cities.
@@ -345,8 +336,7 @@ The proposal used a stacked bar per city; we replaced it with aligned bars becau
 
 \subsection{Interaction and coordination}\label{sec:coord}
 All views read one shared state (period, group, city) and listen to a D3 dispatcher; a control changes the state, and each view redraws itself from the data (Table~\ref{tab:interactions}).
-The coordination is asymmetric by design. The period applies to every view, because every dataset has a time dimension.
-The group applies only to view~A, because neither the basket nor the city income is available by sex or area; chips that silently changed B--D would imply data that do not exist.
+The coordination is asymmetric by design: the period applies to every view, because every dataset has a time dimension, but the group applies only to view~A, because neither the basket nor city income exists by sex or area.
 Views C and D \emph{aggregate} over the selected period instead of showing one month: a quarter enters C when it overlaps the period, and D averages the months that have data. Aggregating makes every period selectable, keeps C and D comparable for any brush, and lets the views report which quarters and months were used.
 Figure~\ref{fig:coord} shows how one period and city selection changes B, C and D.
 
@@ -375,39 +365,31 @@ Each chart has a text summary and a table view, reduced motion is respected, and
 We did \emph{not} test real screen readers, browsers other than Chromium, or touch devices.
 
 \subsection{Deviations from the proposal and the progress report}
-\begin{itemize}[leftmargin=*]
-  \item \textbf{Altair to D3.} The proposal and the progress report used an Altair prototype; the final system is written in D3.js v7 \citep{bostock2011}, which allows the brush to re-aggregate views and to report gaps. The prototype is kept in \file{prototypes/altair/} as history.
-  \item \textbf{Single snapshot to quarterly city income.} The progress report compared one month of microdata (May 2026) with one month of basket (August 2026), so the brush could not act on cities. We rebuilt city income for 18 quarters, so the brush now changes the data in C and D (instructor feedback~1).
-  \item \textbf{Dropdown below the charts to chips at the top} (instructor feedback~2).
-  \item \textbf{Three views to four.} The proposed stacked bars per city were split into C (income / basket) and D (spending groups) for the baseline reason given above.
-  \item \textbf{New basket (CFBC) to old basket (CFB).} The proposal included the July 2026 basket break; we ended the study in April 2026 so that one basket method is used throughout.
-  \item \textbf{Income by sex removed.} The progress report showed one month of income by sex; with quarterly data only city income was rebuilt, so the group chips act on view~A only.
-\end{itemize}
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=\textwidth]{figures/fig_dashboard_staged.png}
-\caption{The dashboard (light theme, 1536$\times$730 window) after selecting 2024, the Urban group and the city of Guayaquil. Notice that the brush rectangle on A sets the time range of B and the data of C and D, that Guayaquil has the lowest income-to-basket ratio in C, and that its basket in D is led by Miscellaneous. Supports \req{1}--\req{5}.}\label{fig:dashboard}
-\end{figure}
+(i)~\textbf{Altair to D3.} The earlier Altair prototype (kept in \file{prototypes/altair/}) was replaced by D3.js v7 \citep{bostock2011}, which lets the brush re-aggregate views and report gaps.
+(ii)~\textbf{Snapshot to quarterly city income.} The progress report compared one month of microdata (May 2026) with one month of basket (August 2026), so the brush could not act on cities; city income was rebuilt for 18 quarters (instructor feedback~1).
+(iii)~\textbf{Dropdown below the charts to chips at the top} (instructor feedback~2).
+(iv)~\textbf{Three views to four:} the proposed stacked bars per city became C and D, for the baseline reason above.
+(v)~\textbf{New basket (CFBC) to old basket (CFB):} the study ends in April 2026, so one basket method is used throughout.
+(vi)~\textbf{Income by sex removed:} it existed for one month only, so the chips act on view~A only.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/fig_dashboard_annotated.png}
-\caption{The same state, labelled: the controls at the top (group chips for \req{2}; period selectors and presets for \req{5}) and views A--D with the requirements each answers. The four key figures above the controls are computed from the same CSV files.}\label{fig:annotated}
+\caption{The dashboard (light theme, 1536$\times$730 window) after selecting 2024, the Urban group and the city of Guayaquil; orange labels (added for the paper) mark the controls and views A--D with the requirements each answers. Notice that the brush rectangle on A sets the time range of B and the data of C and D, that Guayaquil has the lowest income-to-basket ratio in C, and that its basket in D is led by Miscellaneous.}\label{fig:annotated}
 \end{figure}
 
 \begin{figure}[t]
 \centering
 \begin{subfigure}{\textwidth}\centering
-  \includegraphics[width=0.96\textwidth]{figures/fig_coord_full.png}
+  \includegraphics[width=0.86\textwidth]{figures/fig_coord_full.png}
   \caption{Whole period (Sep 2020 -- Apr 2026), default city Quito: C averages 18 quarters.}
 \end{subfigure}\\[3pt]
 \begin{subfigure}{\textwidth}\centering
-  \includegraphics[width=0.96\textwidth]{figures/fig_coord_2021.png}
+  \includegraphics[width=0.86\textwidth]{figures/fig_coord_2021.png}
   \caption{Year 2021: B shows 12 months; C uses two quarters and names the two missing ones and why; D averages 12 months.}
 \end{subfigure}\\[3pt]
 \begin{subfigure}{\textwidth}\centering
-  \includegraphics[width=0.96\textwidth]{figures/fig_coord_2024.png}
+  \includegraphics[width=0.86\textwidth]{figures/fig_coord_2024.png}
   \caption{Year 2024 and a click on Guayaquil: C is re-ranked from the 2024 quarters and D switches to Guayaquil.}
 \end{subfigure}
 \caption{Coordination sequence (views B, C, D). The same three cards change \emph{data}, not only highlight: notice the different ratios and order of cities in C, and the different basket values in D, for each period. Supports \req{4} and \req{5}, and shows instructor feedback~1 addressed.}\label{fig:coord}
@@ -433,21 +415,18 @@ set ENEMDU\_DIR=<folder with the quarterly microdata>\ \ \ \ \# optional, outsid
 .venv/Scripts/python -m pytest\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \# 48 tests\\
 .venv/Scripts/python -m src.evaluation\_answers\ \ \# expected answers of T1--T5\\
 .venv/Scripts/python -m src.paper\_numbers\ \ \ \ \ \ \ \# numbers of Section 6\\
-.venv/Scripts/python -m src.paper\_figures\ \ \ \ \ \ \ \# Figures 2--4\\
+.venv/Scripts/python -m src.paper\_figures\ \ \ \ \ \ \ \# Figures 2--3\\
 cd web \&\& python -m http.server 8000\ \ \ \ \ \ \ \ \ \# http://localhost:8000
 \end{minipage}}
 \end{center}
-The raw INEC files must be downloaded into \file{data/raw/} (file names in \file{docs/data\_notes.md}).
-View~C needs the ENEMDU quarterly microdata (INEC's ``BDD datos abiertos'' person files) in the folder given by \texttt{ENEMDU\_DIR}; without it, \texttt{build\_all} keeps the committed \file{city\_income\_quarterly.csv}, and everything else, including the dashboard, the tests and the figures, runs from the committed aggregates.
-A second run of the pipeline produced identical outputs.
-On 7 December 2026, all 48 tests passed with Python~3.12.10, pandas~3.1.2, pytest~9.2.0 and Playwright~1.65.3 (headless Chromium): 10 unit tests on synthetic inputs (weighted median, magic-byte detection, parsing, household-income rules), 9 checks on the processed files, 5 checks on the evaluation answers, and 24 browser tests (19 on the dashboard's behavior and numbers, 5 that perform tasks T1--T5). The 24 browser tests also passed against the published site on the same day.
+Raw INEC files go into \file{data/raw/} (names in \file{docs/data\_notes.md}). View~C needs the ENEMDU quarterly microdata (INEC's ``BDD datos abiertos'' person files) in \texttt{ENEMDU\_DIR}; without them, \texttt{build\_all} keeps the committed \file{city\_income\_quarterly.csv}, and the dashboard, tests and figures run from the committed aggregates. A second pipeline run gives identical outputs.
+On 7 December 2026, all 48 tests passed (Python~3.12.10, pandas~3.1.2, pytest~9.2.0, Playwright~1.65.3, headless Chromium): 10 unit tests on synthetic inputs (weighted median, magic bytes, parsing, household-income rules), 9 checks on the processed files, 5 on the evaluation answers, and 24 browser tests (19 on behavior and numbers, 5 performing T1--T5), which also passed against the published site.
 
 % =====================================================================
 \section{Results: Findings and Evaluation}\label{sec:results}
 
 \subsection{Findings}\label{sec:findings}
-The findings below are descriptive and can each be obtained with the dashboard; they make no causal or significance claims.
-Each number has a key in \file{paper\/paper\_numbers.csv}, produced by \file{src\/paper\_numbers.py}, which records the source file and line numbers; task answers come from \file{docs\/evaluation\/expected\_answers.csv}.
+Each finding can be obtained with the dashboard and is descriptive (no causal or significance claims). Keys refer to \file{paper\/paper\_numbers.csv} (file and line of each number); T1--T5 answers come from \file{docs\/evaluation\/expected\_answers.csv}.
 
 \paragraph{F1. Adequate employment rose but stayed below 40\%.}
 Nationally, adequate employment went from 30.8\% of the labor force in September 2020 to 34.3\% in April 2026, a rise of 3.5~pp (T1). Over the period it ranged from 28.2\% (October 2020) to 38.6\% (July 2025) (keys \key{adequate\_min}, \key{adequate\_max}). In April 2026 the layer above it, other non-full employment, was almost as large (33.9\%, line 4713 of \file{employment\_rates\_monthly.csv}), and underemployment was 19.5\%.
@@ -468,20 +447,20 @@ Guayaquil had the lowest ratio in 12 of 18 quarters (Machala in 5, Ambato in 1; 
 The system cannot say how city income evolved in 2020-Q4 -- 2021-Q2 or in 2026-Q1 (missing quarters), whether income differs by sex or area relative to the basket (no basket by group), whether differences between close cities (e.g.\ Ambato and Quito) exceed sampling error (no confidence intervals), or anything after April 2026 on a comparable basket.
 
 \subsection{Evidence of requirement fulfillment}
-Table~\ref{tab:evidence} links each requirement to a task, to how the dashboard answers it and to the evidence. The browser test performs the task as a user would (clicking chips and presets, dragging or selecting a period, clicking a city) and checks that the page shows the expected answer.
+Table~\ref{tab:evidence} links each requirement to its task and to the browser test that performs it as a user would (clicking chips and presets, selecting a period, clicking a city) and checks that the page shows the expected answer.
 
 \begin{table}[t]
 \centering\footnotesize
-\caption{Evidence of requirement fulfillment. Automated: \file{tests/web/test\_evaluation\_tasks.py}, passed locally and on the published site, 7 Dec 2026. Human evidence: none (no sessions run).}\label{tab:evidence}
-\begin{tabularx}{\textwidth}{@{}L{0.55cm}L{3.9cm}YL{2.2cm}L{1.2cm}@{}}
+\caption{Evidence of requirement fulfillment: the test in \file{tests/web/} that performs each task (passed locally and on the published site, 7 Dec 2026). Human evidence: none, no sessions were run.}\label{tab:evidence}
+\begin{tabularx}{\textwidth}{@{}L{0.65cm}YL{5.0cm}L{1.1cm}@{}}
 \toprule
-\textbf{Req.} & \textbf{Task (expected answer)} & \textbf{How the dashboard answers it} & \textbf{Automated} & \textbf{Human} \\
+\textbf{Req.} & \textbf{Task (expected answer)} & \textbf{Automated test: result} & \textbf{Human} \\
 \midrule
-\req{1} & T1: adequate employment Sep 2020 vs.\ Apr 2026 (30.8\% $\rightarrow$ 34.3\%, +3.5 pp) & Bottom layer of A; tooltip or table view & \texttt{test\_t1\_...}: pass & not run \\
-\req{2} & T2: larger gap, men--women or urban--rural, Apr 2026 (urban--rural, 25.2 vs.\ 11.8 pp) & Chips redraw A; the same layer is read four times & \texttt{test\_t2\_...}: pass & not run \\
-\req{3} & T3: share of basket covered, Apr 2026 (58\%); larger dollar gap (Apr 2026) & Headline and lines of B & \texttt{test\_t3\_...}: pass & not run \\
-\req{4} & T4: lowest city in 2024 (Guayaquil, 0.82) and its top spending group (Miscellaneous, \$297) & Preset 2024 re-ranks C; click on Guayaquil updates D & \texttt{test\_t4\_...}: pass & not run \\
-\req{5} & T5: quarters used in 2021 (2, with reasons), shaded months (Jan--May 2021), months in D for 2023 (11, May missing) & Notes of C and D, shaded band of A & \texttt{test\_t5\_...}: pass & not run \\
+\req{1} & T1: adequate employment Sep 2020 vs.\ Apr 2026 (30.8\% $\rightarrow$ 34.3\%, +3.5 pp) & \texttt{test\_t1\_composition}: pass & not run \\
+\req{2} & T2: larger gap in Apr 2026 (urban--rural 25.2 pp vs.\ men--women 11.8 pp) & \texttt{test\_t2\_groups}, \texttt{test\_chips\_keyboard}: pass & not run \\
+\req{3} & T3: basket share bought by the SBU in Apr 2026 (58\%); larger dollar gap (Apr 2026) & \texttt{test\_t3\_basket\_vs\_wage}: pass & not run \\
+\req{4} & T4: lowest city in 2024 (Guayaquil, 0.82); its top spending group (Miscellaneous, \$297) & \texttt{test\_t4\_cities\_and\_groups}, \texttt{test\_city\_click\_and\_keyboard\_update\_d}: pass & not run \\
+\req{5} & T5: quarters of C in 2021 (2, with reasons); shaded months (Jan--May 2021); months of D in 2023 (11, May missing) & \texttt{test\_t5\_period\_breaks\_and\_limits}, \texttt{test\_brush\_drag\_recomputes\_c\_and\_d}: pass & not run \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -492,8 +471,7 @@ The evaluation follows the four levels (Table~\ref{tab:nested}) and the \emph{us
 \paragraph{Algorithm level.}
 Browser tests compare every number shown in C and D with values computed in Python from the CSVs after brushing, preset selection and city selection.
 Latency was measured with \file{src/measure\_latency.py} on 2 December 2026, after the final layout change (Intel i7-9750H, Windows~11, headless Chromium~159): the time from the input event to the next rendered frame (Table~\ref{tab:latency}).
-Median latencies of 15--20~ms and a worst case of 42~ms are below the 0.1~s limit at which a response feels immediate \citep{nielsen_response}, and far from the 500~ms delays that changed analysts' behavior in Liu and Heer's study \citep{liu2014}.
-These are synthetic inputs on one machine, not perceived latency, and slower devices were not measured (\file{docs/evaluation/latency.md}).
+Medians of 15--20~ms and a worst case of 42~ms are below the 0.1~s limit at which a response feels immediate \citep{nielsen_response} and far from the 500~ms delays that changed analysts' behavior \citep{liu2014}; they come from synthetic inputs on one machine, not perceived latency (\file{docs/evaluation/latency.md}).
 
 \begin{table}[t]
 \centering\footnotesize
@@ -516,19 +494,19 @@ Page load to ready (10) & 261.5 & 269.9 & 272.2 & 417.4 & 539.7 & 582.8 \\
 
 \paragraph{Encoding and interaction level.}
 A session protocol, consent form, task sheet, observer sheet and questionnaires are ready: task success, time and errors for T1--T5, the Single Ease Question after each task \citep{sauro2009}, and the System Usability Scale at the end \citep{brooke1996}.
-\textbf{No session with participants has been run}, so there are no success rates, times, SEQ or SUS scores to report, and none are claimed. At this level the evidence is limited to perceptual justification (Section~\ref{sec:views}), palette checks and the automated tests, which show that each task \emph{can} be completed, not that people complete it.
+\textbf{No session with participants has been run}, so no success rates, times, SEQ or SUS scores are reported. The evidence at this level (perceptual justification, palette checks, automated tests) shows that each task \emph{can} be completed, not that people complete it.
 
 \paragraph{Abstraction level.}
-Each requirement has one task with a single clear answer: \file{src\/evaluation\_answers.py} stops if, after the dashboard rounds the values, a comparison could be read either way (e.g.\ T4 requires the lowest city to differ from the runner-up at two decimals). The automated walkthroughs confirm that the data chosen answer the tasks; whether the tasks are the ones users need was planned to be asked in the sessions.
+Each requirement has one task with a single clear answer: \file{src\/evaluation\_answers.py} stops if, after the dashboard rounds the values, a comparison could be read either way (e.g.\ T4 requires the lowest city to differ from the runner-up at two decimals). The walkthroughs confirm that the data answer the tasks, not that users need these tasks.
 
 \paragraph{Domain level.}
-Only partly validated: the question was built from INEC's own indicators and reviewed by the instructor at the proposal and progress stages. The planned participants are students, not journalists or analysts, so even after the sessions the domain level would remain partly validated.
+Only partly validated: the question comes from INEC's own indicators and was reviewed by the instructor twice; the planned participants are students, not journalists or analysts.
 
 % =====================================================================
 \section{Discussion and Limitations}\label{sec:disc}
 
 \paragraph{What the findings say about the question.}
-Read together, the views suggest a qualified answer: employment quality improved slowly (F1), but decent work remains a minority condition, strongly unequal by area (F2); a single minimum wage buys less than 60\% of the basket (F3), and in four of five cities the median household's labor income is below the reference basket (F4). The findings describe co-occurring patterns; the data and design do not identify causes, and the comparison of a real household with a reference household (Section~\ref{sec:limits}) means F4 should be read as an indicator, not a poverty measure.
+The answer is qualified: employment quality improved slowly (F1), but decent work remains a minority condition, strongly unequal by area (F2); one minimum wage buys less than 60\% of the basket (F3), and in four of five cities the median household's labor income is below the reference basket (F4). These are co-occurring patterns, not causes, and because a real household is compared with a reference household (Section~\ref{sec:limits}), F4 is an indicator, not a poverty measure.
 
 \paragraph{What the design does well and what it does not.}
 The brush that re-aggregates C and D makes period comparisons possible without leaving the dashboard, and naming every gap keeps the user from reading missing quarters as stability.
@@ -536,7 +514,7 @@ The main weakness is \req{2}: the chips show one group at a time, so the user mu
 View~C compresses each quarter's distribution into a median, and the mean of quarterly ratios hides the trend within a long brush, which the dots only partly restore.
 
 \paragraph{Lessons on applying the nested model.}
-Decisions flowed upward as well as downward: discovering at the data level that monthly microdata are not representative by city (L2) forced a quarterly design, which in turn made the instructor's request for a brush that changes C and D feasible (L3). Stating upstream assumptions explicitly exposed one that does not hold (basket vs.\ survey household), which we turned into a caveat rather than hiding.
+Decisions flowed between levels: finding that monthly microdata are not representative by city (L2) forced a quarterly design, which made the instructor's request for a brush that changes C and D feasible (L3). Stating upstream assumptions exposed one that does not hold (basket vs.\ survey household), now a stated caveat.
 
 \paragraph{Threats to validity.}
 \emph{Internal:} the algorithm level is well tested, but the encoding level has no evidence from people; the author designed the tasks and their expected answers.
@@ -548,21 +526,18 @@ Run the planned sessions, and add sessions with journalists or analysts to valid
 
 % =====================================================================
 \section{Conclusion}\label{sec:concl}
-We built a requirement-traced, reproducible visualization system that links Ecuador's employment-quality indicators with the cost of the basic basket over September 2020 -- April 2026. Four coordinated D3 views, driven by one brush, group chips and a city selection, answer five requirements derived with Munzner's nested model, and every number shown can be traced to an INEC file. With it, a user can see that adequate employment rose by 3.5~pp but stayed near a third of the labor force, that area divides it more than sex, that one minimum wage never bought 60\% of the basket, and that household labor income falls below the city basket in four of five cities. The data pipeline and the interactions are verified by automated checks; the remaining step is to evaluate the design with people, especially with the journalists and analysts it was designed for.
+We built a requirement-traced, reproducible system that links Ecuador's employment quality with the cost of the basic basket (September 2020 -- April 2026): four coordinated D3 views answer five requirements derived with Munzner's nested model, and every number shown traces to an INEC file. The pipeline and interactions are verified by automated checks; the remaining step is to evaluate the design with people, above all with the journalists and analysts it was designed for.
 
 % =====================================================================
 \section*{Declarations}
 \paragraph{Use of AI.}
 Claude (Anthropic), used through Claude Code with the instructor's authorization, assisted with code for the data pipeline, the dashboard and the tests, with the reference search and with drafting this paper. The instructions given to the assistant are in \file{docs/ai/} and \file{CLAUDE.md}. The author reviewed the code, data and text and is responsible for the content.
 
-\paragraph{Data and code availability.}
-Code, aggregated data, quality reports, evaluation materials and this paper:\\ \url{https://github.com/ShonyALV/DV---Employment-quality-vs-cost-of-living-in-Ecuador}.\\ Dashboard: \url{https://shonyalv.github.io/DV---Employment-quality-vs-cost-of-living-in-Ecuador/}.
+\paragraph{Availability, licenses and interests.}
+Code, aggregated data, evaluation materials and this paper are in the repository; the dashboard is on GitHub Pages (URLs in Section~\ref{sec:impl}). Code: MIT License; data: INEC, CC BY 4.0; D3.js v7.9.0 is included with its license. ENEMDU microdata are not redistributed; they are available from INEC \citep{inec_enemdu}. Web references were accessed on 7 December 2026. No competing interests.
 
-\paragraph{Licenses and reused code.}
-The code is released under the MIT License. The data are INEC open data under CC BY 4.0 and keep that license. D3.js v7.9.0 is included with its license (\file{web/vendor/D3\_LICENSE.txt}). The ENEMDU person-level microdata are not redistributed; they can be downloaded from INEC's website \citep{inec_enemdu}.
-
-\paragraph{Competing interests.} None.
-
+\renewcommand{\bibfont}{\small}
+\setlength{\bibsep}{2pt plus 1pt}
 \bibliographystyle{plainnat}
 \bibliography{references}
 
