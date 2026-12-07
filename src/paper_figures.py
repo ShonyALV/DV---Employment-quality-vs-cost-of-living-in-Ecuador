@@ -1,16 +1,17 @@
 """Screenshots of the D3 dashboard for the paper (light theme), taken with Playwright in headless Chromium.
 
 Figures written to paper/figures/:
-  fig_dashboard_staged.png    F2: the whole dashboard in a staged state (period 2024, group Urban, city Guayaquil)
-  fig_dashboard_annotated.png F3: the same state with labels for views A-D, the controls and R1-R5
-  fig_coord_full.png          F4a: view cards B, C, D for the whole period (default city Quito)
-  fig_coord_2021.png          F4b: the same cards after selecting 2021 (C uses two quarters; D averages 12 months)
-  fig_coord_2024.png          F4c: the same cards after selecting 2024 and clicking Guayaquil in C
+  fig_dashboard_staged.png    the whole dashboard in a staged state (period 2024, group Urban, city Guayaquil);
+                              not used by the paper since the cut to 12 pages
+  fig_dashboard_annotated.png F2: the same state with labels for views A-D, the controls and R1-R5
+  fig_coord_full.png          F3a: view cards B, C, D for the whole period (default city Quito)
+  fig_coord_2021.png          F3b: the same cards after selecting 2021 (C uses two quarters; D averages 12 months)
+  fig_coord_2024.png          F3c: the same cards after selecting 2024 and clicking Guayaquil in C
 
 Run:  python -m src.paper_figures            (serves web/ locally on a free port)
       python -m src.paper_figures --url URL  (uses a deployed copy, e.g. GitHub Pages)
 
-The script only reads the page; it does not change the dashboard code. The annotation boxes of F3 are
+The script only reads the page; it does not change the dashboard code. The annotation boxes of F2 are
 added to the DOM of the screenshot session only.
 """
 from __future__ import annotations
