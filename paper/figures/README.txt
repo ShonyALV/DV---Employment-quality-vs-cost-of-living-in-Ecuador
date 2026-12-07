@@ -1,5 +1,10 @@
-Put the figures here (they are produced by the Colab notebook, cell 12):
-  altair_linked_prototype_v2.png   -> Figure 2 (prototype). Better: an annotated version labelling R1-R5.
-Optional:
-  fig_slide1_employment_composition.png   (cell 5; not used in the paper unless you add it)
-Until a file exists, main.tex shows a placeholder box, so the project always compiles.
+Figures of the paper (PNG, light theme, 1536 x 730 window at 2x pixel density).
+Produced by:  python -m src.paper_figures   (Playwright, headless Chromium; does not change the dashboard)
+
+  fig_dashboard_staged.png     Figure 2: period 2024, group Urban, city Guayaquil
+  fig_dashboard_annotated.png  Figure 3: the same state with labels for views A-D, controls and R1-R5
+  fig_coord_full.png           Figure 4a: views B, C, D, whole period
+  fig_coord_2021.png           Figure 4b: views B, C, D, year 2021
+  fig_coord_2024.png           Figure 4c: views B, C, D, year 2024 + city Guayaquil
+
+Figure 1 (traceability diagram) is drawn with TikZ inside paper_main.tex.
