@@ -1,0 +1,260 @@
+% ---------------------------------------------------------------
+% Presentación final (en español, excepción acordada a CLAUDE.md §2)
+% 5 diapositivas + respaldo. Compilar: latexmk -pdf slides_final.tex
+% Cada cifra está documentada con archivo y fila en guion.md.
+% ---------------------------------------------------------------
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage{booktabs,tabularx,array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{qrcode}
+\graphicspath{{figures/}}
+
+% ---- colores (Okabe-Ito, aptos para daltonismo) ---------------
+\definecolor{navy}{HTML}{1F3A5F}
+\definecolor{accent}{HTML}{0072B2}
+\definecolor{okorange}{HTML}{E69F00}
+\definecolor{oksky}{HTML}{56B4E9}
+\definecolor{okgreen}{HTML}{009E73}
+\definecolor{okvermil}{HTML}{D55E00}
+\definecolor{softgray}{HTML}{F2F4F7}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,
+  pdftitle={¿Alcanza el sueldo para vivir? Calidad del empleo vs. costo de vida en Ecuador},
+  pdfauthor={Jhony Peñaherrera Loor}}
+
+\newcommand{\dashurl}{https://shonyalv.github.io/DV---Employment-quality-vs-cost-of-living-in-Ecuador/}
+
+% ---- estilo beamer (igual que la propuesta) -------------------
+\setbeamersize{text margin left=0.8cm,text margin right=0.8cm}
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{itemize item}{fg=accent}
+\setbeamertemplate{itemize item}[circle]
+\setlength{\leftmargini}{1.0em}
+\setbeamertemplate{frametitle}{%
+  \vskip0.12cm
+  {\Large\bfseries\color{navy}\insertframetitle}\par
+  \vskip0.05cm{\color{accent}\hrule height 1.2pt}\vskip0.05cm}
+\newif\ifbackup
+\setbeamertemplate{footline}{%
+  \hspace*{0.8cm}{\tiny\color{gray}J.\ Peñaherrera Loor \,|\, Proyecto final de Visualización de Datos \,|\, ECMC-COM-1128 \,|\, 2026SEM02}%
+  \hfill{\tiny\color{gray}\ifbackup Respaldo\else\insertframenumber\,/\,5\fi}\hspace*{0.8cm}\vskip0.15cm}
+\renewcommand{\arraystretch}{1.1}
+\newcommand{\src}[1]{{\tiny\color{gray}#1}}
+\newcommand{\hd}[1]{{\small\bfseries\color{navy}#1}\par\vspace{2pt}}
+\newcommand{\rubric}[1]{{\scriptsize\color{gray}Rúbrica: #1}}
+\newenvironment{clist}[1][\scriptsize]
+  {\begin{itemize}#1\setlength{\itemsep}{2pt}\setlength{\topsep}{0pt}\setlength{\parsep}{0pt}}
+  {\end{itemize}}
+
+\begin{document}
+
+% =============== 1. Problema y datos ==========================
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[navy] (current page.north west) rectangle ([yshift=-1.75cm]current page.north east);
+  \node[anchor=north west,text=white,align=left,inner sep=0pt,text width=9.6cm]
+    at ([xshift=0.8cm,yshift=-0.3cm]current page.north west)
+    {{\LARGE\bfseries ¿Alcanza el sueldo para vivir?}\\[3pt]
+     {\small Calidad del empleo vs.\ costo de vida en Ecuador}};
+  \node[anchor=north east,text=white,align=right,inner sep=0pt,text width=4.2cm]
+    at ([xshift=-0.8cm,yshift=-0.32cm]current page.north east)
+    {\scriptsize\textbf{Jhony Peñaherrera Loor}\\
+     Profesor: Erick Cuenca\\
+     Visualización de Datos, 2026SEM02};
+  \node[anchor=south west,inner sep=0pt] at ([xshift=0.8cm,yshift=0.25cm]current page.south west)
+    {\tiny\color{gray}1\,/\,5 \quad Rúbrica: problema y datos};
+\end{tikzpicture}
+\vspace*{1.6cm}
+
+\begin{columns}[T]
+\begin{column}{0.58\textwidth}
+\hd{Canasta básica \emph{menos} salario básico (SBU), por mes}
+\vspace{2pt}
+\begin{tikzpicture}
+  \node[anchor=west] (a) at (0,0) {\begin{tabular}{@{}c@{}}{\fontsize{26}{28}\selectfont\bfseries\color{accent}US\$311}\\[2pt]{\scriptsize sep 2020}\\{\tiny\color{gray}711,03 $-$ 400}\end{tabular}};
+  \node[anchor=west] (b) at (4.5,0) {\begin{tabular}{@{}c@{}}{\fontsize{26}{28}\selectfont\bfseries\color{okvermil}US\$347}\\[2pt]{\scriptsize abr 2026}\\{\tiny\color{gray}828,97 $-$ 482}\end{tabular}};
+  \draw[-{Stealth[length=7pt]},line width=2pt,color=gray] ([yshift=6pt]a.east) -- ([yshift=6pt]b.west)
+     node[midway,above,font=\footnotesize\bfseries,color=black]{+US\$36};
+\end{tikzpicture}\\[4pt]
+{\footnotesize La brecha en dólares creció (máximo US\$353 en oct 2025), aunque el SBU pasó de cubrir 56\,\% a 58\,\% de la canasta. Dólares nominales.}
+\end{column}
+\begin{column}{0.38\textwidth}
+\begin{tikzpicture}
+  \node[draw=accent,fill=softgray,rounded corners=3pt,line width=1pt,inner sep=6pt,text width=0.92\textwidth]
+    {\footnotesize\textbf{Pregunta analítica.} ¿Cómo ha evolucionado la calidad del empleo desde 2020, y cuánto de la canasta básica cubre el ingreso de los trabajadores, por sexo, área y ciudad?};
+\end{tikzpicture}
+\end{column}
+\end{columns}
+
+\vfill
+\src{Fuentes: INEC, ENEMDU (tabulados mensuales y microdatos trimestrales), Canasta Familiar Básica (CFB, canasta básica familiar) nacional y por ciudad; SBU según acuerdos ministeriales. Licencia CC BY 4.0. Período común sep 2020 -- abr 2026: evita el quiebre metodológico de la canasta (CFB $\rightarrow$ CFBC, jul 2026).}
+\vspace{0.35cm}
+\end{frame}
+
+% =============== 2. Munzner y requisitos =======================
+\begin{frame}{Del problema a los requisitos (modelo anidado de Munzner)}
+\begin{columns}[T]
+\begin{column}{0.44\textwidth}
+\hd{Una decisión concreta por nivel}
+\begin{tikzpicture}[lvl/.style={draw=accent,fill=softgray,rounded corners=2pt,text width=5.9cm,inner sep=4pt,font=\scriptsize,align=left}]
+  \node[lvl] (p) {\textbf{Problema:} la canasta es \emph{por hogar} $\Rightarrow$ comparo ingreso laboral \emph{del hogar}, no el salario individual.};
+  \node[lvl,below=3pt of p] (d) {\textbf{Datos/tareas:} ENEMDU mensual no representa ciudades $\Rightarrow$ vista C \emph{trimestral}.};
+  \node[lvl,below=3pt of d] (e) {\textbf{Codificación:} sin datos bajo urbano/rural $\Rightarrow$ \emph{sin mapa}; barras ordenadas por ciudad.};
+  \node[lvl,below=3pt of e] (v) {\textbf{Validación:} microdatos reproducen tasas del INEC $\pm$0,05\,pp en 216 de 228 comparaciones.};
+\end{tikzpicture}
+\end{column}
+\begin{column}{0.54\textwidth}
+\hd{Requisito $\rightarrow$ vista / interacción $\rightarrow$ tarea}
+\scriptsize
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.2cm}l@{}}
+\toprule
+\textbf{Req.} & \textbf{Necesidad} & \textbf{Responde} & \textbf{Tarea}\\
+\midrule
+R1 & Composición del empleo & A: área apilada 100\,\% & T1\\
+R2 & Comparar sexo y área & Chips de grupo arriba & T2\\
+R3 & Canasta vs.\ SBU & B: escalones, eje desde 0 & T3\\
+R4 & Ciudades y grupos de gasto & C: ingreso/canasta; D: canasta por grupo & T4\\
+R5 & Período, quiebres, límites & Brush en A $\rightarrow$ B, C, D; banda sombreada; notas & T5\\
+\bottomrule
+\end{tabularx}
+\end{column}
+\end{columns}
+\vfill
+\rubric{Munzner y requisitos. Cada vista e interacción responde a un requisito.}
+\end{frame}
+
+% =============== 3. El dashboard ================================
+\begin{frame}{El dashboard: cuatro vistas coordinadas en D3.js}
+\begin{columns}[T]
+\begin{column}{0.64\textwidth}
+\includegraphics[width=\linewidth]{fig_dashboard_annotated.png}\\[-1pt]
+\src{Estado: año 2024, grupo Urbano, ciudad Guayaquil. Etiquetas A--D y R1--R5.}
+\end{column}
+\begin{column}{0.34\textwidth}
+\begin{clist}[\scriptsize]
+  \item \textbf{A} área apilada 100\,\%: composición del empleo.
+  \item \textbf{B} escalones con eje desde 0: la brecha se lee como distancia.
+  \item \textbf{C} barras ordenadas, línea en 1 = ``cubre / no cubre''.
+  \item \textbf{D} detalle de gasto por grupo en la ciudad elegida.
+\end{clist}
+\vspace{4pt}
+\hd{Interacción}
+\begin{clist}[\scriptsize]
+  \item Chips de grupo \emph{arriba}.
+  \item Brush en A \emph{cambia los datos} de B, C y D.
+  \item Clic o Enter en una ciudad de C.
+  \item Okabe--Ito, teclado, tablas como texto alternativo.
+\end{clist}
+\end{column}
+\end{columns}
+\vfill
+{\scriptsize\textbf{Demo en vivo:} \href{\dashurl}{shonyalv.github.io/DV-{}-{}-Employment-quality-vs-cost-of-living-in-Ecuador}}\\[1pt]
+\rubric{diseño visual y de interacción.}
+\end{frame}
+
+% =============== 4. Lo que muestran los datos ====================
+\begin{frame}{Lo que muestran los datos}
+\begin{columns}[T]
+\begin{column}{0.32\textwidth}
+\centering{\fontsize{26}{28}\selectfont\bfseries\color{okvermil}+US\$36}\\[3pt]
+\footnotesize\raggedright La brecha canasta $-$ SBU pasó de US\$311 (sep 2020) a US\$347 (abr 2026).\\[2pt]
+\src{basket\_vs\_sbu\_monthly.csv, filas 2 y 69}
+\end{column}
+\begin{column}{0.32\textwidth}
+\centering{\fontsize{26}{28}\selectfont\bfseries\color{okvermil}0,80}\\[3pt]
+\footnotesize\raggedright Guayaquil, 2025-T4: el ingreso laboral mediano del hogar cubre 80\,\% de la canasta (Machala 0,82; Cuenca 1,04). 62 de 90 ciudad-trimestres $<1$.\\[2pt]
+\src{city\_income\_quarterly.csv, filas 87--91}
+\end{column}
+\begin{column}{0.32\textwidth}
+\centering{\fontsize{22}{26}\selectfont\bfseries\color{accent}25,2 > 11,8}\\[3pt]
+\footnotesize\raggedright Abr 2026: brecha de empleo adecuado urbano--rural (pp) vs.\ hombres--mujeres. Nacional: 30,8\,\% $\rightarrow$ 34,3\,\%.\\[2pt]
+\src{employment\_rates\_monthly.csv, filas 16, 4692--4748}
+\end{column}
+\end{columns}
+\vspace{8pt}
+{\color{accent}\hrule height 0.6pt}\vspace{5pt}
+\hd{Evidencia de la implementación}
+\begin{clist}[\scriptsize]
+  \item 5 tareas T1--T5 resueltas \emph{en el dashboard} por tests automáticos (Playwright); pasan hoy.
+  \item Latencia mediana medida en el sitio publicado: 15\,ms por movimiento del brush, 16\,ms por chip (un cuadro a 60\,Hz).
+  \item Sesiones con personas: \textbf{planificadas} (protocolo listo), aún no realizadas.
+\end{clist}
+\vfill
+\rubric{implementación y análisis visual.}
+\end{frame}
+
+% =============== 5. Límites y cierre ============================
+\begin{frame}{Límites y cierre}
+\begin{columns}[T]
+\begin{column}{0.56\textwidth}
+\hd{Límites}
+\begin{clist}[\footnotesize]
+  \item Sin intervalos de confianza (medianas ponderadas; se reporta $n$).
+  \item Faltan trimestres: 2020-T4, 2021-T1, 2021-T2, 2026-T1; y mayo 2023 en la canasta.
+  \item La canasta INEC es para un hogar de 4 personas con 1,60 perceptores.
+  \item Dólares nominales, sin deflactar.
+  \item Validación de dominio parcial: sin sesiones con usuarios todavía.
+\end{clist}
+\end{column}
+\begin{column}{0.40\textwidth}
+\begin{tikzpicture}
+  \node[draw=accent,fill=softgray,rounded corners=3pt,line width=1pt,inner sep=7pt,text width=0.9\textwidth,align=center]
+    {\normalsize\bfseries\color{navy} Un salario básico no alcanza para la canasta, y la brecha en dólares sigue creciendo.};
+\end{tikzpicture}\\[8pt]
+\centering
+\qrcode[height=1.8cm]{\dashurl}\\[3pt]
+{\tiny\href{\dashurl}{shonyalv.github.io/\\DV-{}-{}-Employment-quality-vs-cost-of-living-in-Ecuador}}\\[4pt]
+{\large\bfseries\color{navy}¿Preguntas?}
+\end{column}
+\end{columns}
+\vfill
+\rubric{presentación y preguntas.}
+\end{frame}
+
+% =============== Respaldo =======================================
+\backuptrue
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[navy] (current page.north west) rectangle (current page.south east);
+  \node[text=white] at (current page.center) {\Huge\bfseries Respaldo};
+\end{tikzpicture}
+\end{frame}
+
+\begin{frame}{Respaldo: secuencia de la demo (si falla internet)}
+\centering
+\begin{minipage}{0.06\textwidth}\scriptsize\bfseries 1\end{minipage}%
+\begin{minipage}{0.68\textwidth}\includegraphics[width=\linewidth]{fig_coord_full.png}\end{minipage}\\[1pt]
+\src{Período completo: brecha canasta--SBU (B), ciudades (C), grupos de gasto (D).}\\[3pt]
+\begin{minipage}{0.06\textwidth}\scriptsize\bfseries 2\end{minipage}%
+\begin{minipage}{0.68\textwidth}\includegraphics[width=\linewidth]{fig_coord_2021.png}\end{minipage}\\[1pt]
+\src{Año 2021: C usa solo 2 trimestres (2021-T3, T4); la nota explica los que faltan.}\\[3pt]
+\begin{minipage}{0.06\textwidth}\scriptsize\bfseries 3\end{minipage}%
+\begin{minipage}{0.68\textwidth}\includegraphics[width=\linewidth]{fig_coord_2024.png}\end{minipage}\\[1pt]
+\src{Año 2024 + Guayaquil: C cambia de datos; Guayaquil 0,82 (la más baja); en D, Misceláneos US\$297/mes.}
+\end{frame}
+
+\begin{frame}{Respaldo: trazabilidad completa}
+\scriptsize
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.2cm}@{}}
+\toprule
+\textbf{Req.} & \textbf{Necesidad} & \textbf{Vista / interacción} & \textbf{Tarea (respuesta esperada)} & \textbf{Fuente}\\
+\midrule
+R1 & Composición del empleo & A: área apilada 100\,\%, mensual & T1: empleo adecuado 30,8\,\% (sep 2020) $\rightarrow$ 34,3\,\% (abr 2026), +3,5 pp & employment\_rates\_ monthly.csv 16; 4706\\
+R2 & Comparar sexo y área & Chips arriba (Hombres, Mujeres, Urbano, Rural) & T2: brecha urbano--rural 25,2 pp > hombres--mujeres 11,8 pp (abr 2026) & idem 4692; 4720; 4734; 4748\\
+R3 & Canasta vs.\ SBU & B: escalones, eje desde 0 & T3: SBU cubre 58\,\%; brecha US\$311,03 $\rightarrow$ US\$346,97 & basket\_vs\_sbu\_monthly.csv 2; 69\\
+R4 & Ciudades y grupos de gasto & C: ingreso/canasta por trimestre; D: canasta por grupo; clic/Enter en ciudad & T4: 2024, Guayaquil más baja (0,82); grupo más caro Misceláneos US\$297/mes & city\_income\_quarterly.csv 54--69; basket\_by\_city\_monthly.csv\\
+R5 & Período, quiebres, límites & Brush en A $\rightarrow$ B, C, D; banda sombreada; notas & T5: 2021 usa 2 trimestres; ene--may 2021 recalculados por INEC; 2023: 11 meses (falta mayo) & expected\_answers.csv (T5a--T5d)\\
+\bottomrule
+\end{tabularx}\\[6pt]
+\src{Todas las respuestas esperadas: docs/evaluation/expected\_answers.csv. Tests: tests/web/test\_evaluation\_tasks.py.}
+\end{frame}
+
+\end{document}
